@@ -4,69 +4,67 @@
 
 ![main](http://www.imageup.ru/img204/2562845/ce1.png)
 
-1) Версия клиента, отправляемая на сервер. В редакторе, при вводе версии, автоматически рассчитываются ключи шифрования.
+1) Client version which'll be sent to your server. When you're typing a version number, configurator searches for matches and picks right encryption keys when there's a match.
 
-2) Тип шифрования клиента.
+2) Client's encryption type.
 
-No Crypt - без шифрования данных.
+No Crypt - No encryption.
 
-Old Blowfish - для ооочень старых клиентов, врятли такие сейчас используются где-либо.
+Old Blowfish - For truly ancient client versions only.
 
-Blowfish (1.25.36 client) - специальное для конкретного клиента.
+Blowfish (1.25.36 client) - This version only encryption.
 
-Blowfish - для клиентов для 2.0.0 версий.
+Blowfish - For client up to 2.0.0 versions (with the exception of the above one).
 
-Blowfish + Twofish (2.0.3) - для клиентов версий 2.0.0 - 2.0.3.
+Blowfish + Twofish (2.0.3) - For 2.0.0 - 2.0.3 clients.
 
-Twofish - для клиентов выше 2.0.3
+Twofish - For clients above 2.0.3
 
-3) Версия протокола, для включения/выключения изменений в клиенте в зависимости от версии (разные статусбары, рассы, изменения в пакетах данных отправляемых по сети т.п.).
+3) Version of clients protocol. This toggles on/off different packet changes which EA's made over the years. This should correlate with client version.
 
-Выставлять в строгой зависимости от указанной версии клиента.
+For example:
 
-Для примера:
+If your client version is 2.0.3 - protocol version should be >= 2.0.0
 
-если указали версию клиента 2.0.3 - протокол должен быть >= 2.0.0
+Client version 4.0.3b - client protocol version >= 4.0.0b (because client version is lower than 4.0.5a)
 
-версия 4.0.3b - протокол >= 4.0.0b (т.к. версия клиента ниже 4.0.5a)
+Client version 6.0.14.1 - client protocol version >= 6.0.6.0 (minor's patch version lacked 1 to make 6.0.14.2 viable)
 
-версия 6.0.14.1 - протокол >= 6.0.6.0 (до 6.0.14.2 недотянул 1 цифирки)
+Client version 6.0.14.2 or 6.0.14.3 - client protocol version >= 6.0.14.2
 
-версия 6.0.14.2 или 6.0.14.3 - протокол >= 6.0.14.2
+Client version 7.0.29.2 - client protocol version >= 7.0.24.0
 
-версия 7.0.29.2 - протокол >= 7.0.24.0
+4) Manual crypto key input. Use  this only if you have changed encryption keys on your server and you know what you're doing. 
 
-4) Изменять ключи шифрования. Ставить галочку только в том случае, если на сервере изменяли стандартные ключи шифрования и они есть у Вас на руках, для указания в конфиге.
+5) Text input for crypto keys.
 
-5) Поле с ключами для логин шифрования.
+6) Map size. Starting with client version (6.0.14.2?) map sized of Map0/1 changed from 6144 to 7168.
 
-6) Размеры карт. Начиная с какой-то версии клиента (6.0.14.2?) размеры карт Map0/1 изменяются с 6144 на 7168.
+7) Client type. П7) Client type. At this moment this is only being sent the server when creating a character.
 
-7) Тип клиента. Пока что используется только для отправки на сервер при создании персонажа.
+8) Reversed buying list for vendors. Starting from client version  (6ххх?) server sends it as reversed. Just toggle it on/off if you're having issues with buying list being reversed for some reason.
 
-8) Перевернутый список покупок, с некой версии клиента (6ххх?) приходит в перевернутом виде. Включить/выключить если отображается не корректно.
+9) Toggle to make OrionUO read (Verdata.mul) and *.mul files only. If you're willing to use latest client versions which contain *.uop files, you need to toggle this off.
 
-9) Использовать файл патчей (Verdata.mul). Используется только при условии использования файлов формата *.mul. Для использования *.uop файлов опцию нужно обязательно выключить!
+10) Load config file.
 
-10) Загрузить файл конфигурации.
-
-11) Создать файл конфигурации по введенным данным.
+11) Create file with current config. It will be created in the same directory with this exe.
 
 
 ## Plugin
 
 ![plugin](http://www.imageup.ru/img204/2562847/ce2.png)
 
-1) Список используемых плагинов.
+1) List of enabled plug-ins.
 
-2) Название файла плагина для загрузки.
+2) Plug-in file name.
 
-3) Функция установки, вызываемая при загрузке плагина.
+3) Main function from the dll to trigger the install.
 
-4) Доступные функции для обмена данными плагина и клиента.
+4) Available functions for data transfer between client and server.
 
-5) Создать плагин по введенным данным.
+5) Create plug-in with current config.
 
-6) Обновить данные о выбранном плагине.
+6) Refresh selected plug-ins config.
 
-7) Удалить выбранный плагин.
+7) Delete selected plug-in.
