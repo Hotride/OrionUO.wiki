@@ -42,7 +42,7 @@ Client version 7.0.29.2 - client protocol version >= 7.0.24.0
 
 7) Client type. П7) Client type. At this moment this is only being sent the server when creating a character.
 
-8) Reversed buying list for vendors. Starting from client version  (6ххх?) server sends it as reversed. Just toggle it on/off if you're having issues with buying list being reversed for some reason.
+8) Enable using of verdata.mul file patching. This will work when client is supporting only .mul files. Won't work with new .uop files.
 
 9) Toggle to make OrionUO read (Verdata.mul) and *.mul files only. If you're willing to use latest client versions which contain *.uop files, you need to toggle this off.
 
