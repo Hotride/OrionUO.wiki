@@ -2,9 +2,9 @@
 
 # Main
 
-![main](http://www.imageup.ru/img204/2562845/ce1.png)
+![main](http://www.imageup.ru/img206/2570280/ce1.png)
 
-1) Client version which'll be sent to your server. When you're typing a version number, configurator searches for matches and picks right encryption keys when there's a match.
+1) Client version which'll be sent to your server. When you're typing a version number, configurator searches for matches and picks right encryption keys, stadart map sizes and verdata usage flag when there's a match. After you've entered your desirable client version, you can edit those values manually.
 
 2) Client's encryption type.
 
