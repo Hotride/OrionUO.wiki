@@ -38,17 +38,16 @@ Client version 7.0.29.2 - client protocol version >= 7.0.24.0
 
 5) Text input for crypto keys.
 
-6) Map size. Starting with client version (6.0.14.2?) map sized of Map0/1 changed from 6144 to 7168.
+6) Map size.
 
-7) Client type. П7) Client type. At this moment this is only being sent the server when creating a character.
+7) Client type. At this moment this is only being sent the server when creating a character.
 
-8) Enable using of verdata.mul file patching. This will work when client is supporting only .mul files. Won't work with new .uop files.
+8) Toggle to make OrionUO read (Verdata.mul) and *.mul files only. If you're willing to use latest client versions which contain *.uop files, you need to toggle this off.
 
-9) Toggle to make OrionUO read (Verdata.mul) and *.mul files only. If you're willing to use latest client versions which contain *.uop files, you need to toggle this off.
+9) Create file with current config. It will be created in the same directory with this exe.
 
 10) Load config file.
 
-11) Create file with current config. It will be created in the same directory with this exe.
 
 
 ## Plugin
