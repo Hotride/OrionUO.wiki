@@ -33,3 +33,7 @@ Orion Assist guide (RUSSIAN):
 [Skills tab](https://github.com/Hotride/OrionUO/wiki/Skills-tab.-(RUSSIAN))
 
 ***
+
+[Orion Assist commands](https://github.com/Hotride/OrionUO/wiki/Orion-Assist-commands.-(RUSSIAN))
+
+***
