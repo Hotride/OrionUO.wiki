@@ -1,4 +1,3 @@
-#Chose your language
 [English](https://github.com/Hotride/OrionUO/wiki/English)
 
 
