@@ -1,4 +1,4 @@
-#Display tab. Group editor sub tab.
+#Закладка Display -> Group editor
 
 ![main](http://www.imageup.ru/img198/2606237/4.png)
 
