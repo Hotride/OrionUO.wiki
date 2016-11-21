@@ -2,28 +2,28 @@
 
 ***
 
-[закладка Main](https://github.com/Hotride/OrionUO/wiki/Закладка-main)
+[Закладка Main](https://github.com/Hotride/OrionUO/wiki/Закладка-main)
 
-[закладка Display -> Configuration](https://github.com/Hotride/OrionUO/wiki/Display-tab.-Configuration-sub-tab.-(RUSSIAN))
+[Закладка Display -> Configuration](https://github.com/Hotride/OrionUO/wiki/Закладка Main -> Configuration)
 
-[закладка Display -> Items editor](https://github.com/Hotride/OrionUO/wiki/Display-tab.-Items-editor-sub-tab-(RUSSIAN))
+[Закладка Display -> Items editor](https://github.com/Hotride/OrionUO/wiki/Закладка Display -> Items editor)
 
-[закладка Display -> Group editor](https://github.com/Hotride/OrionUO/wiki/Display-tab.-Group-editor-sub-tab-(RUSSIAN))
+[Закладка Display -> Group editor](https://github.com/Hotride/OrionUO/wiki/Закладка Display -> Group editor)
 
-[закладка Lists -> Types](https://github.com/Hotride/OrionUO/wiki/Lists-tab.-Types-sub-tab-(RUSSIAN))
+[Закладка Lists -> Types](https://github.com/Hotride/OrionUO/wiki/Закладка Lists -> Types)
 
-[закладка Lists -> Objects](https://github.com/Hotride/OrionUO/wiki/Lists-tab.-Objects-sub-tab-(RUSSIAN))
+[Закладка Lists -> Objects](https://github.com/Hotride/OrionUO/wiki/Закладка Lists -> Objects)
 
-[закладка Macros -> Macros](https://github.com/Hotride/OrionUO/wiki/Macros-tab.-Macros-sub-tab-(RUSSIAN))
+[Закладка Macros -> Macros](https://github.com/Hotride/OrionUO/wiki/Закладка Macros -> Macros)
 
-[закладка Macros -> Hotkeys](https://github.com/Hotride/OrionUO/wiki/Macros-tab.-Hotkeys-sub-tab-(RUSSIAN))
+[Закладка Macros -> Hotkeys](https://github.com/Hotride/OrionUO/wiki/Закладка Macros -> Hotkeys)
 
-[закладка Agents -> Dress](https://github.com/Hotride/OrionUO/wiki/Agents-tab.-Dress-sub-tab-(RUSSIAN))
+[Закладка Agents -> Dress](https://github.com/Hotride/OrionUO/wiki/Закладка Agents -> Dress)
 
-[закладка Skills](https://github.com/Hotride/OrionUO/wiki/Skills-tab.-(RUSSIAN))
+[Закладка Skills](https://github.com/Hotride/OrionUO/wiki/Закладка Skills)
 
 ***
 
-[Команды для Orion Assist](https://github.com/Hotride/OrionUO/wiki/Orion-Assist-commands.-(RUSSIAN))
+[Команды для Orion Assist](https://github.com/Hotride/OrionUO/wiki/Команды для Orion Assist)
 
 ***
