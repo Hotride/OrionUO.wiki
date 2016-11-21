@@ -1,4 +1,4 @@
-#Lists tab. Types sub tab.
+#Закладка Lists -> Types
 
 ![main](http://www.imageup.ru/img198/2606238/5.png)
 
