@@ -1,4 +1,4 @@
-#Lists tab. Objects sub tab.
+#Закладка Lists -> Objects
 
 ![main](http://www.imageup.ru/img198/2606239/6.png)
 
