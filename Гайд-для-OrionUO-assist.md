@@ -2,28 +2,28 @@
 
 ***
 
-[Main tab.](https://github.com/Hotride/OrionUO/wiki/Assist-main-tab.-(RUSSIAN))
+[закладка Main](https://github.com/Hotride/OrionUO/wiki/Assist-main-tab.-(RUSSIAN))
 
-[Display tab (Configuration sub tab)](https://github.com/Hotride/OrionUO/wiki/Display-tab.-Configuration-sub-tab.-(RUSSIAN))
+[закладка Display -> Configuration](https://github.com/Hotride/OrionUO/wiki/Display-tab.-Configuration-sub-tab.-(RUSSIAN))
 
-[Display tab (Items editor sub tab)](https://github.com/Hotride/OrionUO/wiki/Display-tab.-Items-editor-sub-tab-(RUSSIAN))
+[закладка Display -> Items editor](https://github.com/Hotride/OrionUO/wiki/Display-tab.-Items-editor-sub-tab-(RUSSIAN))
 
-[Display tab (Group editor sub tab)](https://github.com/Hotride/OrionUO/wiki/Display-tab.-Group-editor-sub-tab-(RUSSIAN))
+[закладка Display -> Group editor](https://github.com/Hotride/OrionUO/wiki/Display-tab.-Group-editor-sub-tab-(RUSSIAN))
 
-[Lists tab (Types sub tab)](https://github.com/Hotride/OrionUO/wiki/Lists-tab.-Types-sub-tab-(RUSSIAN))
+[закладка Lists -> Types](https://github.com/Hotride/OrionUO/wiki/Lists-tab.-Types-sub-tab-(RUSSIAN))
 
-[Lists tab (Objects sub tab)](https://github.com/Hotride/OrionUO/wiki/Lists-tab.-Objects-sub-tab-(RUSSIAN))
+[закладка Lists -> Objects](https://github.com/Hotride/OrionUO/wiki/Lists-tab.-Objects-sub-tab-(RUSSIAN))
 
-[Macros tab (Macros sub tab)](https://github.com/Hotride/OrionUO/wiki/Macros-tab.-Macros-sub-tab-(RUSSIAN))
+[закладка Macros -> Macros](https://github.com/Hotride/OrionUO/wiki/Macros-tab.-Macros-sub-tab-(RUSSIAN))
 
-[Macros tab (Hotkeys sub tab)](https://github.com/Hotride/OrionUO/wiki/Macros-tab.-Hotkeys-sub-tab-(RUSSIAN))
+[закладка Macros -> Hotkeys](https://github.com/Hotride/OrionUO/wiki/Macros-tab.-Hotkeys-sub-tab-(RUSSIAN))
 
-[Agents tab (Dress sub tab)](https://github.com/Hotride/OrionUO/wiki/Agents-tab.-Dress-sub-tab-(RUSSIAN))
+[закладка Agents -> Dress](https://github.com/Hotride/OrionUO/wiki/Agents-tab.-Dress-sub-tab-(RUSSIAN))
 
-[Skills tab](https://github.com/Hotride/OrionUO/wiki/Skills-tab.-(RUSSIAN))
+[закладка Skills](https://github.com/Hotride/OrionUO/wiki/Skills-tab.-(RUSSIAN))
 
 ***
 
-[Orion Assist commands](https://github.com/Hotride/OrionUO/wiki/Orion-Assist-commands.-(RUSSIAN))
+[Команды для Orion Assist](https://github.com/Hotride/OrionUO/wiki/Orion-Assist-commands.-(RUSSIAN))
 
 ***
