@@ -1,4 +1,4 @@
-#Skills tab.
+#Закладка Skills
 
 ![main](http://www.imageup.ru/img198/2606252/10.png)
 
