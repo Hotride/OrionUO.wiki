@@ -1,5 +1,4 @@
-#Agents tab. Dress sub tab.
-
+#Закладка Agents -> Dress
 ![main](http://www.imageup.ru/img198/2606251/9.png)
 
 1) Список сохраненных наборов.
