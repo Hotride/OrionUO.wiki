@@ -1,4 +1,4 @@
-#Orion Assist commands.
+#Команды для Orion Assist.
 
 Формат команд:
 name requiredParameters [optionalParameters=defaultValue]
