@@ -1,4 +1,4 @@
-# "How-to" on creating a proper config file (Client.cuo) with ConfigurationEditor.exe
+# "How-to" for creating a proper config file (Client.cuo) with ConfigurationEditor.exe
 
 # Main
 
