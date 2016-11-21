@@ -1,4 +1,4 @@
-# Main tab.
+# Main
 
 ![main](http://www.imageup.ru/img198/2606232/1.png)
 
