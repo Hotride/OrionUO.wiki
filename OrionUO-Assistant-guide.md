@@ -2,28 +2,28 @@
 
 ***
 
-[Закладка Main](https://github.com/Hotride/OrionUO/wiki/Закладка-main)
+[Main tab](https://github.com/Hotride/OrionUO/wiki/Main tab)
 
-[Закладка Display -> Configuration](https://github.com/Hotride/OrionUO/wiki/Закладка Main -> Configuration)
+[Display -> Configuration tab](https://github.com/Hotride/OrionUO/wiki/Main -> Configuration tab)
 
-[Закладка Display -> Items editor](https://github.com/Hotride/OrionUO/wiki/Закладка Display -> Items editor)
+[Display -> Items editor tab](https://github.com/Hotride/OrionUO/wiki/Display -> Items editor tab)
 
-[Закладка Display -> Group editor](https://github.com/Hotride/OrionUO/wiki/Закладка Display -> Group editor)
+[Display -> Group editor tab](https://github.com/Hotride/OrionUO/wiki/Display -> Group editor tab)
 
-[Закладка Lists -> Types](https://github.com/Hotride/OrionUO/wiki/Закладка Lists -> Types)
+[Lists -> Types tab](https://github.com/Hotride/OrionUO/wiki/Lists -> Types tab)
 
-[Закладка Lists -> Objects](https://github.com/Hotride/OrionUO/wiki/Закладка Lists -> Objects)
+[Lists -> Objects tab](https://github.com/Hotride/OrionUO/wiki/Lists -> Objects tab)
 
-[Закладка Macros -> Macros](https://github.com/Hotride/OrionUO/wiki/Закладка Macros -> Macros)
+[Macros -> Macros tab](https://github.com/Hotride/OrionUO/wiki/Macros -> Macros tab)
 
-[Закладка Macros -> Hotkeys](https://github.com/Hotride/OrionUO/wiki/Закладка Macros -> Hotkeys)
+[Macros -> Hotkeys tab](https://github.com/Hotride/OrionUO/wiki/Macros -> Hotkeys tab)
 
-[Закладка Agents -> Dress](https://github.com/Hotride/OrionUO/wiki/Закладка Agents -> Dress)
+[Agents -> Dress tab](https://github.com/Hotride/OrionUO/wiki/Agents -> Dress tab)
 
-[Закладка Skills](https://github.com/Hotride/OrionUO/wiki/Закладка Skills)
+[Skills tab](https://github.com/Hotride/OrionUO/wiki/Skills tab)
 
 ***
 
-[Команды для Orion Assist](https://github.com/Hotride/OrionUO/wiki/Команды для Orion Assist)
+[Orion Assist commands](https://github.com/Hotride/OrionUO/wiki/Orion Assist commands)
 
 ***
