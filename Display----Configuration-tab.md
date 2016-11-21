@@ -2,17 +2,17 @@
 
 ![main](http://www.imageup.ru/img198/2606234/2.png)
 
-1) Display data on title - Отображение информации в заголовке клиента.
+1) Display data on title - Display data in clients title.
 
-- Disabled - Отключено.
+- Disabled.
 
-- Textual - В текстовом виде.
+- Textual - As text.
 
-- Colored textual - Цветная, в текстовом виде.
+- Colored textual - As coloured text.
 
-- Golored graphical - Цветная, с возможностью вывода картинок.
+- Golored graphical - As coloured text with possible images.
 
-2) Double image if item stacked - Двойная картинка, если предмет может быть сложен в кучку.
+2) Double image if item can be stacked.
 
 3) Hight font - Увеличить шрифт для вывода информации при Colored режиме.
 
