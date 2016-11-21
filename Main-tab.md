@@ -38,7 +38,7 @@ Stay on top - Assistant window will always stay on top.
 
 5) Open corpses distance - Distance for corpse openings.
 
-6) keep delay (ms) - Amount of time new corpse IDs wll stay in memory queue( for corpse opening ).
+6) keep delay (ms) - Amount of time new corpse IDs wll stay in memory queue(for corpse opening).
 
 7) Wait targets delay - Default wait target delay in ms.
 
