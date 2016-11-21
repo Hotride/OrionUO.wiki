@@ -2,7 +2,7 @@
 
 ***
 
-[закладка Main](https://github.com/Hotride/OrionUO/wiki/Assist-main-tab.-(RUSSIAN))
+[закладка Main](https://github.com/Hotride/OrionUO/wiki/Закладка-main)
 
 [закладка Display -> Configuration](https://github.com/Hotride/OrionUO/wiki/Display-tab.-Configuration-sub-tab.-(RUSSIAN))
 
