@@ -1,4 +1,4 @@
-#Macros tab. Hotkeys sub tab.
+#Закладка Macros -> Hotkeys
 
 ![main](http://www.imageup.ru/img198/2606249/8.png)
 
