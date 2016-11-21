@@ -2,48 +2,48 @@
 
 ![main](http://www.imageup.ru/img198/2606232/1.png)
 
-1) Список переключаемых опций:
+1) List of options:
 
-Corpses autoopen - Автоматически открывать тупы.
+Corpses autoopen - automatically opens new nearby corpse.
 
-Stealth steps counter - Считать счетчик шагов.
+Stealth steps counter - Counts steps while in stealth.
 
-Bards/Animal sound filter - Не проигрывать звуки музыки и животных (пока что не работает).
+Bards/Animal sound filter - Disables play music/animal sounds ( not working yet ).
 
-Always light - Выключить смену дня и ночи, всегда будет день.
+Always light - Disable change of day and night.
 
-Filter weather - Выключить погоду.
+Filter weather - Disable weather effects.
 
-Filter season - Выключить смену сезонов года.
+Filter season - Disable season effects.
 
-No death screen - Выключить появление черного экрана от смерти (серый экран при этом останется).
+No death screen - Disables black screen on death (your screen will still become gray when you're a ghost).
 
-Open doors - Автоматически открывать двери (пока что не работает).
+Open doors - Automatically opens closed doors ( not working yet ).
 
-Tracker - Отображать квестовую стрелку после смерти, которая укажет направление, в котором лежит труп.
+Corpse tracker - Displays quest arrow after death. It'll show you direction to your corpse.
 
-Stay on top - Фссист всегда поверх окон.
+Stay on top - Assistant window will always stay on top.
 
-2) Assist messages show: - Какие сообщения ассиста выводить на экран.
+2) Assistant messages show: - What kind of assistant messages should be displayed on the screen:
 
-- Minimum - Только ошибки.
+- Minimum - Errors only.
 
-- Medium - Только ошибки и предупреждения.
+- Medium - Errors and warnings.
 
-- Show all - Ошибки, предупреждения, сообщения о ходе работы внутренних функций.
+- Show all - Errors, warnings and functional messages.
 
-3) Search objects distance - Дистанция поиска объектов на земле.
+3) Search objects distance - Distance for object search on the ground.
 
-4) Use objects distance - Дистанция использования объектов на земле.
+4) Use objects distance - Distance to use object on the ground.
 
-5) Open corpses distance - Дистанция для открывания трупов.
+5) Open corpses distance - Distance for corpse openings.
 
-6) keep delay (ms) - Время хранения серийников трупов для открытия в памяти (если за данный промежуток времени к трупу не подошли - он удалится из очереди).
+6) keep delay (ms) - Amount of time new corpse IDs wll stay in memory queue( for corpse opening ).
 
-7) Wait targets delay - Стандартная задержка для ожидания прицела от сервера, мс.
+7) Wait targets delay - Default wait target delay in ms.
 
-8) Move items delay - Стандартная задержка между перемещением предметов, мс.
+8) Move items delay - Default items movement delay in ms.
 
-9) Use items delay - Стандартная задержка между использованием предметов, мс.
+9) Use items delay - Default items usage delay in ms.
 
-10) Assist window opacity - Прозрачность окон ассиста (как основного, так и вспомогательных).
+10) Assist window opacity - Sets opacity for assistant and it's sub-windows.
