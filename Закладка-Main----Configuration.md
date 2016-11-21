@@ -1,4 +1,4 @@
-# Display tab. Configuration sub tab.
+# Main -> Configuration.
 
 ![main](http://www.imageup.ru/img198/2606234/2.png)
 
