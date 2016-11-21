@@ -1,5 +1,4 @@
-#Macros tab. Macros sub tab.
-
+#Закладка Macros -> Macros
 ![main](http://www.imageup.ru/img198/2606244/7.png)
 
 1) Running macro list - Список запущенных макросов.
