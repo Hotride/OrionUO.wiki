@@ -1,1 +1,0 @@
-[OrionUO Configuration editor (ENGLISH)](https://github.com/Hotride/OrionUO/wiki/Configuration-editor-(ENGLISH))
