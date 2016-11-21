@@ -1,4 +1,4 @@
-#Display tab. Items editor sub tab.
+#Закладка Display -> Items editor
 
 ![main](http://www.imageup.ru/img198/2606235/3.png)
 
