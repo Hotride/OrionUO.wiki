@@ -1,6 +1,6 @@
 Welcome to the OrionUO wiki!
 
-
+***
 
 Instructions for setup Orion for playing:
 
@@ -8,7 +8,7 @@ Instructions for setup Orion for playing:
 
 [Configuration editor (ENGLISH)](https://github.com/Hotride/OrionUO/wiki/Configuration-editor-(ENGLISH))
 
-
+***
 
 Orion Assist guide (RUSSIAN):
 
@@ -31,3 +31,5 @@ Orion Assist guide (RUSSIAN):
 [Agents tab (Dress sub tab)](https://github.com/Hotride/OrionUO/wiki/Agents-tab.-Dress-sub-tab-(RUSSIAN))
 
 [Skills tab](https://github.com/Hotride/OrionUO/wiki/Skills-tab.-(RUSSIAN))
+
+***
