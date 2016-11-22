@@ -1,4 +1,4 @@
-###На этой странице вы можете найти информацию о функционале OrionUO Assistant на русском.
+###OrionUO Assistant guide
 
 ***
 
