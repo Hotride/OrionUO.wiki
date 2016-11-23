@@ -2,7 +2,7 @@
 
 Формат команд:
 
-name requiredParameters [optionalParameters=defaultValue]
+**name** _**requiredParameters**_ [_optionalParameters=defaultValue_]
 
 - Info [serial=targetRequest]
 
