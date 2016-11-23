@@ -221,10 +221,11 @@ Type может быть: all (все сообщения), my/self (только
 При serial = 0 этот параметр не учитывается.
 Например: WaitJournal 'You put|You fail|too far' 15000 0 -1 sys
 
-- IfObj serial {property operator value}
+- IfObj serial {property operator value/prop}
 Сравнение информации о свойствах и характеристиках объекта.
+Для булевых типов может отсутствовать оператор и value/prop. Так же, возможна проверка отрицательных значений для булевых типов, например: !dead.
 Количество данных для сравнения может быть неограниченное количество, например:
-IfObj self hidden == 0 dead == 0 hits < 77 mana >= 100 poisoned != 0
+IfObj self !hidden !dead hits < 77 mana >= 20 poisoned
 ...
 EndIf
 
