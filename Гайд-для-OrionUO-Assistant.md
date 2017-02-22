@@ -24,10 +24,10 @@
 
 ***
 
-[Orion Assistant 1.0 alpha (старая версия)](https://github.com/Hotride/OrionUO/wiki/Гайд-для-OrionUO-Assistant-1.0-alpha-(старая-версия))
+[Команды для Orion Assistant 1.0 alpha (старая версия)](https://github.com/Hotride/OrionUO/wiki/Команды для Orion Assist)
 
 ***
 
-[Orion Assistant 2.0](https://github.com/Hotride/OrionUO/wiki/Гайд-для-OrionUO-Assistant-2.0)
+[Команды для Orion Assistant 2.0](https://github.com/Hotride/OrionUO/wiki/Команды для Orion Assistant 2.0)
 
 ***
