@@ -1,0 +1,41 @@
+###На этой странице вы можете найти информацию о функционале OrionUO Assistant 2.0 на русском.
+
+***
+
+[Команды для работы с поиском объектов](https://github.com/Hotride/OrionUO/wiki/Команды-для-работы-с-поиском-объектов-в-Orion-Assistant-2.0)
+
+[Команды для работы со списками](https://github.com/Hotride/OrionUO/wiki/Команды-для-работы-со-списками-в-Orion-Assistant-2.0)
+
+[Команды для работы с объектами](https://github.com/Hotride/OrionUO/wiki/Команды-для-работы-с-объектами-в-Orion-Assistant-2.0)
+
+[Команды без категории (взаимодействие с миром и т.п.)](https://github.com/Hotride/OrionUO/wiki/Команды-для-работы-взаимодействия-с-миром-в-Orion-Assistant-2.0)
+
+[Команды для работы с одеждой](https://github.com/Hotride/OrionUO/wiki/Команды-для-работы-с-одеждой-в-Orion-Assistant-2.0)
+
+[Команды для работы с перемещением персонажа](https://github.com/Hotride/OrionUO/wiki/Команды-для-работы-с-перемещением-персонажа-в-Orion-Assistant-2.0)
+
+[Команды для работы с прицелами](https://github.com/Hotride/OrionUO/wiki/Команды-для-работы-с-прицелами-в-Orion-Assistant-2.0)
+
+[Команды для работы с журналом](https://github.com/Hotride/OrionUO/wiki/Команды-для-работы-с-журналом-в-Orion-Assistant-2.0)
+
+[Команды для работы с меню](https://github.com/Hotride/OrionUO/wiki/Команды-для-работы-с-меню-в-Orion-Assistant-2.0)
+
+[Команды для работы с гампами](https://github.com/Hotride/OrionUO/wiki/Команды-для-работы-с-гампами-в-Orion-Assistant-2.0)
+
+[Команды для работы со скриптами](https://github.com/Hotride/OrionUO/wiki/Команды-для-работы-со-скриптами-в-Orion-Assistant-2.0)
+
+[Команды для работы с файлами](https://github.com/Hotride/OrionUO/wiki/Команды-для-работы-с-файлами-в-Orion-Assistant-2.0)
+
+[Команды для работы с текстовым окном](https://github.com/Hotride/OrionUO/wiki/Команды-для-работы-с-текстовым-окном-в-Orion-Assistant-2.0)
+
+[Команды для работы с опциями клиента](https://github.com/Hotride/OrionUO/wiki/Команды-для-работы-с-опциями-клиента-в-Orion-Assistant-2.0)
+
+***
+
+[Класс игрового объекта](https://github.com/Hotride/OrionUO/wiki/Класс-игрового-объекта-в-Orion-Assistant-2.0)
+
+[Класс игрового персонажа](https://github.com/Hotride/OrionUO/wiki/Класс-игрового-персонажа-в-Orion-Assistant-2.0)
+
+[Класс сообщения журнала](https://github.com/Hotride/OrionUO/wiki/Класс-сообщения-журнала-в-Orion-Assistant-2.0)
+
+***
