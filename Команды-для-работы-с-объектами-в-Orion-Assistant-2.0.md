@@ -1,0 +1,95 @@
+#Группа команд для работы с объектами для Orion Assistant 2.0.
+
+Формат команд:
+
+**NameSpace**.**name**(_**requiredParameters**_, [_optionalParameters=defaultValue_]);
+
+***
+
+- void Orion.Info(['serial'=targetRequest]);
+
+Вывод информации о объекте serial в текстовое окно.
+
+Без параметров вызывает прицел для наведения на желаемый объект.
+
+***
+
+- void Orion.InfoTile(['lasttile'=targetRequest]);
+
+Вывод информации о 'lasttile' (тайл, на который был наведен прицел в клиенте в последний раз) в текстовое окно.
+
+Без параметров вызывает прицел для наведения на желаемый тайл.
+
+***
+
+- void Orion.Click(['serial'=self]);
+
+Запрос клика на объект serial.
+
+***
+
+- void Orion.UseObject(['serial'=self]);
+
+Запрос использования (даблклик) объекта serial.
+
+***
+
+- void Orion.GetStatus(['serial'=self]);
+
+Запрос статуса объекта serial.
+
+***
+
+- void Orion.Attack('serial');
+
+Запрос атаки объекта serial.
+
+***
+
+- void Orion.Hide(['serial'=targetRequest]);
+
+Спрятать объект serial.
+
+Без параметров вызывает прицел для указания объекта.
+
+***
+
+- void Orion.RenameMount('serial', 'new name');
+
+Переименовать принадлежащее вам животное serial.
+
+***
+
+- void Orion.Drop(['serial'=targetRequest], [count=0(all)], [x=-1, y=-1, z=0]);
+
+Бросить предмет serial количеством count в координаты x, y, z в мире, без параметров вызывает прицел.
+
+***
+
+- void Orion.DropHere(['serial'=targetRequest], [count=0(all)]);
+
+Сбросить предмет serial под ноги количеством count. Без параметров вызывает прицел для указания желаемого объекта, без параметров вызывает прицел.
+
+***
+
+- void Orion.MoveItem(['serial'=targetRequest], [count=0(all)], ['container'=backpack], [x=-1, y=-1], [z=0]);
+
+Переместить объект serial количеством count в контейнер container по координатам x, y, z (z при броске на землю), без параметров вызывает прицел.
+
+***
+
+- int Orion.GetDistance('serial');
+
+Возвращает дистанцию до объекта.
+
+***
+
+- int Orion.GetDistance(x, y);
+
+Возвращает дистанцию до координат.
+
+***
+
+- void Orion.BandageSelf();
+
+Перебинтоваться.
