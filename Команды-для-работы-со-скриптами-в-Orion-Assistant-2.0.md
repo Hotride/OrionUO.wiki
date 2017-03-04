@@ -26,15 +26,25 @@
 
 ***
 
-- void Orion.Exec('functionName', [oneScriptRunning=false]);
+- void Orion.Exec('functionName', [oneScriptRunning=false], [argumentsList]);
 
-Запустить функцию с возможностью одиночного запуска (если уже есть рабочая функция с таким же названием - не запустится повторно).
+Запустить функцию.
+
+- - functionName - Имя запускаемой функции.
+
+- - oneScriptRunning - Проверять наличие запущенного экземпляра функции с таким же названием и предотвращать повторное выполнение.
+
+- - argumentsList - Список параметров функции.
 
 ***
 
-- void Orion.Terminate('functionName');
+- void Orion.Terminate('functionName', ['functionsSave']);
 
-Завершить выполнение всех скриптов с названием scriptName.
+Завершить выполнение скрипта. Регистр названий функций важен!!!
+
+- - functionName - Название функции для завершщения. Завершает все функции с таким именем. Если указано 'all' - завершает все функции, кроме указанных в functionsSave.
+
+- - functionsSave - Функции, которые не нужно завершать, указываются через '|' например Orion.Terminate('all', 'Heal|Loot|CheckMana') - завершит все работающие фукнции, кроме Heal, Loot, CheckMana.
 
 ***
 
