@@ -26,7 +26,7 @@
 
 Возвращает реальное значение serial.
 
-То есть Orion.GetSerial(self) или Orion.GetSerial(lastcontainer) - вернет серийник '0x12345678'
+То есть Orion.GetSerial(self) или Orion.GetSerial(lastcontainer) - вернет серийник игрока 0x12345678
 
 ***
 
@@ -101,3 +101,45 @@
 - void Orion.BandageSelf();
 
 Перебинтоваться.
+
+***
+
+- String ClientLastTarget();
+
+Получить состояние глобальной переменной клиента LastTarget.
+
+Результат: Строка с серийником.
+
+***
+
+- void ClientLastTarget(serial);
+
+Установить состояние глобальной переменной клиента LastTarget на serial.
+
+***
+
+- String ClientLastAttack();
+
+Получить состояние глобальной переменной клиента LastAttack
+
+Результат: Строка с серийником.
+
+***
+
+- void ClientLastAttack(serial);
+
+Установить состояние глобальной переменной клиента LastAttack на serial.
+
+***
+
+- String TargetSystemSerial();
+
+Получить состояние глобальной переменной клиента TargetSystemSerial (от новой системы таргетов).
+
+Результат: Строка с серийником.
+
+***
+
+- void TargetSystemSerial(serial);
+
+Установить состояние глобальной переменной клиента TargetSystemSerial (от новой системы таргетов) на serial.
