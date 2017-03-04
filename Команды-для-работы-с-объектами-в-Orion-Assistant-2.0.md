@@ -22,6 +22,14 @@
 
 ***
 
+- String Orion.GetSerial('serial');
+
+Возвращает реальное значение serial.
+
+То есть Orion.GetSerial(self) или Orion.GetSerial(lastcontainer) - вернет серийник '0x12345678'
+
+***
+
 - void Orion.Click(['serial'=self]);
 
 Запрос клика на объект serial.
