@@ -24,10 +24,6 @@
 
 ***
 
-[Команды для Orion Assistant 1.0 alpha (старая версия)](https://github.com/Hotride/OrionUO/wiki/Команды-для-Orion-Assist)
-
-***
-
 [Команды для Orion Assistant 2.0](https://github.com/Hotride/OrionUO/wiki/Команды-для-Orion-Assistant-2.0)
 
 ***
