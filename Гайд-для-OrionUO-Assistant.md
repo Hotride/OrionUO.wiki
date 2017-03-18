@@ -4,7 +4,7 @@
 
 [Закладка Main](https://github.com/Hotride/OrionUO/wiki/Закладка-main)
 
-[Закладка Display -> Configuration](https://github.com/Hotride/OrionUO/wiki/Закладка-Main----Configuration)
+[Закладка Display -> Configuration](https://github.com/Hotride/OrionUO/wiki/Закладка-Display----Configuration)
 
 [Закладка Display -> Items editor](https://github.com/Hotride/OrionUO/wiki/Закладка-Display----Items-editor)
 
@@ -14,11 +14,21 @@
 
 [Закладка Lists -> Objects](https://github.com/Hotride/OrionUO/wiki/Закладка-Lists----Objects)
 
-[Закладка Macros -> Macros](https://github.com/Hotride/OrionUO/wiki/Закладка-Macros----Macros)
+[Закладка Lists -> Find](https://github.com/Hotride/OrionUO/wiki/Закладка-Lists----Find)
 
-[Закладка Macros -> Hotkeys](https://github.com/Hotride/OrionUO/wiki/Закладка-Macros----Hotkeys)
+[Закладка Lists -> Ignore](https://github.com/Hotride/OrionUO/wiki/Закладка-Lists----Ignore)
+
+[Закладка Lists -> Friends](https://github.com/Hotride/OrionUO/wiki/Закладка-Lists----Friends)
+
+[Закладка Lists -> Enemies](https://github.com/Hotride/OrionUO/wiki/Закладка-Lists----Enemies)
+
+[Закладка Scripts -> Scripts](https://github.com/Hotride/OrionUO/wiki/Закладка-Scripts----Scripts)
+
+[Закладка Scripts -> Hotkeys](https://github.com/Hotride/OrionUO/wiki/Закладка-Scripts----Hotkeys)
 
 [Закладка Agents -> Dress](https://github.com/Hotride/OrionUO/wiki/Закладка-Agents----Dress)
+
+[Закладка Agents -> Party](https://github.com/Hotride/OrionUO/wiki/Закладка-Agents----Party)
 
 [Закладка Skills](https://github.com/Hotride/OrionUO/wiki/Закладка-Skills)
 
