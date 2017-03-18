@@ -1,6 +1,6 @@
-#Закладка Display -> Group editor
+# Закладка Display -> Group editor
 
-![main](http://www.imageup.ru/img198/2606237/4.png)
+![display_group_editor](http://www.imageup.ru/img290/2713056/tab_display_groupeditor.png)
 
 Группы используются для быстрой смены заголовкой, или включения определенных групп объектов (например реагенты, свитки, бутылки) в какую-либо из групп (что бы не писать их в каждой группе заново - достаточно указать что хотим отобразить группу {group name}).
 
