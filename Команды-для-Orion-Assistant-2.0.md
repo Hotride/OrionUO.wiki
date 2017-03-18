@@ -40,6 +40,6 @@
 
 [Класс сообщения журнала](https://github.com/Hotride/OrionUO/wiki/Класс-сообщения-журнала-в-Orion-Assistant-2.0)
 
-[Класс предмета меню](https://github.com/Hotride/OrionUO/wiki/Класс-предмета-меню-в-Orion-Assistant-2.0)
+[Класс объекта меню](https://github.com/Hotride/OrionUO/wiki/Класс-объекта-меню-в-Orion-Assistant-2.0)
 
 ***
