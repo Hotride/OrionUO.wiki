@@ -1,5 +1,6 @@
-#Закладка Agents -> Dress
-![main](http://www.imageup.ru/img198/2606251/9.png)
+# Закладка Agents -> Dress
+
+![agents_dress](http://www.imageup.ru/img290/2713077/tab_agents_dress.png)
 
 1) Список сохраненных наборов.
 
