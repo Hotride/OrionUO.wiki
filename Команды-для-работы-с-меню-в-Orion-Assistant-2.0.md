@@ -21,3 +21,31 @@
 - void Orion.CancelWaitMenu();
 
 Отмена ожидания меню.
+
+***
+
+- int Orion.MenuCount();
+
+Информация о количестве открытых меню.
+
+Результат: количество открытых меню.
+
+***
+
+- MenuObject Orion.GetMenu('name');
+
+Получить объект меню.
+
+Результат: объект типа MenuObject или null, если меню с указанным именем не существует.
+
+***
+
+- void Orion.SelectMenu('name', 'itemName');
+
+Произвести выбор в открытом в клиенте меню name предмета с именем itemName.
+
+***
+
+- void Orion.CloseMenu('name');
+
+Закрыть открытое в клиенте меню name.
