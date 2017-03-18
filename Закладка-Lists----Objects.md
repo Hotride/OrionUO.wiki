@@ -1,8 +1,8 @@
-#Закладка Lists -> Objects
+# Закладка Lists -> Objects
 
-![main](http://www.imageup.ru/img198/2606239/6.png)
+![lists_objects](http://www.imageup.ru/img290/2713059/tab_lists_objects.png)
 
-Объекты, для использования в макросах.
+Объекты, для использования в скриптах.
 
 1) Список объектов.
 
