@@ -1,6 +1,6 @@
 #Закладка Skills
 
-![main](http://www.imageup.ru/img198/2606252/10.png)
+![skills](http://www.imageup.ru/img290/2713084/tab_skills.png)
 
 1) Список навыков.
 
