@@ -169,3 +169,11 @@ text - Текст сообщения.
 - void Orion.Say('text');
 
 Произнести в чате 'text'
+
+***
+
+- void Orion.BuffExists('name');
+
+Проверка наличия баффов по имени или Graphic.
+
+Результат: true если бафф есть.
