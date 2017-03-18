@@ -1,6 +1,6 @@
-# Main -> Configuration.
+# Display -> Configuration.
 
-![main](http://www.imageup.ru/img198/2606234/2.png)
+![display_configuration](http://www.imageup.ru/img290/2713053/tab_display_configuration.png)
 
 1) Display data on title - Отображение информации в заголовке клиента.
 
