@@ -1,6 +1,6 @@
-#Закладка Display -> Items editor
+# Закладка Display -> Items editor
 
-![main](http://www.imageup.ru/img198/2606235/3.png)
+![display_items_editor](http://www.imageup.ru/img290/2713054/tab_display_itemseditor.png)
 
 Объекты отображения используются для уменьшения объема видимого текста в заголовке.
 
