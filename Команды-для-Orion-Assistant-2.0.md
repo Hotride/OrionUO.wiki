@@ -28,6 +28,8 @@
 
 [Команды для работы с текстовым окном](https://github.com/Hotride/OrionUO/wiki/Команды-для-работы-с-текстовым-окном-в-Orion-Assistant-2.0)
 
+[Команды для работы с окном торговли](https://github.com/Hotride/OrionUO/wiki/Команды-для-работы-с-окном-торговли-в-Orion-Assistant-2.0)
+
 [Команды для работы с опциями клиента](https://github.com/Hotride/OrionUO/wiki/Команды-для-работы-с-опциями-клиента-в-Orion-Assistant-2.0)
 
 ***
@@ -37,5 +39,7 @@
 [Класс игрового персонажа](https://github.com/Hotride/OrionUO/wiki/Класс-игрового-персонажа-в-Orion-Assistant-2.0)
 
 [Класс сообщения журнала](https://github.com/Hotride/OrionUO/wiki/Класс-сообщения-журнала-в-Orion-Assistant-2.0)
+
+[Класс предмета меню](https://github.com/Hotride/OrionUO/wiki/Класс-предмета-меню-в-Orion-Assistant-2.0)
 
 ***
