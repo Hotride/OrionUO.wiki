@@ -1,8 +1,8 @@
-#Закладка Lists -> Types
+# Закладка Lists -> Types
 
-![main](http://www.imageup.ru/img198/2606238/5.png)
+![lists_types](http://www.imageup.ru/img290/2713058/tab_lists_types.png)
 
-Типы, для использования в макросах/заголовках.
+Типы, для использования в скриптах/заголовках.
 
 1) Список типов.
 
