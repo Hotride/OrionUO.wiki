@@ -6,6 +6,50 @@
 
 ***
 
+flags - фильтры поиска:
+
+- fast - поиск останавливается на первом найденном объекте;
+
+- near - поиск ближайшего объекта к персонажу;
+
+- mobile - поиск только живых существ;
+
+- item - поиск только неодушевленных предметов;
+
+- human - поиск только гуманоидных созданий, типы: 0x0190-0x0193, 0x03DB, 0x03DF и 0x03E2;
+
+- live - поиск только живых существ;
+
+- dead - поиск только мертвых существ, типы: 0x0192 и 0x0193.
+
+_При использовании human, live или dead - флаг mobile выставляется автоматически_
+
+***
+
+notoriety - Злобность искомого персонажа.
+
+- innocent/blue
+
+- friendly/green
+
+- gray
+
+- criminal
+
+- enemy/orange
+
+- murderer/red
+
+- invulnerable/yellow
+
+***
+
+distance - Дистанция поиска.
+
+Помимо числовых значений может принимать строковые константы: finddistance, usedistance, opencorpsedistance.
+
+***
+
 - void Orion.UseType('graphic', ['color'=0xFFFF], ['container'=self], [recurse=true]);
 
 Поиск объекта по типу и цвету в контейнере.
@@ -20,7 +64,7 @@
 
 ***
 
-- void Orion.UseFromGround('graphic', ['color'=0xFFFF], ['distance'=useObjectsDistance], 'flags');
+- void Orion.UseFromGround('graphic', ['color'=0xFFFF], ['distance'=useObjectsDistance], ['flags']);
 
 Поиск объекта по типу и цвету на земле.
 
@@ -28,9 +72,37 @@
 
 - - color - Цвет или список цветов для поиска. 0xFFFF игнорируется.
 
-- - distance - Дистанция поиска. Помимо числовых значений может принимать строковые константы: finddistance, usedistance, opencorpsedistance.
+- - distance - Дистанция поиска.
 
-- - flags - Флаги фильтров поиска: fast - поиск останавливается на первом найденном объекте, near - поиск ближайшего объекта к персонажу, mobile - поиск только живых существ, item - поиск только неодушевленных предметов.
+- - flags - Флаги фильтров поиска.
+
+***
+
+- bool Orion.UseTypeList('listName', ['container'=self], [recurse=true]);
+
+Поиск объекта по списку поиска в контейнере.
+
+- - listName - Имя списка поиска.
+
+- - container - Контейнер, в котором производится поиск.
+
+- - recurse - Рекурсивный поиск по подконтейнерам.
+
+Результат: true если объект нашелся и был использован.
+
+***
+
+- bool Orion.UseFromGroundList('listName', ['distance'=useObjectsDistance], ['flags']);
+
+Поиск объекта по списку поиска на земле.
+
+- - listName - Имя списка поиска.
+
+- - distance - Дистанция поиска.
+
+- - flags - Флаги фильтров поиска.
+
+Результат: true если объект нашелся и был использован.
 
 ***
 
@@ -44,11 +116,11 @@
 
 - - container - Контейнер, в котором производится поиск.
 
-- - flags - Флаги фильтров поиска: fast - поиск останавливается на первом найденном объекте, near - поиск ближайшего объекта к персонажу, mobile - поиск только живых существ, item - поиск только неодушевленных предметов.
+- - flags - Флаги фильтров поиска.
 
-- - distance - Дистанция поиска. Помимо числовых значений может принимать строковые константы: finddistance, usedistance, opencorpsedistance.
+- - distance - Дистанция поиска.
 
-- - notoriety - Злобность искомого персонажа. innocent/blue, friendly/green, gray, criminal, enemy/orange, murderer/red, invulnerable/yellow
+- - notoriety - Злобность искомого персонажа.
 
 - - recurse - Рекурсивный поиск по подконтейнерам.
 
@@ -84,7 +156,7 @@
 
 - - container - Контейнер, в котором производится поиск.
 
-- - distance - Дистанция поиска. Помимо числовых значений может принимать строковые константы: finddistance, usedistance, opencorpsedistance.
+- - distance - Дистанция поиска.
 
 - - recurse - Рекурсивный поиск по подконтейнерам.
 
@@ -112,11 +184,11 @@
 
 - - container - Контейнер, в котором производится поиск.
 
-- - flags - Флаги фильтров поиска: fast - поиск останавливается на первом найденном объекте, near - поиск ближайшего объекта к персонажу, mobile - поиск только живых существ, item - поиск только неодушевленных предметов.
+- - flags - Флаги фильтров поиска.
 
-- - distance - Дистанция поиска. Помимо числовых значений может принимать строковые константы: finddistance, usedistance, opencorpsedistance.
+- - distance - Дистанция поиска.
 
-- - notoriety - Злобность искомого персонажа. innocent/blue, friendly/green, gray, criminal, enemy/orange, murderer/red, invulnerable/yellow
+- - notoriety - Злобность искомого персонажа.
 
 - - recurse - Рекурсивный поиск по подконтейнерам.
 
