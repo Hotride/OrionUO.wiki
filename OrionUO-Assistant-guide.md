@@ -18,7 +18,7 @@
 
 [Lists -> Ignore tab](https://github.com/Hotride/OrionUO/wiki/Lists----Ignore-tab)
 
-[Lists -> Friends tab] (https://github.com/Hotride/OrionUO/wiki/Lists----Friends-tab)
+[Lists -> Friends tab](https://github.com/Hotride/OrionUO/wiki/Lists----Friends-tab)
 
 [Macros -> Macros tab](https://github.com/Hotride/OrionUO/wiki/Macros---Macros-tab)
 
