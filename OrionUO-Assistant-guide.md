@@ -2,7 +2,7 @@
 
 ***
 
-[Main tab](https://github.com/Hotride/OrionUO/wiki/Main tab)
+[Main tab](https://github.com/Hotride/OrionUO/wiki/Main-tab)
 
 [Display -> Configuration tab](https://github.com/Hotride/OrionUO/wiki/Display -> Configuration tab)
 
