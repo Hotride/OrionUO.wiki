@@ -16,6 +16,8 @@
 
 [Lists -> Find tab](https://github.com/Hotride/OrionUO/wiki/Lists----Find-tab)
 
+[Lists -> Ignore tab](https://github.com/Hotride/OrionUO/wiki/Lists----Ignore-tab)
+
 [Macros -> Macros tab](https://github.com/Hotride/OrionUO/wiki/Macros---Macros-tab)
 
 [Macros -> Hotkeys tab](https://github.com/Hotride/OrionUO/wiki/Macros---Hotkeys-tab)
