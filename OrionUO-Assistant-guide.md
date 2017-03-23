@@ -14,6 +14,8 @@
 
 [Lists -> Objects tab](https://github.com/Hotride/OrionUO/wiki/Lists---Objects-tab)
 
+[Lists -> Find tab](https://github.com/Hotride/OrionUO/wiki/Lists----Find-tab)
+
 [Macros -> Macros tab](https://github.com/Hotride/OrionUO/wiki/Macros---Macros-tab)
 
 [Macros -> Hotkeys tab](https://github.com/Hotride/OrionUO/wiki/Macros---Hotkeys-tab)
