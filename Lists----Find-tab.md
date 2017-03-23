@@ -38,7 +38,7 @@ Additionally, you can specify some filters for them:
 
 - !value - not equal to the value
 - <value - less than the value
-- > value - more than the value
+- ">"value - more than the value
 
 For instance:
 
