@@ -2,7 +2,7 @@
 
 ![display_group_editor](http://www.imageup.ru/img290/2713056/tab_display_groupeditor.png)
 
-Groups tab is used to quickly change the title or either to include certain groups of objects (For instance: reagents, scrolls, bottles) in any of the groups. Can be useful if you do not want to write these objects over and over again - just specify the group {group name} that you want to display.
+Group editor tab is used to quickly change the title or to include certain groups of objects (For instance: reagents, scrolls, bottles) in any of the groups. Can be useful if you do not want to write these objects over and over again - just specify the group {group name} that you want to display.
 
 All groups, which were created, can be applied to all characters.
 
