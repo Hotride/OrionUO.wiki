@@ -6,9 +6,9 @@
 
 [Display -> Configuration tab](https://github.com/Hotride/OrionUO/wiki/Display---Configuration-tab)
 
-[Display -> Items editor tab](https://github.com/Hotride/OrionUO/wiki/Display---Items editor-tab)
+[Display -> Items editor tab](https://github.com/Hotride/OrionUO/wiki/Display---Items-editor-tab)
 
-[Display -> Group editor tab](https://github.com/Hotride/OrionUO/wiki/Display---Group editor-tab)
+[Display -> Group editor tab](https://github.com/Hotride/OrionUO/wiki/Display---Group-editor-tab)
 
 [Lists -> Types tab](https://github.com/Hotride/OrionUO/wiki/Lists---Types-tab)
 
