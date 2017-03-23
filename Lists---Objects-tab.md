@@ -6,7 +6,7 @@ Objects that can be applied in scripts.
 
 1) List of the objects.
 
-2) Name - name of the object.
+2) Name - a name of the object.
 
 3) Add object - add a new object with the entered data.
 
