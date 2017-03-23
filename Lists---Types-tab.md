@@ -6,7 +6,7 @@ Types, for use in scripts / headers.
 
 1) List of types.
 
-2) Name - name of the type.
+2) Name - a name of the type.
 
 3) Add type - add a new object with the entered data.
 
