@@ -1,6 +1,6 @@
 # Main
 
-![main](http://www.imageup.ru/img198/2606232/1.png)
+![main](http://www.imageup.ru/img290/2713050/tab_main.png)
 
 1) List of options:
 
@@ -23,6 +23,12 @@ Open doors - Automatically opens closed doors ( not working yet ).
 Corpse tracker - Displays quest arrow after death. It'll show you direction to your corpse.
 
 Stay on top - Assistant window will always stay on top.
+
+Fast rotation - accelerates a rotation of the character.
+
+Recurse containers search - container search is recursive by default (search in packages).
+
+Minimize to tray - minimise the assistant window in system tray.
 
 2) Assistant messages show: - What kind of assistant messages should be displayed on the screen:
 
@@ -47,3 +53,5 @@ Stay on top - Assistant window will always stay on top.
 9) Use items delay - Default items usage delay in ms.
 
 10) Assist window opacity - Sets opacity for assistant and it's sub-windows.
+
+11) Save configuration - save the current configuration.
