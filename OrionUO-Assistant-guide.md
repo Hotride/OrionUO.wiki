@@ -20,6 +20,8 @@
 
 [Lists -> Friends tab](https://github.com/Hotride/OrionUO/wiki/Lists----Friends-tab)
 
+[Lists -> Enemies tab](https://github.com/Hotride/OrionUO/wiki/Lists----Enemies-tab)
+
 [Macros -> Macros tab](https://github.com/Hotride/OrionUO/wiki/Macros---Macros-tab)
 
 [Macros -> Hotkeys tab](https://github.com/Hotride/OrionUO/wiki/Macros---Hotkeys-tab)
