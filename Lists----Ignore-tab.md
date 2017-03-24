@@ -10,9 +10,9 @@ Ignore lists that can be applied in scripts.
 
 3) Name - name of the ignore list.
 
-4) Add list - add a new list.
+4) Add list - to add a new list.
 
-5) Edit selected list - save changes to the selected list.
+5) Edit selected list - to save changes to the selected list.
 
 6) Remove list
 
@@ -22,13 +22,13 @@ Ignore lists that can be applied in scripts.
 
 9) Comment - a comment to the object (optional).
 
-10) Add item - add a new item to the selected list.
+10) Add item - to add a new item to the selected list.
 
-11) Edit selected item - save changes to the selected item in the selected list.
+11) Edit selected item - to save changes to the selected item in the selected list.
 
-12) Remove item - remove the item from the selected list.
+12) Remove item - to remove the item from the selected list.
 
-13) Item from target - specify the object by using a target in the client from which you want to read the information.
+13) Item from target - to specify the object by using a target in the client from which you want to read the information.
 
 ***
 
