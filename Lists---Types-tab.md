@@ -8,12 +8,12 @@ Types, for use in scripts / headers.
 
 2) Name - a name of the type.
 
-3) Add type - add a new object with the entered data.
+3) Add type - to add a new object with the entered data.
 
-4) Edit selected type - save changes to the selected object.
+4) Edit selected type - to save changes to the selected object.
 
-5) Remove type - delete the object.
+5) Remove type
 
-6) Type - type in the format 0x0000.
+6) Type - the type in the format 0x0000.
 
-7) Type from target - specify the object by using a target in the client from which you want to read the type information.
+7) Type from target - to specify the object by using a target in the client from which you want to read the type information.
