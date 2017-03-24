@@ -4,11 +4,11 @@
 
 Friends list for use in various systems and scripts.
 
-1) List of friends.
+1) List of the friends.
 
-2) Name - a nme of the friend.
+2) Name - a name of the friend.
 
-3) Add friend - add a bew friend with the entered data.
+3) Add friend - add a new friend with the entered data.
 
 4) Edit selected friend - save changes to the selected friend.
 
