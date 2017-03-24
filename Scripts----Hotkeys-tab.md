@@ -8,7 +8,7 @@
 
 3) Pass keys to the UO client.
 
-4) On/Off hotkeys - enable / disable the use of all hotkeys.
+4) On/Off hotkeys - to enable / disable the use of all hotkeys.
 
 5) On/Off hotkey - hotkey that can be used to switch On / Off mode.
 
@@ -16,12 +16,12 @@
 
 7) Script - the name of the script from the list for use by pressing the hotkey.
 
-8) Add hotkey - add a new hotkey with the entered data.
+8) Add hotkey - to add a new hotkey with the entered data.
 
-9) Edit selected hotkey - save changes to the selected hotkey.
+9) Edit selected hotkey - to save changes to the selected hotkey.
 
 10) Remove hotkey
 
-11) Run one script - prevents restarting of the scripts. Only one script can be started at a time.
+11) Run one script - to prevent scripts from restarting. Only one script can be started at a time.
 
-12) Short script body - small editor for short scripts, to avoid small functions creation. Editor fully supports the functionality of the loaded script file.
+12) Short script body - small editor for short scripts, to avoid creation of the small functions . Editor fully supports the functionality of the loaded script file.
