@@ -4,7 +4,7 @@
 
 1) List of used hotkeys.
 
-2) Command prefix - prefix for using commands in-game, maximum 5 characters.
+2) Command prefix - in-game prefix for commands, maximum 5 characters.
 
 3) Pass keys to the UO client.
 
