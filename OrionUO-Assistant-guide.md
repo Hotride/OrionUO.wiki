@@ -24,7 +24,7 @@
 
 [Scripts -> Scripts tab](https://github.com/Hotride/OrionUO/wiki/Scripts----Scripts-tab)
 
-[Macros -> Hotkeys tab](https://github.com/Hotride/OrionUO/wiki/Macros---Hotkeys-tab)
+[Scripts -> Hotkeys tab](https://github.com/Hotride/OrionUO/wiki/Scripts----Hotkeys-tab)
 
 [Agents -> Dress tab](https://github.com/Hotride/OrionUO/wiki/Agents---Dress-tab)
 
