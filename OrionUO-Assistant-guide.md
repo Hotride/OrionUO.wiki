@@ -28,6 +28,8 @@
 
 [Agents -> Dress tab](https://github.com/Hotride/OrionUO/wiki/Agents---Dress-tab)
 
+[Agents -> Party tab](https://github.com/Hotride/OrionUO/wiki/Agents----Party-tab)
+
 [Skills tab](https://github.com/Hotride/OrionUO/wiki/Skills-tab)
 
 ***
