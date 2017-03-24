@@ -10,7 +10,7 @@
 
 // - comments.
 
-//--#text - can be used to display category (highlighted in gray) in the list of scripts and hotkeys.
+//--#text - can be used to make a visible comment (highlighted in gray) in the list of scripts and hotkeys.
 
 ***
 
