@@ -10,9 +10,9 @@ All groups, which were created, can be applied to all characters.
 
 2) Name - the name of the group.
 
-3) Add Group - add a new group with the entered data.
+3) Add Group - to add a new group with the entered data.
 
-4) Edit selected group - save changes to the selected group.
+4) Edit selected group - to save changes to the selected group.
 
 5) Remove group
 
