@@ -14,11 +14,11 @@
 
 ***
 
-3) Start - start the selected script.
+3) Start - to start the selected script.
 
 4) Pause - set the execution of the selected script (Running scripts list) to pause.
 
-5) Stop - stop the selected script (Running scripts list).
+5) Stop - to stop the selected script (Running scripts list).
 
 6) Script file path - the path to the currently loaded script file.
 
@@ -26,6 +26,6 @@
 
 8) Open script editor.
 
-9) Script example - forum link to "Scripts" section.
+9) Script example - link to "Scripts" section. (forum)
 
 10) Record script - clicking record will record your actions in game and converted to a script. (in developing)
