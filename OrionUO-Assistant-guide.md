@@ -22,7 +22,7 @@
 
 [Lists -> Enemies tab](https://github.com/Hotride/OrionUO/wiki/Lists----Enemies-tab)
 
-[Scripts -> Scripts](https://github.com/Hotride/OrionUO/wiki/Scripts----Scripts-tab)
+[Scripts -> Scripts tab](https://github.com/Hotride/OrionUO/wiki/Scripts----Scripts-tab)
 
 [Macros -> Hotkeys tab](https://github.com/Hotride/OrionUO/wiki/Macros---Hotkeys-tab)
 
