@@ -1,4 +1,4 @@
-#Group of commands, which are not included in the categories (interaction with the world) for Orion Assistant 2.0.
+#A group of commands, which are not included in the categories (interaction with the world) for Orion Assistant 2.0.
 
 Command format:
 
