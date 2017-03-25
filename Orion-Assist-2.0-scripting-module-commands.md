@@ -28,6 +28,8 @@
 
 [Text window](https://github.com/Hotride/OrionUO/wiki/Text-window-Orion-Assistant-2.0)
 
+[Trade window](https://github.com/Hotride/OrionUO/wiki/Trade-window-Orion-Assistant-2.0.3)
+
 [Client options](https://github.com/Hotride/OrionUO/wiki/Client-options-Orion-Assistant-2.0)
 
 ***
