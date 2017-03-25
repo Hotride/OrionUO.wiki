@@ -18,7 +18,7 @@ Delete type.
 
 - void Orion.AddObject('objectName', ['objectValue'=targetRequest]);
 
-Add object or select object ( if objectValue isn't suggested
+Add object or select object (if objectValue isn't suggested)
 
 ***
 
