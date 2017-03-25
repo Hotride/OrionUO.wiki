@@ -1,4 +1,4 @@
-# A group of commands to work with object search functions for Orion Assistant 2.0.
+#A group of commands to work with object search functions for Orion Assistant 2.0.
 
 Command format:
 
