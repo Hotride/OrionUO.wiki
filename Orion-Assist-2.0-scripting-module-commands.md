@@ -18,7 +18,7 @@
 
 [Journal](https://github.com/Hotride/OrionUO/wiki/Journal-в-Orion-Assistant-2.0)
 
-[Menu](https://github.com/Hotride/OrionUO/wiki/Menu-в-Orion-Assistant-2.0)
+[Menu](https://github.com/Hotride/OrionUO/wiki/Menu--Orion-Assistant-2.0)
 
 [Gumps](https://github.com/Hotride/OrionUO/wiki/Gumps-Orion-Assistant-2.0)
 
