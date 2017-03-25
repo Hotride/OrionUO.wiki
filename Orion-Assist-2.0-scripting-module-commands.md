@@ -14,9 +14,9 @@
 
 [Character movement](https://github.com/Hotride/OrionUO/wiki/Character-movement-Orion-Assistant-2.0)
 
-[Targeting](https://github.com/Hotride/OrionUO/wiki/Targeting-в-Orion-Assistant-2.0)
+[Targeting](https://github.com/Hotride/OrionUO/wiki/Targeting-Orion-Assistant-2.0)
 
-[Journal](https://github.com/Hotride/OrionUO/wiki/Journal-в-Orion-Assistant-2.0)
+[Journal](https://github.com/Hotride/OrionUO/wiki/Journal-Orion-Assistant-2.0)
 
 [Menu](https://github.com/Hotride/OrionUO/wiki/Menu-Orion-Assistant-2.0)
 
