@@ -1,3 +1,5 @@
+#Group of commands to work with lists in Orion Assistant 2.0
+
 Command format:
 
 **NameSpace**.**name**(_**requiredParameters**_, [_optionalParameters=defaultValue_]);
