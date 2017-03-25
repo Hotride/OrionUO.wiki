@@ -1,4 +1,4 @@
-#Group of commands to work with lists in Orion Assistant 2.0
+#A group of commands to work with lists in Orion Assistant 2.0
 
 Command format:
 
