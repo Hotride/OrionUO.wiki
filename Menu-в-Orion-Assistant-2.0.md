@@ -1,0 +1,51 @@
+#A group of commands to work with menu for Orion Assistant 2.0.
+
+Command format:
+
+**NameSpace**.**name**(_**requiredParameters**_, [_optionalParameters=defaultValue_]);
+
+***
+
+- void Orion.InfoMenu();
+
+Display information about the content of the last menu in the journal that came from the server.
+
+***
+
+- void Orion.WaitMenu('prompt', 'choice');
+
+Waiting for the menu with the title 'prompt' to select object 'choice'.
+
+***
+
+- void Orion.CancelWaitMenu();
+
+Cancel the menu waiting.
+
+***
+
+- int Orion.MenuCount();
+
+Information about the number of open menus.
+
+Result: the amount of open menus.
+
+***
+
+- MenuObject Orion.GetMenu('nameOrIndex');
+
+Get the menu object by name/index.
+
+Result: the object of type MenuObject or null if the menu with the specified name or index does not exist.
+
+***
+
+- void Orion.SelectMenu('name', 'itemName');
+
+Make a choice in the client's open menu - 'name' of the item that named itemName.
+
+***
+
+- void Orion.CloseMenu('name');
+
+Close the open menu 'name' in the client.
