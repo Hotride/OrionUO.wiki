@@ -38,4 +38,6 @@
 
 [Journal message class](https://github.com/Hotride/OrionUO/wiki/Journal-message-class-Orion-Assistant-2.0)
 
+[Menu object class](https://github.com/Hotride/OrionUO/wiki/Menu-object-class-Orion-Assistant-2.0)
+
 ***
