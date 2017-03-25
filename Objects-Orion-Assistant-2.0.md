@@ -1,0 +1,161 @@
+#Group of commands to work with objects for Orion Assistant 2.0
+
+Command format:
+
+**NameSpace**.**name**(_**requiredParameters**_, [_optionalParameters=defaultValue_]);
+
+***
+
+- void Orion.Info(['serial'=targetRequest]);
+
+Display information about the object "serial" in a text box.
+
+Request target to be aimed at the desired object, if parameters were not specified.
+
+***
+
+- void Orion.InfoTile(['lasttile'=targetRequest]);
+
+Display information about 'lasttile' (tile, on which target was selected last time ) in the text box.
+
+Request target to be aimed at the desired tile, if parameters were not specified.
+
+***
+
+- String Orion.GetSerial('serial');
+
+Returns real value of the serial.
+
+For instance: Orion.GetSerial(self) or Orion.GetSerial(lastcontainer) - will return the serial of the player 0x12345678
+
+***
+
+- String Orion.GetGraphic('graphic');
+
+Return real value of "graphic".
+
+For instance: Orion.GetGraphic('bm') - will return type of blood moss, stated in Lists/Types
+
+***
+
+- String Orion.GetContainer('serial');
+
+Return serial of the object, in which an object with "serial" is located.
+
+Orion.GetContainer(self) will return 0xFFFFFFFF (worlds serial) or Orion.GetContainer(backpack) - will return serial of the player 0x12345678, since backpack container is the player, who's owning it.
+
+***
+
+- void Orion.Click(['serial'=self]);
+
+Request click for the object serial.
+
+***
+
+- void Orion.UseObject(['serial'=self]);
+
+Request to use (doubleclick) the object serial.
+
+***
+
+- void Orion.GetStatus(['serial'=self]);
+
+Request for the object serial status.
+
+***
+
+- void Orion.Attack('serial');
+
+Request to attack the object serial.
+
+***
+
+- void Orion.Hide(['serial'=targetRequest]);
+
+Hide the object serial.
+
+Request target selection for the object indication, if parameters were not specified.
+
+***
+
+- void Orion.RenameMount('serial', 'new name');
+
+Rename your mount "serial".
+
+***
+
+- void Orion.Drop(['serial'=targetRequest], [count=0(all)], [x=-1, y=-1, z=0]);
+
+Drop the item 'serial' with amount 'count' into coordinates x, y, z ; Use target if parameters were not specified.
+
+***
+
+- void Orion.DropHere(['serial'=targetRequest], [count=0(all)]);
+
+Drop the item 'serial' under the character with amount 'count'. Request target to be aimed at the desired object, if parameters were not specified.
+
+***
+
+- void Orion.MoveItem(['serial'=targetRequest], [count=0(all)], ['container'=backpack], [x=-1, y=-1], [z=0]);
+
+Move the object 'serial' with amount 'count' to the container 'container' into coordinates x, y, z (z when throwing on the ground), use target if parameters were not specified.
+
+***
+
+- int Orion.GetDistance('serial');
+
+Return distance to the object.
+
+***
+
+- int Orion.GetDistance(x, y);
+
+Return distance to the coordinates.
+
+***
+
+- void Orion.BandageSelf();
+
+Bandageself.
+
+***
+
+- String ClientLastTarget();
+
+Get the state of the global client variable LastTarget.
+
+Result: The string with the serial. 
+
+***
+
+- void ClientLastTarget(serial);
+
+Set the state of the client global variable LastTarget to the serial.
+
+***
+
+- String ClientLastAttack();
+
+Get the state of the global client variable LastAttack
+
+Result: The string with the serial.
+
+***
+
+- void ClientLastAttack(serial);
+
+Set the state of the global client variable LastAttack to the serial.
+
+***
+
+- String TargetSystemSerial();
+
+Get the state of the global client variable TargetSystemSerial (from new target system).
+
+Result: The string with the serial.
+
+***
+
+- void TargetSystemSerial(serial);
+
+Set the state of the global client variable TargetSystemSerial (from new target system) to the serial.
