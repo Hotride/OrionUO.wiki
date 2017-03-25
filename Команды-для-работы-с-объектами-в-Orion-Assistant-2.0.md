@@ -30,6 +30,22 @@
 
 ***
 
+- String Orion.GetGraphic('graphic');
+
+Возвращает реальное значение graphic.
+
+То есть Orion.GetGraphic('bm') - вернет тип blood moss, забитый в Lists/Types
+
+***
+
+- String Orion.GetContainer('serial');
+
+Возвращает серийник объекта, в котором расположен объект с серйником serial.
+
+То есть Orion.GetContainer(self) вернет 0xFFFFFFFF (так обозначается мир) или Orion.GetContainer(backpack) - вернет серийник игрока 0x12345678, т.к. контейнер пака это игрок, владеющий им
+
+***
+
 - void Orion.Click(['serial'=self]);
 
 Запрос клика на объект serial.
