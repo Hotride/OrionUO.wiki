@@ -72,7 +72,7 @@ Command format:
 
 Change the serial of bag for clothes on "serial".
 
-Request target to be aimed at the desired object without parameters.
+Request target to be aimed at the desired object, if parameters were not specified.
 
 ***
 
