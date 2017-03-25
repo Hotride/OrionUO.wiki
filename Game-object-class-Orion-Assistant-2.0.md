@@ -242,4 +242,4 @@ Result: true - if object is dead.
 
 - bool obj.Exists();
 
-Результат: true - if object does not exist.
+Result: true - if object does not exist.
