@@ -1,0 +1,41 @@
+#Journal message class for Orion Assistant 2.0.
+
+Command format:
+
+**NameSpace**.**name**(_**requiredParameters**_, [_optionalParameters=defaultValue_]);
+
+***
+
+- String msg.Serial();
+
+Result: Serial number of an Object, bounded with message.
+
+***
+
+- int msg.Timer();
+
+Result: Temporary mark of the message.
+
+***
+
+- String msg.Color();
+
+Result: Color of the message.
+
+***
+
+- String msg.Text();
+
+Result: Message text.
+
+***
+
+- int msg.Flags();
+
+Result: Message flags.
+
+***
+
+- int msg.FindTextID();
+
+Result: Text index in search request from 0 to the number of sets in request.
