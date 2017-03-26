@@ -10,28 +10,28 @@
 
 - Colored textual - As coloured text.
 
-- Golored graphical - As coloured text with possible images.
+- Colored graphical - As coloured text with possible images.
 
 2) Double image if item can be stacked.
 
-3) Hight font - Увеличить шрифт для вывода информации при Colored режиме.
+3) Hight font - Enlarge the font when Color mode enabled.
 
-4) Apply notoriety color on player name - Учитывать злобность персонажа в имени при Colored режиме.
+4) Apply notoriety color on player name - Consider the character's wickedness when Color mode enabled.
 
-5) Text color - Цвет текста разделителей.
+5) Text color - The color of the text delimiters.
 
-6) Background color - Цвет фона, если выбран 0 цвет - используется стандартный цвет окна, принятый в системе. Для черного цвета используйте цвет 000001.
+6) Background color - Background color, if color is 0 - the standard system window color is used. For black color use - 000001.
 
-7) Insert command - Вставить комманду из списка.
+7) Insert command - Insert a command from the list.
 
-8) Set title from group - Заменить сожержимое "Title data" на шаблок, занесенный в выбранную группу.
+8) Set title from group - Replace the content of "Title data" with the template entered in the selected group.
 
-9) Title data - Контент для отображения в заголовке.
+9) Title data - Content to display in the header.
 
-Элементы заголовка могут быть изменены непосредственно в тексте, используя атрибуты:
+Elements of the header can be changed in the text, using the attributes:
 
 "text", "id", "hue", "mincolor", "midcolor", "color", "background", "bgmincolor", "bgmidcolor", "bgcolor", "minval", "midval", "%"
 
-Например:
+For instance:
 
-Armor: {ar id=0x0123} Выведет в заголовок (при включенном Colored graphical) "Armor: <картинка><значение>".
+Output to the header (when Colored graphical is on) "Armor: <picture> <value>".
