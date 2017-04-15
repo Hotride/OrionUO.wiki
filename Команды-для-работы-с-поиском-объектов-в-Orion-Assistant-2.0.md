@@ -22,6 +22,8 @@ flags - фильтры поиска:
 
 - dead - поиск только мертвых существ, типы: 0x0192 и 0x0193.
 
+- injured - поиск объекта с наименьшим количеством ХП (работает только для FindFriend/FindEnemy).
+
 _При использовании human, live или dead - флаг mobile выставляется автоматически_
 
 ***
@@ -197,3 +199,23 @@ distance - Дистанция поиска.
 - GameObject Orion.ObjAtLayer('layerName', ['serial'=self]);
 
 Результат: объект типа GameObject в указанном слое у объекта serial или null.
+
+***
+
+- String Orion.FindFriend(['flags'=fast], ['distance'=searchObjectsDistance]);
+
+Поиск объекта по списку друзей.
+
+- - flags - Флаги фильтров поиска.
+
+- - distance - Дистанция поиска.
+
+***
+
+- String Orion.FindEnemy(['flags'=fast], ['distance'=searchObjectsDistance]);
+
+Поиск объекта по списку врагов.
+
+- - flags - Флаги фильтров поиска.
+
+- - distance - Дистанция поиска.
