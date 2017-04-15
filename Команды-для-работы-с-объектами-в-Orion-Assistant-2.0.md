@@ -26,7 +26,7 @@
 
 Возвращает реальное значение serial.
 
-То есть Orion.GetSerial(self) или Orion.GetSerial(lastcontainer) - вернет серийник игрока 0x12345678
+То есть Orion.GetSerial(self) или Orion.GetSerial(lastcontainer) - вернет серийник игрока или последнего открытого контейнера 0x12345678
 
 ***
 
@@ -159,3 +159,15 @@
 - void TargetSystemSerial(serial);
 
 Установить состояние глобальной переменной клиента TargetSystemSerial (от новой системы таргетов) на serial.
+
+***
+
+- void Orion.GetFriendsStatus();
+
+Запрос статуса друзей, находящихся в пределах видимости.
+
+***
+
+- void Orion.GetEnemiesStatus();
+
+Запрос статуса врагов, находящихся в пределах видимости.
