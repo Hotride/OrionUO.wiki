@@ -1,4 +1,4 @@
-#Группа команд для работы со списками ассиста для Orion Assistant 2.0.
+# Группа команд для работы со списками ассиста для Orion Assistant 2.0.
 
 Формат команд:
 
@@ -95,3 +95,59 @@
 - StringList Orion.GetEnemyList();
 
 Получить список серийников врагов.
+
+***
+
+- void Orion.AddFriend('friendName', ['serial'=targetRequest]);
+
+Добавить друга или вызвать прицел добавления друга (если значение serial не указано).
+
+***
+
+- void Orion.RemoveFriend('friendName');
+
+Удалить друга.
+
+***
+
+- void Orion.ClearFriendList();
+
+Очистить список друзей.
+
+***
+
+- void Orion.AddEnemy('enemyName', ['serial'=targetRequest]);
+
+Добавить врага или вызвать прицел добавления врага (если значение serial не указано).
+
+***
+
+- void Orion.RemoveEnemy('enemyName');
+
+Удалить врага.
+
+***
+
+- void Orion.ClearEnemyList();
+
+Очистить список врагов.
+
+***
+
+- void Orion.SetGlobal(name, value);
+
+Установить значение глобальной переменной name значением value. Тип переменной - всегда строка.
+
+***
+
+- String Orion.GetGlobal(name);
+
+Получить значение глобальной переменной name.
+
+Результат: Значение глобальной переменной name или пустая строка.
+
+***
+
+- void Orion.ClearGlobals();
+
+Очистить список глобальных переменных.
