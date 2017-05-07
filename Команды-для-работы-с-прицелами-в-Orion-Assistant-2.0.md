@@ -6,6 +6,20 @@
 
 ***
 
+graphicOrFlags - фильтры поиска:
+
+- mine - поиск тайлов пещеры;
+
+- tree - поиск тайлов деревьев для рубки;
+
+- water - поиск тайлов воды;
+
+- land - поиск только тайлов ландшафта;
+
+- any - Поиск любого тайла (приоритетнее статика, нежели ландшафт).
+
+***
+
 - bool Orion.HaveTarget();
 
 Есть ли прицел.
@@ -20,7 +34,7 @@
 
 ***
 
-- void Orion.WaitTargetType('graphic', ['color'=0xFFFF], ['container'=self], ['flags'], [recurse=true]);
+- void Orion.WaitTargetType('graphicOrFlags', ['color'=0xFFFF], ['container'=self], ['flags'], [recurse=true]);
 
 Установить ловушку прицела на объект, найденный поиском в контейнере.
 
@@ -36,7 +50,7 @@
 
 ***
 
-- void Orion.WaitTargetGround('graphic', ['color'=0xFFFF], ['distance'=searchObjectsDistance], ['flags']);
+- void Orion.WaitTargetGround('graphicOrFlags', ['color'=0xFFFF], ['distance'=searchObjectsDistance], ['flags']);
 
 Установить ловушку прицела на объект, найденный поиском на земле.
 
@@ -76,7 +90,7 @@
 
 ***
 
-- void Orion.WaitTargetTile('graphic', [x, y, z]);
+- void Orion.WaitTargetTile('graphicOrFlags', [x, y, z]);
 
 Установить ловушку прицела на землю.
 
@@ -90,7 +104,7 @@ z - Координата Z в мире
 
 ***
 
-- void Orion.WaitTargetTileRelative('graphic', [x, y, z]);
+- void Orion.WaitTargetTileRelative('graphicOrFlags', [x, y, z]);
 
 Установить ловушку прицела на землю, относительно персонажа.
 
@@ -116,7 +130,7 @@ z - Смещение координаты Z в мире
 
 ***
 
-- void Orion.TargetType('graphic', ['color'=0xFFFF], ['container'=self], ['flags'], [recurse=true]);
+- void Orion.TargetType('graphicOrFlags', ['color'=0xFFFF], ['container'=self], ['flags'], [recurse=true]);
 
 Навести прицел на объект, найденный поиском в контейнере.
 
@@ -132,7 +146,7 @@ z - Смещение координаты Z в мире
 
 ***
 
-- void Orion.TargetGround('graphic', ['color'=0xFFFF], ['distance'=searchObjectsDistance], ['flags']);
+- void Orion.TargetGround('graphicOrFlags', ['color'=0xFFFF], ['distance'=searchObjectsDistance], ['flags']);
 
 Навести прицел на объект, найденный поиском на земле.
 
@@ -172,7 +186,7 @@ z - Смещение координаты Z в мире
 
 ***
 
-- void Orion.TargetTile('graphic', [x, y, z]);
+- void Orion.TargetTile('graphicOrFlags', [x, y, z]);
 
 Навести прицел на землю.
 
@@ -186,7 +200,7 @@ z - Координата Z в мире
 
 ***
 
-- void Orion.TargetTileRelative('graphic', [x, y, z]);
+- void Orion.TargetTileRelative('graphicOrFlags', [x, y, z]);
 
 Навести прицел на землю, относительно персонажа.
 
