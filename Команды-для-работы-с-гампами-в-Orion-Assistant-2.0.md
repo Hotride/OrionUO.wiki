@@ -10,6 +10,8 @@
 
 Запрос меню помощи сервера.
 
+# Introduced in 2.0.7.0
+
 ***
 
 - void Orion.InfoGump([index=-1]);
