@@ -216,7 +216,7 @@ graphicOrFlags - фильтры поиска:
 
 # Introduced in 2.0.7.0
 
-- void Orion.ValidateTargetTile('graphicOrFlags', x, y);
+- bool Orion.ValidateTargetTile('graphicOrFlags', x, y);
 
 Проверить возможность наведения прицела на землю в указанных координатах.
 
@@ -226,9 +226,11 @@ graphicOrFlags - фильтры поиска:
 
 - - y - Координата Y в мире
 
+Результат: true если можно навести таргет.
+
 ***
 
-- void Orion.ValidateTargetTileRelative('graphicOrFlags', x, y);
+- bool Orion.ValidateTargetTileRelative('graphicOrFlags', x, y);
 
 Проверить возможность наведения прицела на землю, относительно персонажа.
 
@@ -237,3 +239,5 @@ graphicOrFlags - фильтры поиска:
 - - x - Смещение координаты X в мире
 
 - - y - Смещение координаты Y в мире
+
+Результат: true если можно навести таргет.
