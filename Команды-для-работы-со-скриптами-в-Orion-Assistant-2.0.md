@@ -53,3 +53,11 @@
 Проверка, запущен ли скрипт.
 
 Результат: true если скрипт запущен.
+
+***
+
+# Introduced in 2.0.7.0
+
+- void Orion.Launch('filePath', [arguments]);
+
+Запуск сторонней программы по пути filePath с параметрами arguments.
