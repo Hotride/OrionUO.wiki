@@ -229,3 +229,25 @@ color - Цвет текста
 Получить цвет замены текста персонажей мира.
 
 Результат: Цвет текста.
+
+***
+
+# Introduced in 2.0.7.0
+
+- void Orion.UseAbility('abilityName');
+
+Использование способности abilityName.
+
+abilityName может быть 'Primary', 'Secondary', реальное название способности (в контекстном меню редактора) или ее порядковый номер от '0' до '30'.
+
+***
+
+- void Orion.UseWrestlingDisarm();
+
+Использование способности Wrestling Disarm.
+
+***
+
+- void Orion.UseWrestlingStun();
+
+Использование способности Wrestling Stun.
