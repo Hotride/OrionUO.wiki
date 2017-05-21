@@ -66,6 +66,8 @@
 
 ***
 
+# Introduced in 2.0.7.0
+
 - JournalMessage Orion.LastJournalMessage();
 
 Получить последнее сообщение журнала ассиста.
