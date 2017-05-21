@@ -214,6 +214,8 @@ graphicOrFlags - фильтры поиска:
 
 ***
 
+# Introduced in 2.0.7.0
+
 - void Orion.ValidateTargetTile('graphicOrFlags', x, y);
 
 Проверить возможность наведения прицела на землю в указанных координатах.
