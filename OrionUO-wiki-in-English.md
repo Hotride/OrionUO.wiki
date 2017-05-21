@@ -2,4 +2,4 @@
 
 [Configuration editor guide](https://github.com/Hotride/OrionUO/wiki/Configuration-editor)
 
-[Orion Client Options](https://github.com/Hotride/OrionUO/wiki/Orion-Client-options)
+[Orion Client options](https://github.com/Hotride/OrionUO/wiki/Orion-Client-options)
