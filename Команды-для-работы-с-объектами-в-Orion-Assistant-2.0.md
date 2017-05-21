@@ -171,3 +171,21 @@
 - void Orion.GetEnemiesStatus();
 
 Запрос статуса врагов, находящихся в пределах видимости.
+
+***
+
+# Introduced in 2.0.7.0
+
+- PositionObject Orion.GetLastTargetPosition();
+
+Получить последние актуальные координаты для LastTarget, если объект исчез - вернутся координаты, где был этот объект в последний раз.
+
+Результат: Объект типа PositionObject.
+
+***
+
+- PositionObject Orion.GetLastAttackPosition();
+
+Получить последние актуальные координаты для LastAttack, если объект исчез - вернутся координаты, где был этот объект в последний раз.
+
+Результат: Объект типа PositionObject.
