@@ -159,3 +159,34 @@ Result: The string with the serial.
 - void TargetSystemSerial(serial);
 
 Set the state of the global client variable TargetSystemSerial (from new target system) to the serial.
+
+***
+
+- void Orion.GetFriendsStatus();
+
+Retrieves statuses of all friends in update range ( required to get updates about their hp etc. ).
+
+***
+
+- void Orion.GetEnemiesStatus();
+
+Retrieves statuses of all enemies in update range ( required to get updates about their hp etc. ).
+
+***
+
+# Introduced in 2.0.7.0
+
+- PositionObject Orion.GetLastTargetPosition();
+
+Retrieves latest coordinates of LastTarget, if object has disappeared - it will retrieve last known coordinates.
+
+Returns: a PositionObject data type.
+
+***
+
+- PositionObject Orion.GetLastAttackPosition();
+
+Retrieves latest coordinates of LastAttack, if object has disappeared - it will retrieve last known coordinates.
+
+Returns: a PositionObject data type.
+
