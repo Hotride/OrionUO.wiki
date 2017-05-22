@@ -63,3 +63,13 @@ Waiting for the appearance of data in the journal.
 - - color - search for messages with the specified color. 0xFFFF ignores the filter by color.
 
 Result: object of the type JournalMessage or null if nothing was found.
+
+***
+
+# Introduced in 2.0.7.0
+
+- JournalMessage Orion.LastJournalMessage();
+
+Retrieve last message from Orion Assistant journal.
+
+Result: object of the type JournalMessage or null if nothing was found.
