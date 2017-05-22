@@ -6,6 +6,20 @@ Comand Format:
 
 ***
 
+graphicOrFlags - searching filter:
+
+- mine - searching for cave tiles;
+
+- tree - searching for trees;
+
+- water - searching for water tiles;
+
+- land - searching for only land tiles;
+
+- any - searching of any type of tile (static tiles have higher priority over landscape).
+
+***
+
 - bool Orion.HaveTarget();
 
 Have a target.
@@ -197,3 +211,35 @@ x - X coordinate bias in the world
 y - Y coordinate bias in the world
 
 z - Z coordinate bias in the world
+
+***
+
+# Introduced in 2.0.7.0
+
+- bool Orion.ValidateTargetTile('graphicOrFlags', x, y);
+
+This function checks if targeted tile is valid for targeting.
+
+- - graphicOrFlags - tile type by graphic id or flags.
+
+- - x - X coordinate on the map.
+
+- - y - Y coordinate on the map.
+
+Returns true if tile is valid for targeting.
+
+***
+
+- bool Orion.ValidateTargetTileRelative('graphicOrFlags', x, y);
+
+- bool Orion.ValidateTargetTileRelative('graphicOrFlags', x, y);
+
+This function checks if targeted tile( relative to character position on the map ) is valid for targeting.
+
+- - graphicOrFlags - tile type by graphic id or flags.
+
+- - x - X offset on the map.
+
+- - y - Y offset on the map.
+
+Returns true if tile is valid for targeting.
