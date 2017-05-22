@@ -42,4 +42,6 @@
 
 [Класс объекта меню](https://github.com/Hotride/OrionUO/wiki/Класс-объекта-меню-в-Orion-Assistant-2.0)
 
+[Класс координат обьекта](https://github.com/Hotride/OrionUO/wiki/Класс-координат-в-Orion-Assistant-2.0)
+
 ***
