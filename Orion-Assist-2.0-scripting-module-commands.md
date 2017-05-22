@@ -42,4 +42,6 @@
 
 [Menu object class](https://github.com/Hotride/OrionUO/wiki/Menu-object-class-Orion-Assistant-2.0)
 
+[Object coordinates class](https://github.com/Hotride/OrionUO/wiki/Object-coordinates-class-Orion-Assistant-2.0)
+
 ***
