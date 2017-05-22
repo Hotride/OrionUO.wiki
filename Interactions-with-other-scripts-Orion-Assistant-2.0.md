@@ -53,3 +53,40 @@ Terminate the script. The function name register is important !!!
 Check if the script is already running.
 
 Result: true if the script is running.
+
+***
+
+# Introduced in 2.0.7.0
+
+- void Orion.Launch('filePath', [arguments]);
+
+Launching of external program from 'filePath' with optional 'arguments'.
+
+***
+
+- bool Orion.Contains(text, pattern, [ignoreCase=true]);
+
+This function will check for a text pattern or a collection of patters ('patternOne|patternTwo|patternThree') within 'text' string. 
+Uses same logic as text searching in UO journal.
+
+- - text - String with text to search within.
+
+- - pattern - String with pattern(s) to search for.
+
+- - ignoreCase - true - Ignore case is true by default.
+
+Returns true if there's a match.
+
+***
+
+- StringList Orion.Split(text, [separator=' '], [skipEmptyWord=true]);
+
+This function will split 'text' string into a list of strings by separator character. Default is space character.
+
+- - text - string of text to split.
+
+- - separator - character used as a separator for text string.
+
+- - skipEmptyWord - true - skips empty words by default.
+
+Returns a list of strings.
