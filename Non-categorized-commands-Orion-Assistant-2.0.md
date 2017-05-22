@@ -177,3 +177,77 @@ Say in the chat 'text'
 Checking for buffs by name or graphic.
 
 Result: true if buff is active.
+
+***
+
+- void Orion.SetFontColor(state, ['color'=0x02B2]);
+
+Change text color for player character and state of this option.
+
+state - true/false.
+
+color - text color.
+
+***
+
+- bool Orion.GetFontColor();
+
+Retrieve status of text replacement option for player character.
+
+Returns true if option is enabled.
+
+***
+
+- String Orion.GetFontColorValue();
+
+Retrieve text replacement color for player character.
+
+Returns: text color.
+
+***
+
+- void Orion.SetCharactersFontColor(state, ['color'=0x02B2]);
+
+Change text color used by characters for output and state of this option.
+
+state - true/false.
+
+color - text color.
+
+***
+
+- bool Orion.GetCharactersFontColor();
+
+Retrieve status of text replacement option for characters.
+
+Returns true if option is enabled.
+
+***
+
+- String Orion.GetCharactersFontColorValue();
+
+Retrieve text replacement color for all characters.
+
+Returns: text color.
+
+***
+
+# Introduced in 2.0.7.0
+
+- void Orion.UseAbility('abilityName');
+
+Use request for an ability 'abilityName'.
+
+'abilityName' can also be 'Primary', 'Secondary', or its real name in(can also be found in context menu of scripts redactor ) or it can be ability index starting from '0' and '30' as last index.
+
+***
+
+- void Orion.UseWrestlingDisarm();
+
+Wrestling Disarm ability use request.
+
+***
+
+- void Orion.UseWrestlingStun();
+
+Wrestling Stun ability use request..
