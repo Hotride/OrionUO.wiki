@@ -75,3 +75,70 @@ Add object properties or target selection appears to add object properties to th
 Delete search list with all it's content.
 
 - - listName - list name.
+
+***
+
+- StringList Orion.GetFriendList();
+
+Return string list with friends id's.
+
+***
+
+- StringList Orion.GetEnemyList();
+
+Return string list with enemies id's.
+
+***
+
+- void Orion.AddFriend('friendName', ['serial'=targetRequest]);
+
+Add a friend or select one to add by a target if there's no 'serial' argument.
+
+***
+
+- void Orion.RemoveFriend('friendName');
+
+Remove a friend from friends list.
+
+***
+
+- void Orion.ClearFriendList();
+
+Clear friends list.
+***
+
+- void Orion.AddEnemy('enemyName', ['serial'=targetRequest]);
+
+Add an enemy or select one to add by a target if there's no 'serial' argument.
+
+***
+
+- void Orion.RemoveEnemy('enemyName');
+
+Remove an enemy from enemies list.
+
+***
+
+- void Orion.ClearEnemyList();
+
+Clear enemies list.
+
+***
+
+- void Orion.SetGlobal(name, value);
+
+Set a global variable. Value data type is always a string.
+
+***
+
+- String Orion.GetGlobal(name);
+
+Retrieve value ( string data type ) of a global variable
+
+Returns value of the variable or an empty string is no variable is found with such name.
+
+***
+
+- void Orion.ClearGlobals();
+
+Clear global variables list.
