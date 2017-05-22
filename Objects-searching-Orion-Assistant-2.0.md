@@ -197,3 +197,24 @@ Search for an object in the find list.
 - GameObject Orion.ObjAtLayer('layerName', ['serial'=self]);
 
 Result: an object of type GameObject in the specified layer of the object 'serial' or null.
+
+***
+
+- String Orion.FindFriend(['flags'=fast], ['distance'=searchObjectsDistance]);
+
+Searching for a friend serial from friends list.
+
+- - flags - Searching filter flags.
+
+- - distance - Searching distance.
+
+***
+
+- String Orion.FindEnemy(['flags'=fast], ['distance'=searchObjectsDistance]);
+
+Searching for an enemy serial from enemies list.
+
+- - flags - Searching filter flags.
+
+- - distance - Searching distance.
+
