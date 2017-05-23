@@ -11,3 +11,6 @@
 [Закладка Launcher:OA Features](https://github.com/Hotride/OrionUO/wiki/Закладка-Launcher:OA-Features)
 
 ***
+
+ВНИМАНИЕ! Если у вас в папке с УО находится UOSteam, тогда лучше сделать копию вашей УО папки в неё устанавливать Orion.
+Иначе ваши настройки от UOSteam к официальному клиенту могут быть утеряны!
