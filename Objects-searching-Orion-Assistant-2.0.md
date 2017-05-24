@@ -106,7 +106,7 @@ Result: true if the object was found and used.
 
 ***
 
-- StringList Orion.FindType('graphic', ['color'=0xFFFF], ['container'=self], ['flags'], ['distance'=searchObjectsDistance], ['notoriety'], [recurse=true]);
+- StringList Orion.FindType('graphic', ['color'=0xFFFF], ['container'=backpack], ['flags'], ['distance'=searchObjectsDistance], ['notoriety'], [recurse=true]);
 
 Search for an object by type and color.
 
@@ -176,7 +176,7 @@ Use ignore list listName.
 
 ***
 
-- StringList Orion.FindList('listName', ['container'=self], ['flags'], ['distance'=searchObjectsDistance], ['notoriety'], [recurse=true]);
+- StringList Orion.FindList('listName', ['container'=backpack], ['flags'], ['distance'=searchObjectsDistance], ['notoriety'], [recurse=true]);
 
 Search for an object in the find list.
 
