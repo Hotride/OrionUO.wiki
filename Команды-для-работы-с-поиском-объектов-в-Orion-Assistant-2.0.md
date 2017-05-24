@@ -112,7 +112,7 @@ distance - Дистанция поиска.
 
 ***
 
-- StringList Orion.FindType('graphic', ['color'=0xFFFF], ['container'=self], ['flags'], ['distance'=searchObjectsDistance], ['notoriety'], [recurse=true]);
+- StringList Orion.FindType('graphic', ['color'=0xFFFF], ['container'=backpack], ['flags'], ['distance'=searchObjectsDistance], ['notoriety'], [recurse=true]);
 
 Поиск объекта по типу и цвету.
 
@@ -182,7 +182,7 @@ distance - Дистанция поиска.
 
 ***
 
-- StringList Orion.FindList('listName', ['container'=self], ['flags'], ['distance'=searchObjectsDistance], ['notoriety'], [recurse=true]);
+- StringList Orion.FindList('listName', ['container'=backpack], ['flags'], ['distance'=searchObjectsDistance], ['notoriety'], [recurse=true]);
 
 Поиск объекта по списку поиска.
 
