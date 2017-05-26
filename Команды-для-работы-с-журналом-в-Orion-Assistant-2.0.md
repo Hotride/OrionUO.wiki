@@ -12,7 +12,7 @@
 
 ***
 
-- void Orion.ClearJournal(['pattern'], ['flags'], ['serial'=0xFFFFFFFF], ['color'=0xFFFF]);
+- void Orion.ClearJournal(['pattern'], ['flags'], ['serial'=0], ['color'=0xFFFF]);
 
 Очистка журнала.
 
@@ -26,7 +26,7 @@
 
 ***
 
-- JournalMessage Orion.InJournal('pattern', ['flags'], ['serial'=0xFFFFFFFF], ['color'=0xFFFF], [startTime=0, endTime=0]);
+- JournalMessage Orion.InJournal('pattern', ['flags'], ['serial'=0], ['color'=0xFFFF], [startTime=0, endTime=0]);
 
 Поиск данных в журнале.
 
@@ -34,7 +34,7 @@
 
 - - flags - флаги поиска в журнале: my/self - поиск только сообщений с серийником игрока; sys/system - поиск сообщений только в системном чате. Может быть скомбинировано: 'my|sys'.
 
-- - serial - поиск только сообщений от объекта с указанным серийником. 0xFFFFFFFF игнорируется фильтр по серийнику.
+- - serial - поиск только сообщений от объекта с указанным серийником. 0 игнорируется фильтр по серийнику.
 
 - - color - поиск только сообщений с указанным цветом. 0xFFFF игнорируется фильт по цвету.
 
@@ -46,7 +46,7 @@
 
 ***
 
-- JournalMessage Orion.WaitJournal('pattern', startTime, endTime, [flags], ['serial'=0xFFFFFFFF], ['color'=0xFFFF]);
+- JournalMessage Orion.WaitJournal('pattern', startTime, endTime, [flags], ['serial'=0], ['color'=0xFFFF]);
 
 Ожидание появления данных в журнале.
 
@@ -58,7 +58,7 @@
 
 - - flags - флаги поиска в журнале: my/self - поиск только сообщений с серийником игрока; sys/system - поиск сообщений только в системном чате. Может быть скомбинировано: 'my|sys'.
 
-- - serial - поиск только сообщений от объекта с указанным серийником. 0xFFFFFFFF игнорируется фильтр по серийнику.
+- - serial - поиск только сообщений от объекта с указанным серийником. 0 игнорируется фильтр по серийнику.
 
 - - color - поиск только сообщений с указанным цветом. 0xFFFF игнорируется фильт по цвету.
 
