@@ -26,6 +26,10 @@ flags - фильтры поиска:
 
 - next - поиск следующего объекта (работает только для FindFriend/FindEnemy).
 
+- ignorefriends - игнорировать друзей (Introduced in OA 2.0.8.0).
+
+- ignoreenemies - игнорировать врагов (Introduced in OA 2.0.8.0).
+
 _При использовании human, live или dead - флаг mobile выставляется автоматически_
 
 _При использовании next - флаг fast выставляется автоматически_
