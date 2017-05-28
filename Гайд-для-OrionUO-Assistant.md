@@ -32,6 +32,12 @@
 
 [Закладка Skills](https://github.com/Hotride/OrionUO/wiki/Закладка-Skills)
 
+[Закладка Filters -> Speech](https://github.com/Hotride/OrionUO/wiki/Закладка-Filters----Speech)
+
+[Закладка Filters -> Replaces](https://github.com/Hotride/OrionUO/wiki/Закладка-Filters----Replaces)
+
+[Закладка Filters -> Sound](https://github.com/Hotride/OrionUO/wiki/Закладка-Filters----Sound)
+
 ***
 
 [Команды для Orion Assistant 2.0](https://github.com/Hotride/OrionUO/wiki/Команды-для-Orion-Assistant-2.0)
