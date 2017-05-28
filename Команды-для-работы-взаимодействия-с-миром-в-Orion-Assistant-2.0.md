@@ -251,3 +251,11 @@ abilityName может быть 'Primary', 'Secondary', реальное наз�
 - void Orion.UseWrestlingStun();
 
 Использование способности Wrestling Stun.
+
+***
+
+# Introduced in 2.0.8.0
+
+- void Orion.InvokeVirture('name');
+
+...
