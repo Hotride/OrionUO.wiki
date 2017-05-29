@@ -32,6 +32,12 @@
 
 [Skills tab](https://github.com/Hotride/OrionUO/wiki/Skills-tab)
 
+[Filters -> Speech tab](https://github.com/Hotride/OrionUO/wiki/Filters---Speech tab)
+
+[Filters -> Replaces tab](https://github.com/Hotride/OrionUO/wiki/Filters---Replaces tab)
+
+[Filters -> Sound tab](https://github.com/Hotride/OrionUO/wiki/Filters---Sound tab)
+
 ***
 
 [Orion Assist 2.0 scripting module commands](https://github.com/Hotride/OrionUO/wiki/Orion-Assist-2.0-scripting-module-commands)
