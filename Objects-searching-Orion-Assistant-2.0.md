@@ -22,7 +22,17 @@ flags - search filters:
 
 - dead - search only for dead creatures, types: 0x0192 and 0x0193.
 
-_When using human, live or dead - flag 'mobile' is automatically set_
+- injured - Searching for a friend with lowest HP (works only for FindFriend/FindEnemy).
+
+- next - Searching for next object (works only for FindFriend/FindEnemy).
+
+- ignorefriends - ignores friends(Introduced in OA 2.0.8.0).
+
+- ignoreenemies - ignores enemies (Introduced in OA 2.0.8.0).
+
+_When using human, live или dead - mobile flag is set automatically.
+
+_When using next - fast flag is set automatically.
 
 ***
 
