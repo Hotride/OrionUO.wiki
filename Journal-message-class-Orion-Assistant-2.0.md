@@ -39,3 +39,11 @@ Result: Message flags.
 - int msg.FindTextID();
 
 Result: Text index in search request from 0 to the number of sets in request.
+
+***
+
+# Introduced in 2.0.8.0
+
+- void msg.SetText('newText');
+
+Change journal message to 'newText' string.
