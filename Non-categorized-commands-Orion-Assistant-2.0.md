@@ -251,3 +251,12 @@ Wrestling Disarm ability use request.
 - void Orion.UseWrestlingStun();
 
 Wrestling Stun ability use request..
+
+***
+
+# Introduced in 2.0.8.0
+
+- void Orion.InvokeVirture('name');
+
+...
+
