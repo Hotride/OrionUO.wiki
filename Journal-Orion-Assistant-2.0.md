@@ -73,3 +73,17 @@ Result: object of the type JournalMessage or null if nothing was found.
 Retrieve last message from Orion Assistant journal.
 
 Result: object of the type JournalMessage or null if nothing was found.
+
+***
+
+# Introduced in 2.0.8.0
+
+- int Orion.JournalCount();
+
+Returns: Amount of messages in journal.
+
+***
+
+- JournalMessage Orion.JournalLine(index);
+
+Returns JournalMessage by index or null of index wasn't found.
