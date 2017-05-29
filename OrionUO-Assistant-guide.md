@@ -32,11 +32,11 @@
 
 [Skills tab](https://github.com/Hotride/OrionUO/wiki/Skills-tab)
 
-[Filters -> Speech tab](https://github.com/Hotride/OrionUO/wiki/Filters---Speech tab)
+[Filters -> Speech tab](https://github.com/Hotride/OrionUO/wiki/Filters---Speech-tab)
 
-[Filters -> Replaces tab](https://github.com/Hotride/OrionUO/wiki/Filters---Replaces tab)
+[Filters -> Replaces tab](https://github.com/Hotride/OrionUO/wiki/Filters---Replaces-tab)
 
-[Filters -> Sound tab](https://github.com/Hotride/OrionUO/wiki/Filters---Sound tab)
+[Filters -> Sound tab](https://github.com/Hotride/OrionUO/wiki/Filters---Sound-tab)
 
 ***
 
