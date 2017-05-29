@@ -90,3 +90,41 @@ This function will split 'text' string into a list of strings by separator chara
 - - skipEmptyWord - true - skips empty words by default.
 
 Returns a list of strings.
+
+***
+
+# Introduced in 2.0.8.0
+
+- String Orion.OAVersion();
+
+Returns: Current version number of OA, for example "2.0.8.0".
+
+***
+
+- bool Orion.Connected();
+
+Returns: true if client is connected to a server and character is already in the world.
+
+***
+
+- String Orion.Time(['format'=hh:mm:ss.zzz]);
+
+Returns: current time, example "13:27:41.508".
+
+***
+
+- String Orion.Date(['format'=dd.MM.yyyy]);
+
+Returns: current date, example "26.05.2017".
+
+***
+
+- int Orion.Random([value=2147483647]);
+
+Returns: random value starting from 0 and up to value-1.
+
+***
+
+- int Orion.Random(minValue, maxValue);
+
+Returns: random value starting from minValue and up to maxValue-1.
