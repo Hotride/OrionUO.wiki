@@ -10,11 +10,15 @@ Command format:
 
 Display information about the content of the last menu in the journal that came from the server.
 
+(Introduced in OA 2.0.8.0) index - gump index, -1 or lastmenu will display information about last gump ( if it was there ).
+
 ***
 
 - void Orion.WaitMenu('prompt', 'choice');
 
 Waiting for the menu with the title 'prompt' to select object 'choice'.
+
+(Introduced in OA 2.0.8.0) Choice can be numeric, it will chose a choice according to its index. You can also use 'random' - to get a random one.
 
 ***
 
