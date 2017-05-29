@@ -190,3 +190,37 @@ Retrieves latest coordinates of LastAttack, if object has disappeared - it will 
 
 Returns: a PositionObject data type.
 
+***
+
+# Introduced in 2.0.8.0
+
+- bool Orion.OpenContainer('serial', ['delay'=600], ['errorTextPattern']);
+
+Open container.
+
+- serial - serial of the container we're opening.
+
+- delay - Maximum delay for container opening action.
+
+- errorTextPattern - Error text. Default: 'reach that|too away'.
+
+Returns: true if container was opened successfully.
+
+***
+
+- bool Orion.ObjectExists('serial');
+
+Returns: true if object with 'serial' is present in OA memory.
+
+***
+
+- String Orion.RequestName('serial', ['delay'=200]);
+
+Requests objects name. If the name is already present, it will return immediately. Otherwise name will be requested from the server.
+
+- serial - serial of the object we're requesting name from.
+
+- delay - Max delay for name requesting.
+
+Returns: Objects name or an empty string if failed.
+
