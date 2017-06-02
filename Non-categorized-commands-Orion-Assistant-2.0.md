@@ -238,7 +238,7 @@ Returns: text color.
 
 Use request for an ability 'abilityName'.
 
-'abilityName' can also be 'Primary', 'Secondary', or its real name in(can also be found in context menu of scripts redactor ) or it can be ability index starting from '0' and '30' as last index.
+'abilityName' can also be 'Primary', 'Secondary', or its real name in(can also be found in script editor context menu) or it can be ability index starting from '0' and '30' as last index.
 
 ***
 
