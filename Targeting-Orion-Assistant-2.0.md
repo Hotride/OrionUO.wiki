@@ -232,8 +232,6 @@ Returns true if tile is valid for targeting.
 
 - bool Orion.ValidateTargetTileRelative('graphicOrFlags', x, y);
 
-- bool Orion.ValidateTargetTileRelative('graphicOrFlags', x, y);
-
 This function checks if targeted tile( relative to character position on the map ) is valid for targeting.
 
 - - graphicOrFlags - tile type by graphic id or flags.
