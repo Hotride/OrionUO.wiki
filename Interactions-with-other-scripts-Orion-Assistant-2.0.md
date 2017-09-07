@@ -64,7 +64,7 @@ Launching of external program from 'filePath' with optional 'arguments'.
 
 ***
 
-- bool Orion.Contains(text, pattern, [ignoreCase=true]);
+- bool Orion.Contains(text, pattern, [ignoreCase=false]);
 
 This function will check for a text pattern or a collection of patters ('patternOne|patternTwo|patternThree') within 'text' string. 
 Uses same logic as text searching in UO journal.
