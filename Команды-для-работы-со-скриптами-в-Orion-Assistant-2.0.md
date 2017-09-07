@@ -64,7 +64,7 @@
 
 ***
 
-- bool Orion.Contains(text, pattern, [ignoreCase=true]);
+- bool Orion.Contains(text, pattern, [ignoreCase=false]);
 
 Проверка на наличие в строке текста, или наборов текста, разделенных |
 
