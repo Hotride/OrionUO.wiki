@@ -1,4 +1,4 @@
-#A group of commands to work with clothes and dress/undress.
+# A group of commands to work with clothes and dress/undress.
 
 List of layers:
 
