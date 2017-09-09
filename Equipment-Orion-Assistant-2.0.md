@@ -2,63 +2,63 @@
 
 List of layers:
 
-- RightHand
+1 - RightHand
 
-- LeftHand
+2 - LeftHand
 
-- Shoes
+3 - Shoes
 
-- Pants
+4 - Pants
 
-- Shirt
+5 - Shirt
 
-- Helmet
+6 - Helmet
 
-- Gloves
+7 - Gloves
 
-- Ring
+8 - Ring
 
-- Talisman
+9 - Talisman
 
-- Necklace
+10 - Necklace
 
-- Hair
+11 - Hair
 
-- Waist
+12 - Waist
 
-- InnerTorso
+13 - InnerTorso
 
-- Bracelet
+14 - Bracelet
 
-- Face
+15 - Face
 
-- Beard
+16 - Beard
 
-- MidTorso
+17 - MidTorso
 
-- Earrings
+18 - Earrings
 
-- Arms
+19 - Arms
 
-- Cloak
+20 - Cloak
 
-- Backpack
+21 - Backpack
 
-- Robe
+22 - Robe
 
-- Eggs
+23 - Eggs
 
-- Legs
+24 - Legs
 
-- Mount
+25 - Mount
 
-- Buy
+26 - Buy
 
-- Resale
+27 - Resale
 
-- Sell
+28 - Sell
 
-- Bank
+29 - Bank
 
 ***
 
