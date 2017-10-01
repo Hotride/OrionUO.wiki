@@ -259,3 +259,11 @@ abilityName может быть 'Primary', 'Secondary', реальное наз�
 - void Orion.InvokeVirture('name');
 
 ...
+
+***
+
+# Introduced in 2.0.9.0
+
+- void Orion.PlayWav('filePath');
+
+Проиграть *.WAV файл по указанному пути.
