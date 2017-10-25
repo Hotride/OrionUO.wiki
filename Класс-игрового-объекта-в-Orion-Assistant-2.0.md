@@ -243,3 +243,11 @@
 - bool obj.Exists();
 
 Результат: true если объект существует.
+
+***
+
+# Introduced in 2.0.8.2
+
+- String obj.Properties();
+
+Результат: Получить строку свойств объекта (приходит в пакете MegaCliloc).
