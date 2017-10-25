@@ -380,6 +380,6 @@
 
 # Introduced in 2.0.10.0
 
-- String obj.Properties();
+- String Player.Properties();
 
 Результат: Получить строку свойств объекта (приходит в пакете MegaCliloc).
