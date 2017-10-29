@@ -1,4 +1,4 @@
-#Диалог Ship Control
+# Диалог Ship Control
 
 ![ship_control](http://www.imageup.ru/img94/2900766/ship_control.png)
 
