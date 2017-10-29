@@ -1,6 +1,6 @@
 # Main
 
-![main](http://www.imageup.ru/img223/2741293/tab_main.png)
+![main](http://www.imageup.ru/img94/2900774/tab_main.png)
 
 1) Список переключаемых опций:
 
@@ -61,3 +61,5 @@ Recurse containers search - Поиск в контейнерах по умолч
 14) Characters font color - Включить/выключить подмену цвета текста персонажей на экране (кроме себя).
 
 15) Цвет текста персонажей на экране.
+
+15) Ship control - Открыть диалог управления кораблем.
