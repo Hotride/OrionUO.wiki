@@ -28,6 +28,8 @@
 
 [Команды для работы с текстовым окном](https://github.com/Hotride/OrionUO/wiki/Команды-для-работы-с-текстовым-окном-в-Orion-Assistant-2.0)
 
+[Команды для работы с магазином](https://github.com/Hotride/OrionUO/wiki/Команды-для-работы-с-магазином)
+
 [Команды для работы с окном торговли](https://github.com/Hotride/OrionUO/wiki/Команды-для-работы-с-окном-торговли-в-Orion-Assistant-2.0)
 
 [Команды для работы с опциями клиента](https://github.com/Hotride/OrionUO/wiki/Команды-для-работы-с-опциями-клиента-в-Orion-Assistant-2.0)
