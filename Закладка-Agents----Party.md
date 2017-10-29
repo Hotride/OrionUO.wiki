@@ -1,4 +1,4 @@
-#Закладка Agents -> Party
+# Закладка Agents -> Party
 
 ![agents_party](http://www.imageup.ru/img290/2713079/tab_agents_party.png)
 
