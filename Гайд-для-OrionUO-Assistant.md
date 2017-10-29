@@ -30,6 +30,8 @@
 
 [Закладка Agents -> Party](https://github.com/Hotride/OrionUO/wiki/Закладка-Agents----Party)
 
+[Закладка Agents -> Shop](https://github.com/Hotride/OrionUO/wiki/Закладка-Agents----Shop)
+
 [Закладка Skills](https://github.com/Hotride/OrionUO/wiki/Закладка-Skills)
 
 [Закладка Filters -> Speech](https://github.com/Hotride/OrionUO/wiki/Закладка-Filters----Speech)
@@ -37,6 +39,14 @@
 [Закладка Filters -> Replaces](https://github.com/Hotride/OrionUO/wiki/Закладка-Filters----Replaces)
 
 [Закладка Filters -> Sound](https://github.com/Hotride/OrionUO/wiki/Закладка-Filters----Sound)
+
+***
+
+[Диалог Shop List Editor](https://github.com/Hotride/OrionUO/wiki/Диалог-Shop-List-Editor)
+
+[Диалог Shop Progress Bar](https://github.com/Hotride/OrionUO/wiki/Диалог-Shop-Progress-Bar)
+
+[Диалог Ship Control](https://github.com/Hotride/OrionUO/wiki/Диалог-Ship-Control)
 
 ***
 
