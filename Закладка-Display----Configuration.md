@@ -1,4 +1,4 @@
-# Display -> Configuration.
+# Закладка Display -> Configuration.
 
 ![display_configuration](http://www.imageup.ru/img290/2713053/tab_display_configuration.png)
 
