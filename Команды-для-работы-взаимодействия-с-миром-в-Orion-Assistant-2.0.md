@@ -267,3 +267,29 @@ abilityName может быть 'Primary', 'Secondary', реальное наз�
 - void Orion.PlayWav('filePath');
 
 Проиграть *.WAV файл по указанному пути.
+
+***
+
+# Introduced in 2.0.12.0
+
+- void Orion.Screenshot();
+
+Сделать скриншот экрана.
+
+***
+
+- void Orion.WaitPrompt('text', 'serial'=0, 'type'=all);
+
+Добавить ловушку для промпта.
+
+- text - Текст для ввода.
+
+- serial - Серийник объекта промпта. Если 0 - проверка игнорируется.
+
+- type - Тип промпта. all - Все типы; ascii - только ASCII промпты; unicode - только Unicode промпты.
+
+***
+
+- void Orion.CancelWaitPrompt();
+
+Отменить все ловушки на промпты.
