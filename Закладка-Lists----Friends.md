@@ -1,6 +1,6 @@
 # Закладка Lists -> Friends
 
-![lists_friends](http://www.imageup.ru/img290/2713068/tab_lists_friends.png)
+![lists_friends](http://www.imageup.ru/img94/2900772/tab_lists_friends.png)
 
 Друзья, для использования в различных системах и скриптах.
 
@@ -17,3 +17,5 @@
 6) Serial - Серийник друга в формате 0x00000000.
 
 7) Serial from target - Указать объект в клиенте, с которого нужно считать информацию.
+
+8) Feel party members as friends - Автоматически считать членов группы друзьями.
