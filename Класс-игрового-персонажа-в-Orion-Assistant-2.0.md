@@ -383,3 +383,23 @@
 - String Player.Properties();
 
 Результат: Получить строку свойств объекта (приходит в пакете MegaCliloc).
+
+***
+
+# Introduced in 2.0.12.0
+
+- bool Player.ProfileReceived();
+
+Результат: true если профиль был получен от сервера.
+
+***
+
+- String Player.Profile();
+
+Результат: Содержимое профиля.
+
+***
+
+- String Player.Title();
+
+Результат: Титул персонажа (отображается в папердолле).
