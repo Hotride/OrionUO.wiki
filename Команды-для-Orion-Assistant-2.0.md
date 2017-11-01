@@ -50,4 +50,6 @@
 
 [Класс координат обьекта](https://github.com/Hotride/OrionUO/wiki/Класс-координат-в-Orion-Assistant-2.0)
 
+[Класс текущего выбранного тайла мира в клиенте](https://github.com/Hotride/OrionUO/wiki/Класс-текущего-выбранного-тайла-мира-в-клиенте)
+
 ***
