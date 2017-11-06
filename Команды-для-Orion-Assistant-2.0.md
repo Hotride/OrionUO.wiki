@@ -34,7 +34,7 @@
 
 [Команды для работы с опциями клиента](https://github.com/Hotride/OrionUO/wiki/Команды-для-работы-с-опциями-клиента-в-Orion-Assistant-2.0)
 
-[Команды для работы с опциями таймерами](https://github.com/Hotride/OrionUO/wiki/Команды-для-работы-с-таймерами)
+[Команды для работы с таймерами](https://github.com/Hotride/OrionUO/wiki/Команды-для-работы-с-таймерами)
 
 ***
 
