@@ -34,6 +34,8 @@
 
 [Команды для работы с опциями клиента](https://github.com/Hotride/OrionUO/wiki/Команды-для-работы-с-опциями-клиента-в-Orion-Assistant-2.0)
 
+[Команды для работы с опциями таймерами](https://github.com/Hotride/OrionUO/wiki/Команды-для-работы-с-таймерами)
+
 ***
 
 [Класс игрового объекта](https://github.com/Hotride/OrionUO/wiki/Класс-игрового-объекта-в-Orion-Assistant-2.0)
@@ -51,5 +53,7 @@
 [Класс координат обьекта](https://github.com/Hotride/OrionUO/wiki/Класс-координат-в-Orion-Assistant-2.0)
 
 [Класс текущего выбранного тайла мира в клиенте](https://github.com/Hotride/OrionUO/wiki/Класс-текущего-выбранного-тайла-мира-в-клиенте)
+
+[Класс для работы с макросами клиента](https://github.com/Hotride/OrionUO/wiki/Класс-макроса-клиента)
 
 ***
