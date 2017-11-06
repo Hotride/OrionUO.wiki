@@ -293,3 +293,19 @@ abilityName может быть 'Primary', 'Secondary', реальное наз�
 - void Orion.CancelWaitPrompt();
 
 Отменить все ловушки на промпты.
+
+***
+
+# Introduced in 2.0.13.0
+
+- void Orion.LogOut();
+
+Выйти из игры (оставив клиент включенным).
+
+***
+
+- MacroObject Orion.CreateClientMacro(['action'], ['subAction']);
+
+Создать новый макрос клиента.
+
+Результат: Объект класса MacroObject или null, если не хватило памяти.
