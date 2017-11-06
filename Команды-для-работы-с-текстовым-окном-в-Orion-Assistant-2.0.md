@@ -27,3 +27,17 @@
 - void TextWindow.Print('text');
 
 Напечатать text в текстовое окно.
+
+***
+
+# Introduced in 2.0.13.0
+
+- void TextWindow.SetPos(x, y);
+
+Переместить текстовое окно (если оно открыто) в указанные координаты.
+
+***
+
+- void TextWindow.SetSize(width, height);
+
+Установить текстовому окну (если оно открыто) указанный размер.
