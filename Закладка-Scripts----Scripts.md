@@ -1,6 +1,6 @@
 # Закладка Scripts -> Scripts
 
-![scripts_scripts](http://www.imageup.ru/img203/2777291/tab_scripts_scripts.png)
+![scripts_scripts](http://www.imageup.ru/img63/2907787/tab_scripts_scripts.png)
 
 1) Running scripts list - Список запущенных скриптов.
 
@@ -29,3 +29,9 @@
 10) Record script - Записать скрипт по действиям в окне клиента (пока что не работает).
 
 11) Reload script - Перезагрузить текущий файл скрипта (по пути №6). Все не сохраненные изменения в текущем скрипте будут утеряны.
+
+12) Animal and vendor control - Открыть диалог управления животными и вендорами.
+
+13) House control - Открыть диалог управления домами.
+
+14) Ship control - Открыть диалог управления лодками.
