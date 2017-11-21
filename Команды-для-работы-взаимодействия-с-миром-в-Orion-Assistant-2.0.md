@@ -278,24 +278,6 @@ abilityName может быть 'Primary', 'Secondary', реальное наз�
 
 ***
 
-- void Orion.WaitPrompt('text', 'serial'=0, 'type'=all);
-
-Добавить ловушку для промпта.
-
-- text - Текст для ввода.
-
-- serial - Серийник объекта промпта. Если 0 - проверка игнорируется.
-
-- type - Тип промпта. all - Все типы; ascii - только ASCII промпты; unicode - только Unicode промпты.
-
-***
-
-- void Orion.CancelWaitPrompt();
-
-Отменить все ловушки на промпты.
-
-***
-
 # Introduced in 2.0.13.0
 
 - void Orion.LogOut();
@@ -309,3 +291,23 @@ abilityName может быть 'Primary', 'Secondary', реальное наз�
 Создать новый макрос клиента.
 
 Результат: Объект класса MacroObject или null, если не хватило памяти.
+
+***
+
+# Introduced in 2.0.14.0
+
+- void Orion.OpenPaperdoll('serial');
+
+Открыть папердолл персонажа serial.
+
+***
+
+- void Orion.ClosePaperdoll('serial');
+
+Закрыть папердолл персонажа serial.
+
+***
+
+- void Orion.MovePaperdoll('serial', x, y);
+
+Переместить папердолл персонажа serial в экранные координаты x,y.
