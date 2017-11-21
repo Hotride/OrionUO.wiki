@@ -34,6 +34,10 @@
 
 [Команды для работы с опциями клиента](https://github.com/Hotride/OrionUO/wiki/Команды-для-работы-с-опциями-клиента-в-Orion-Assistant-2.0)
 
+[Команды для работы с промптами](https://github.com/Hotride/OrionUO/wiki/Команды-для-работы-с-промптами)
+
+[Команды для работы с контекстными меню](https://github.com/Hotride/OrionUO/wiki/Команды-для-работы-с-контекстными-меню)
+
 [Команды для работы с таймерами](https://github.com/Hotride/OrionUO/wiki/Команды-для-работы-с-таймерами)
 
 ***
