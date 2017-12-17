@@ -64,7 +64,7 @@
 
 ***
 
-- bool Orion.Contains(text, pattern, [ignoreCase=false]);
+- bool Orion.Contains(text, pattern, [ignoreCase=true]);
 
 Проверка на наличие в строке текста, или наборов текста, разделенных |
 
@@ -129,3 +129,31 @@
 - int Orion.Random(minValue, maxValue);
 
 Результат: Возвращает случайное число от minValue до maxValue-1.
+
+***
+
+# Introduced in 2.0.15.0
+
+- void Orion.ActivateClient();
+
+Активировать окно клиента.
+
+***
+
+- void Orion.ShutdownWindows(['mode']);
+
+Выключить компьютер. Если указан mode как 'forced' - добавляет соответствующий флаг.
+
+***
+
+- bool Orion.OnOffHotkeys();
+
+Получить текущее состояние использования хоткеев (включено/выключено)
+
+Результат: true если хоткеи включены.
+
+***
+
+- void Orion.OnOffHotkeys(state);
+
+Изменить текущее состояние использования хоткеев (включено/выключено) на state.
