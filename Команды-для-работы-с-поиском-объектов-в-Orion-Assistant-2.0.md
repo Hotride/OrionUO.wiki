@@ -60,7 +60,7 @@ distance - Дистанция поиска.
 
 ***
 
-- void Orion.UseType('graphic', ['color'=0xFFFF], ['container'=self], [recurse=true]);
+- bool Orion.UseType('graphic', ['color'=0xFFFF], ['container'=self], [recurse=true]);
 
 Поиск объекта по типу и цвету в контейнере.
 
@@ -72,9 +72,11 @@ distance - Дистанция поиска.
 
 - - recurse - Рекурсивный поиск по подконтейнерам.
 
+(Introduced in OA 2.0.8.2) Результат: true в случае успешного использования.
+
 ***
 
-- void Orion.UseFromGround('graphic', ['color'=0xFFFF], ['distance'=useObjectsDistance], ['flags']);
+- bool Orion.UseFromGround('graphic', ['color'=0xFFFF], ['distance'=useObjectsDistance], ['flags']);
 
 Поиск объекта по типу и цвету на земле.
 
@@ -85,6 +87,8 @@ distance - Дистанция поиска.
 - - distance - Дистанция поиска.
 
 - - flags - Флаги фильтров поиска.
+
+(Introduced in OA 2.0.8.2) Результат: true в случае успешного использования.
 
 ***
 
@@ -116,7 +120,7 @@ distance - Дистанция поиска.
 
 ***
 
-- StringList Orion.FindType('graphic', ['color'=0xFFFF], ['container'=backpack], ['flags'], ['distance'=searchObjectsDistance], ['notoriety'], [recurse=true]);
+- StringList Orion.FindType('graphic', ['color'=0xFFFF], ['container'=backpack], ['flags'], ['distance'=searchObjectsDistance], ['notoriety'], [recurse]);
 
 Поиск объекта по типу и цвету.
 
@@ -156,7 +160,7 @@ distance - Дистанция поиска.
 
 ***
 
-- int Orion.Count('graphic', ['color'=0xFFFF], ['container'=self], ['distance'=searchObjectsDistance], [recurse]);
+- int Orion.Count('graphic', ['color'=0xFFFF], ['container'=self], ['distance'=searchObjectsDistance], [recurse=true]);
 
 Возвращает общее количество предметов (не количество найденных объектов, а количество предметов).
 
@@ -186,7 +190,7 @@ distance - Дистанция поиска.
 
 ***
 
-- StringList Orion.FindList('listName', ['container'=backpack], ['flags'], ['distance'=searchObjectsDistance], ['notoriety'], [recurse=true]);
+- StringList Orion.FindList('listName', ['container'=backpack], ['flags'], ['distance'=searchObjectsDistance], ['notoriety'], [recurse]);
 
 Поиск объекта по списку поиска.
 
