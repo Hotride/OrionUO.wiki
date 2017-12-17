@@ -40,6 +40,12 @@
 
 [Команды для работы с таймерами](https://github.com/Hotride/OrionUO/wiki/Команды-для-работы-с-таймерами)
 
+[Команды для работы с речью](https://github.com/Hotride/OrionUO/wiki/Команды-для-работы-с-речью)
+
+[Команды для работы с новой системой прицелов клиента](https://github.com/Hotride/OrionUO/wiki/Команды-для-работы-с-новой-системой-прицелов-клиента)
+
+[Команды для работы с картой](https://github.com/Hotride/OrionUO/wiki/Команды-для-работы-с-картой)
+
 ***
 
 [Класс игрового объекта](https://github.com/Hotride/OrionUO/wiki/Класс-игрового-объекта-в-Orion-Assistant-2.0)
