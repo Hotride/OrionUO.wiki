@@ -80,7 +80,7 @@ hook - Ловушка, созданная при помощи функции Ori
 
 # Introduced in 2.0.15.0
 
-- bool Orion.WaitFotGump([delay=1000]);
+- bool Orion.WaitForGump([delay=1000]);
 
 Ожидание прихода гампа в клиент за период времени delay (мс) начиная от вызова команды.
 
