@@ -64,7 +64,7 @@ state - новое состояние, true (поставить галочку) 
 
 # Introduced in 2.0.15.0
 
-- bool Orion.WaitFotTrade([delay=1000]);
+- bool Orion.WaitForTrade([delay=1000]);
 
 Ожидание прихода гампа передачи предметов в клиент за период времени delay (мс) начиная от вызова команды.
 
