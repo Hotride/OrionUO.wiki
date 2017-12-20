@@ -254,7 +254,7 @@ graphicOrFlags - фильтры поиска:
 
 # Introduced in 2.0.15.0
 
-- bool Orion.WaitFotTarget([delay=1000]);
+- bool Orion.WaitForTarget([delay=1000]);
 
 Ожидание прихода прицела в клиент за период времени delay (мс) начиная от вызова команды.
 
