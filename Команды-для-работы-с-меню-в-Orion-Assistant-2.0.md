@@ -64,7 +64,7 @@
 
 # Introduced in 2.0.15.0
 
-- bool Orion.WaitFotMenu([delay=1000]);
+- bool Orion.WaitForMenu([delay=1000]);
 
 Ожидание прихода меню в клиент за период времени delay (мс) начиная от вызова команды.
 
