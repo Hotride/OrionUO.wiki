@@ -71,3 +71,13 @@
 - void fileObject.Write('data');
 
 Записать данные.
+
+***
+
+# Introduced in 2.0.16.0
+
+- void fileObject.Remove(['filePath']);
+
+Удалить файл по пути filePath.
+
+Если filePath не указан - текущий файл закрывается (если он открыт) и ассистент пытается удалить его.
