@@ -41,3 +41,11 @@
 - void TextWindow.SetSize(width, height);
 
 Установить текстовому окну (если оно открыто) указанный размер.
+
+***
+
+# Introduced in 2.0.16.0
+
+- void TextWindow.SaveToFile('filePath');
+
+Сохранить содержимое текстового окна в файл по пути filePath.
