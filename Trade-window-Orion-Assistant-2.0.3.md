@@ -59,3 +59,13 @@ state - new state, true (tick) or false (uncheck).
 - void Orion.TradeClose('index');
 
 Close the trade window with the index 'index' (from 0 to TradeCount () - 1) (or using the serial index 0x12345678).
+
+***
+
+# Introduced in 2.0.15.0
+
+- bool Orion.WaitForTrade([delay=1000]);
+
+Await for a trade window for a given 'delay' amount of time and blocking script execution.
+
+Returns true if a trade window was received during this period.
