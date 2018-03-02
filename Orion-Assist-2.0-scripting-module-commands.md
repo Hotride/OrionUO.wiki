@@ -44,4 +44,8 @@
 
 [Object coordinates class](https://github.com/Hotride/OrionUO/wiki/Object-coordinates-class-Orion-Assistant-2.0)
 
+[Gump object class](https://github.com/Hotride/OrionUO/wiki/Gump-object-class-Orion-Assistant-2.0)
+
+[Gump hook object class](https://github.com/Hotride/OrionUO/wiki/Gump-hook-object-class-Orion-Assistant-2.0)
+
 ***
