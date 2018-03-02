@@ -1,5 +1,3 @@
-# Context menu commands
-
 Command format:
 
 NameSpace.name(requiredParameters, [optionalParameters=defaultValue]);
