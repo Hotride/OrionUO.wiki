@@ -223,4 +223,41 @@ Requests objects name. If the name is already present, it will return immediatel
 - delay - Max delay for name requesting.
 
 Returns: Objects name or an empty string if failed.
+***
+
+# Introduced in 2.0.12.0
+
+- bool Orion.GetProfile('serial', ['delay'=300], ['errorTextPattern']);
+
+Retrieves characters profile.
+
+- serial - characters serial.
+
+- delay - maximum wait time for profile retrievement.
+
+- errorTextPattern - error pattern, default: 'reach that|too away'.
+
+Returns true if a profile was retrieved.
+***
+
+# Introduced in 2.0.13.0
+
+- void Orion.ShowStatusbar('serial', x, y, [minimized=true]);
+
+Show/Move status bar gump in client screen.
+
+serial - character serial.
+
+x - screen X coordinate.
+
+y - screen Y coordinate.
+
+minimized - only for your character. true will show minimized status bar, false will show expanded one.
+
+***
+
+- void Orion.CloseStatusbar('serial');
+
+Close status bar which belongs to serial.
+
 
