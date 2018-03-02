@@ -375,3 +375,31 @@ Result: Skill point value of an Object.
 - int obj.StealthSteps();
 
 Result: Number of steps in Stealth of an Object.
+
+***
+
+# Introduced in 2.0.10.0
+
+- String obj.Properties();
+
+Returns string with object properties ( if they were received by MegaCliloc packet from server )
+
+***
+
+# Introduced in 2.0.12.0
+
+- bool obj.ProfileReceived();
+
+Returns true if profile was received from server.
+
+***
+
+- String obj.Profile();
+
+Returns profile contents.
+
+***
+
+- String obj.Title();
+
+Returns characters title ( displayed in paperdoll ).
