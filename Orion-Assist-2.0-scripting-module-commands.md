@@ -28,9 +28,25 @@
 
 [Text window](https://github.com/Hotride/OrionUO/wiki/Text-window-Orion-Assistant-2.0)
 
+[Shop](https://github.com/Hotride/OrionUO/wiki/Shop-commands)
+
 [Trade window](https://github.com/Hotride/OrionUO/wiki/Trade-window-Orion-Assistant-2.0.3)
 
 [Client options](https://github.com/Hotride/OrionUO/wiki/Client-options-Orion-Assistant-2.0)
+
+[Prompt](https://github.com/Hotride/OrionUO/wiki/Prompt-commands)
+
+[Context menu](https://github.com/Hotride/OrionUO/wiki/Context-menu-commands)
+
+[Timers](https://github.com/Hotride/OrionUO/wiki/Timer-commands)
+
+[Speech](https://github.com/Hotride/OrionUO/wiki/Speech-commands)
+
+[New targeting system](https://github.com/Hotride/OrionUO/wiki/New-targeting-system-commands)
+
+[Map commands](https://github.com/Hotride/OrionUO/wiki/Map-commands)
+
+
 
 ***
 
@@ -47,5 +63,9 @@
 [Gump object class](https://github.com/Hotride/OrionUO/wiki/Gump-object-class-Orion-Assistant-2.0)
 
 [Gump hook object class](https://github.com/Hotride/OrionUO/wiki/Gump-hook-object-class-Orion-Assistant-2.0)
+
+[Selected tile object class](https://github.com/Hotride/OrionUO/wiki/Selected-tile-object-class)
+
+[Client macro object class](https://github.com/Hotride/OrionUO/wiki/Client-macrp-object-class)
 
 ***
