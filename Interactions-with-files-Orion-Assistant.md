@@ -1,5 +1,3 @@
-#A group of commands for interactions with text files for Orion Assistant 2.0.
-
 Command format:
 
 **NameSpace**.**name**(_**requiredParameters**_, [_optionalParameters=defaultValue_]);
