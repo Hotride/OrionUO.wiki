@@ -30,6 +30,8 @@
 
 [Agents -> Party tab](https://github.com/Hotride/OrionUO/wiki/Agents----Party-tab)
 
+[Agents -> Shop](https://github.com/Hotride/OrionUO/wiki/Agents----Shop tab)
+
 [Skills tab](https://github.com/Hotride/OrionUO/wiki/Skills-tab)
 
 ***
@@ -41,6 +43,14 @@
 [Filters -> Replaces tab](https://github.com/Hotride/OrionUO/wiki/Filters---Replaces-tab)
 
 [Filters -> Sound tab](https://github.com/Hotride/OrionUO/wiki/Filters---Sound-tab)
+
+***
+
+[Shop List Editor Dialog](https://github.com/Hotride/OrionUO/wiki/Shop-List-Editor-Dialog)
+
+[Shop Progress Bar Dialog](https://github.com/Hotride/OrionUO/wiki/Shop-Progress-Bar-Dialog)
+
+[Ship Control Dialog](https://github.com/Hotride/OrionUO/wiki/Ship-Control-Dialog)
 
 ***
 
