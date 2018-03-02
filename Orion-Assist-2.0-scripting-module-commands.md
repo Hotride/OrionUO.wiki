@@ -1,38 +1,38 @@
-### This page will provide you with information about scripting module commands for OrionUO Assistant 2.0 in English.
+### This page will provide you with information about scripting module commands for OrionUO Assistant in English.
 
 ***
 
-[Objects searching](https://github.com/Hotride/OrionUO/wiki/Objects-searching-Orion-Assistant-2.0)
+[Objects searching](https://github.com/Hotride/OrionUO/wiki/Objects-searching-Orion-Assistant)
 
-[Collections](https://github.com/Hotride/OrionUO/wiki/Collections-Orion-Assistant-2.0)
+[Collections](https://github.com/Hotride/OrionUO/wiki/Collections-Orion-Assistant)
 
-[Objects](https://github.com/Hotride/OrionUO/wiki/Objects-Orion-Assistant-2.0)
+[Objects](https://github.com/Hotride/OrionUO/wiki/Objects-Orion-Assistant)
 
-[Non-categorized commands (interactions with the world)](https://github.com/Hotride/OrionUO/wiki/Non-categorized-commands-Orion-Assistant-2.0)
+[Non-categorized commands (interactions with the world)](https://github.com/Hotride/OrionUO/wiki/Non-categorized-commands-Orion-Assistant)
 
-[Equipment](https://github.com/Hotride/OrionUO/wiki/Equipment-Orion-Assistant-2.0)
+[Equipment](https://github.com/Hotride/OrionUO/wiki/Equipment-Orion-Assistant)
 
-[Character movement](https://github.com/Hotride/OrionUO/wiki/Character-movement-Orion-Assistant-2.0)
+[Character movement](https://github.com/Hotride/OrionUO/wiki/Character-movement-Orion-Assistant)
 
-[Targeting](https://github.com/Hotride/OrionUO/wiki/Targeting-Orion-Assistant-2.0)
+[Targeting](https://github.com/Hotride/OrionUO/wiki/Targeting-Orion-Assistant)
 
-[Journal](https://github.com/Hotride/OrionUO/wiki/Journal-Orion-Assistant-2.0)
+[Journal](https://github.com/Hotride/OrionUO/wiki/Journal-Orion-Assistant)
 
-[Menu](https://github.com/Hotride/OrionUO/wiki/Menu-Orion-Assistant-2.0)
+[Menu](https://github.com/Hotride/OrionUO/wiki/Menu-Orion-Assistant)
 
-[Gumps](https://github.com/Hotride/OrionUO/wiki/Gumps-Orion-Assistant-2.0)
+[Gumps](https://github.com/Hotride/OrionUO/wiki/Gumps-Orion-Assistant)
 
-[Interactions with other scripts](https://github.com/Hotride/OrionUO/wiki/Interactions-with-other-scripts-Orion-Assistant-2.0)
+[Interactions with other scripts](https://github.com/Hotride/OrionUO/wiki/Interactions-with-other-scripts-Orion-Assistant)
 
-[Interactions with files](https://github.com/Hotride/OrionUO/wiki/Interactions-with-files-Orion-Assistant-2.0)
+[Interactions with files](https://github.com/Hotride/OrionUO/wiki/Interactions-with-files-Orion-Assistant)
 
-[Text window](https://github.com/Hotride/OrionUO/wiki/Text-window-Orion-Assistant-2.0)
+[Text window](https://github.com/Hotride/OrionUO/wiki/Text-window-Orion-Assistant)
 
 [Shop](https://github.com/Hotride/OrionUO/wiki/Shop-commands)
 
-[Trade window](https://github.com/Hotride/OrionUO/wiki/Trade-window-Orion-Assistant-2.0.3)
+[Trade window](https://github.com/Hotride/OrionUO/wiki/Trade-window-Orion-Assistant)
 
-[Client options](https://github.com/Hotride/OrionUO/wiki/Client-options-Orion-Assistant-2.0)
+[Client options](https://github.com/Hotride/OrionUO/wiki/Client-options-Orion-Assistant)
 
 [Prompt](https://github.com/Hotride/OrionUO/wiki/Prompt-commands)
 
@@ -50,22 +50,22 @@
 
 ***
 
-[Game object class](https://github.com/Hotride/OrionUO/wiki/Game-object-class-Orion-Assistant-2.0)
+[Game object class](https://github.com/Hotride/OrionUO/wiki/Game-object-class-Orion-Assistant)
 
-[Player character class](https://github.com/Hotride/OrionUO/wiki/Player-character-class-Orion-Assistant-2.0)
+[Player character class](https://github.com/Hotride/OrionUO/wiki/Player-character-class-Orion-Assistant)
 
-[Journal message class](https://github.com/Hotride/OrionUO/wiki/Journal-message-class-Orion-Assistant-2.0)
+[Journal message class](https://github.com/Hotride/OrionUO/wiki/Journal-message-class-Orion-Assistant)
 
-[Menu object class](https://github.com/Hotride/OrionUO/wiki/Menu-object-class-Orion-Assistant-2.0)
+[Menu object class](https://github.com/Hotride/OrionUO/wiki/Menu-object-class-Orion-Assistant)
 
-[Object coordinates class](https://github.com/Hotride/OrionUO/wiki/Object-coordinates-class-Orion-Assistant-2.0)
+[Object coordinates class](https://github.com/Hotride/OrionUO/wiki/Object-coordinates-class-Orion-Assistant)
 
-[Gump object class](https://github.com/Hotride/OrionUO/wiki/Gump-object-class-Orion-Assistant-2.0)
+[Gump object class](https://github.com/Hotride/OrionUO/wiki/Gump-object-class-Orion-Assistant)
 
-[Gump hook object class](https://github.com/Hotride/OrionUO/wiki/Gump-hook-object-class-Orion-Assistant-2.0)
+[Gump hook object class](https://github.com/Hotride/OrionUO/wiki/Gump-hook-object-class-Orion-Assistant)
 
 [Selected tile object class](https://github.com/Hotride/OrionUO/wiki/Selected-tile-object-class)
 
-[Client macro object class](https://github.com/Hotride/OrionUO/wiki/Client-macrp-object-class)
+[Client macro object class](https://github.com/Hotride/OrionUO/wiki/Client-macro-object-class)
 
 ***
