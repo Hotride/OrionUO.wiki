@@ -260,3 +260,75 @@ Wrestling Stun ability use request..
 
 ...
 
+***
+
+# Introduced in 2.0.9.0
+
+- void Orion.PlayWav('filePath');
+
+Play a *.WAV file from filePath.
+
+***
+
+# Introduced in 2.0.12.0
+
+- void Orion.Screenshot();
+
+Create a screenshot.
+
+***
+
+# Introduced in 2.0.13.0
+
+- void Orion.LogOut();
+
+Client log out ( client will remain running, at login screen ).
+
+***
+
+-  MacroObject Orion.CreateClientMacro(['action'], ['subAction']);
+
+Create a macro in client options.
+
+Returns MacroObject or null reference.
+***
+
+# Introduced in 2.0.14.0
+
+- void Orion.OpenPaperdoll('serial');
+
+Open paperdoll by serial.
+
+***
+
+- void Orion.ClosePaperdoll('serial');
+
+Close paperdoll by serial.
+
+***
+
+- void Orion.MovePaperdoll('serial', x, y);
+
+Move paperdoll by serial to chosen x and y coordinates on screen.
+
+***
+
+# Introduced in 2.0.15.0
+
+- void Orion.ClientViewRange(range);
+
+Set clients view range ( 5 is minimal, 25 is maximal ).
+
+***
+
+- int Orion.ClientViewRange();
+
+Get current client view range.
+
+Returns clients view range in tiles.
+
+***
+
+- void Orion.LoadProfile('name');
+
+Load OA profile by name.
