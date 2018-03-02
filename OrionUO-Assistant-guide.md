@@ -54,6 +54,6 @@
 
 ***
 
-[Orion Assist 2.0 scripting module commands](https://github.com/Hotride/OrionUO/wiki/Orion-Assist-2.0-scripting-module-commands)
+[Orion Assist scripting module commands](https://github.com/Hotride/OrionUO/wiki/Orion-Assist-scripting-module-commands)
 
 ***
