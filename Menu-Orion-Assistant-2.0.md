@@ -53,3 +53,13 @@ Make a choice in the client's open menu - 'name' of the item that named itemName
 - void Orion.CloseMenu('name');
 
 Close the open menu 'name' in the client.
+
+***
+
+# Introduced in 2.0.15.0
+
+- bool Orion.WaitForMenu([delay=1000]);
+
+Awaits ( blocks execution ) for a menu for a given 'delay' of time in ms.
+
+Returns true is a menu was received during the given delay.
