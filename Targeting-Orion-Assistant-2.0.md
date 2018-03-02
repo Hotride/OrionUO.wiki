@@ -241,3 +241,29 @@ This function checks if targeted tile( relative to character position on the map
 - - y - Y offset on the map.
 
 Returns true if tile is valid for targeting.
+
+***
+
+# Introduced in 2.0.13.0
+
+- void Orion.CancalTarget();
+
+Cancels current target ( if present in client ).
+
+***
+
+# Introduced in 2.0.15.0
+
+- bool Orion.WaitForTarget([delay=1000]);
+
+Awaits ( blocks execution ) for a target for 'delay' amount of time.
+
+If client had a target already, immediately returns true.
+
+***
+
+- int Orion.GetTargetType();
+
+Get type of target.
+
+Returns: 0 if there's no target, 1 - neutral, 2 - harmful, 3 - helpful.
