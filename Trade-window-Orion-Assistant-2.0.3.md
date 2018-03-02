@@ -1,5 +1,3 @@
-#A group of commands to work with trade window for Orion Assistant 2.0.3
-
 Command format:
 
 **NameSpace**.**name**(_**requiredParameters**_, [_optionalParameters=defaultValue_]);
