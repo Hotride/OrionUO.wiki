@@ -1,5 +1,3 @@
-# Speech commands
-
 Command format:
 
 NameSpace.name(requiredParameters, [optionalParameters=defaultValue]);
