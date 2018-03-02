@@ -67,3 +67,13 @@ Record the data string and move the string (\ n).
 - void fileObject.Write('data');
 
 Write down the data.
+
+***
+
+# Introduced in 2.0.16.0
+
+- void fileObject.Remove(['filePath']);
+
+Deletes file at filePath.
+
+If filePath was an empty string or null reference, it'll close and try delete fileObject.
