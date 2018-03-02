@@ -1,5 +1,3 @@
-# New targeting system commands ( faster execution)
-
 **targeting this way works faster because there's no target awaiting time after any action request.
 **server receives action to do and target for this action with in a single packet.
 
