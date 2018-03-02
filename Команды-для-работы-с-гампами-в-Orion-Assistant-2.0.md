@@ -22,7 +22,7 @@
 
 # Introduced in 2.0.8.2
 
-- GumoHookObjects Orion.CreateGumpHook('index');
+- GumpHookObjects Orion.CreateGumpHook('index');
 
 Создать ловушку на гамп.
 
