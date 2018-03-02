@@ -128,3 +128,31 @@ Returns: random value starting from 0 and up to value-1.
 - int Orion.Random(minValue, maxValue);
 
 Returns: random value starting from minValue and up to maxValue-1.
+
+***
+
+# Introduced in 2.0.15.0
+
+- void Orion.ActivateClient();
+
+Activates client window.
+
+***
+
+- void Orion.ShutdownWindows(['mode']);
+
+Shuts down your PC :) can add flags as 'mode'.
+
+***
+
+- bool Orion.OnOffHotkeys();
+
+Get current state of hotkeys ( enabled/disabled )
+
+Returns true if hotkeys are enabled, false if disabled.
+
+***
+
+- void Orion.OnOffHotkeys(state);
+
+Sets hotkeys state.
