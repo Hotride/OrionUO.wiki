@@ -1,5 +1,3 @@
-#A group of commands to work with the client options for Orion Assistant 2.0.
-
 Command Format:
 
 **NameSpace**.**name**(_**requiredParameters**_, [_optionalParameters=defaultValue_]);
