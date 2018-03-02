@@ -1,5 +1,3 @@
-# Easy Shopping
-
 Command format:
 
 NameSpace.name(requiredParameters, [optionalParameters=defaultValue]);
