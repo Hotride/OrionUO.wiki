@@ -26,11 +26,11 @@
 
 [Scripts -> Hotkeys tab](https://github.com/Hotride/OrionUO/wiki/Scripts----Hotkeys-tab)
 
-[Agents -> Dress tab](https://github.com/Hotride/OrionUO/wiki/Agents---Dress-tab)
+[Agents -> Dress tab](https://github.com/Hotride/OrionUO/wiki/Agents----Dress-tab)
 
 [Agents -> Party tab](https://github.com/Hotride/OrionUO/wiki/Agents----Party-tab)
 
-[Agents -> Shop](https://github.com/Hotride/OrionUO/wiki/Agents----Shop tab)
+[Agents -> Shop](https://github.com/Hotride/OrionUO/wiki/Agents----Shop-tab)
 
 [Skills tab](https://github.com/Hotride/OrionUO/wiki/Skills-tab)
 
