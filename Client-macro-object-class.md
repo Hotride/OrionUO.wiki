@@ -12,11 +12,12 @@ Returns a MacroObject object.
 
 
 * Example
-This creates a 'BandageSelf' client macro and instantly executes it.
-<dl>
-Orion.CreateClientMacro('BandageSelf').Play(false, 1000);
-</dl>
 
+This creates a 'BandageSelf' client macro and instantly executes it.
+
+```javascript
+Orion.CreateClientMacro('BandageSelf').Play(false, 1000);
+```
 ***
 
 - void macro.AddAction('action', ['subAction']);
