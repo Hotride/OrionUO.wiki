@@ -10,6 +10,8 @@ Creates a MacroObject instance with gives action and possible subactions.
 
 Returns a MacroObject object.
 
+* Example
+
 ***
 
 - void macro.AddAction('action', ['subAction']);
