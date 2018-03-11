@@ -4,6 +4,16 @@ NameSpace.name(requiredParameters, [optionalParameters=defaultValue]);
 
 ***
 
+- MacroObject Orion.CreateClientMacro('action', ['subAction']);
+
+Creates a MacroObject instance with gives action and possible subactions.
+
+Returns a MacroObject object.
+
+***
+
+***
+
 - void macro.AddAction('action', ['subAction']);
 
 Add action entry to macros.
