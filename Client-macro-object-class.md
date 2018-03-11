@@ -11,7 +11,7 @@ Creates a MacroObject instance with gives action and possible subactions.
 Returns a MacroObject object.
 
 
-* Example
+# Example
 
 ```javascript
 //This creates a 'BandageSelf' client macro and instantly executes it.
