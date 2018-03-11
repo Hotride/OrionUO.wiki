@@ -10,7 +10,12 @@ Creates a MacroObject instance with gives action and possible subactions.
 
 Returns a MacroObject object.
 
+
 * Example
+This creates a 'BandageSelf' client macro and instantly executes it.
+<dl>
+Orion.CreateClientMacro('BandageSelf').Play(false, 1000);
+</dl>
 
 ***
 
