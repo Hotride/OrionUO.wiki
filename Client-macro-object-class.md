@@ -12,8 +12,6 @@ Returns a MacroObject object.
 
 ***
 
-***
-
 - void macro.AddAction('action', ['subAction']);
 
 Add action entry to macros.
