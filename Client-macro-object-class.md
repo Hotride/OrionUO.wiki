@@ -13,9 +13,8 @@ Returns a MacroObject object.
 
 * Example
 
-This creates a 'BandageSelf' client macro and instantly executes it.
-
 ```javascript
+//This creates a 'BandageSelf' client macro and instantly executes it.
 Orion.CreateClientMacro('BandageSelf').Play(false, 1000);
 ```
 ***
