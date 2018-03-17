@@ -1,4 +1,4 @@
-**TextWindow is a static reference just like Orion so you can always get it.**
+***TextWindow is a static reference just like Orion so you can always get it.***
 
 Command format: 
 
