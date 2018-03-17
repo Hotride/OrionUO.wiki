@@ -1,5 +1,10 @@
 # Группа команд для работы с текстовым окном для Orion Assistant 2.0.
 
+
+**TextWindow является статическим классом как и класс Orion, тоесть ссылка на него всегда присутствует.**
+
+***
+
 Формат команд:
 
 **NameSpace**.**name**(_**requiredParameters**_, [_optionalParameters=defaultValue_]);
