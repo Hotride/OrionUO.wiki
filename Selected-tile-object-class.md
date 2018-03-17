@@ -1,3 +1,8 @@
+**SelectedTileis a static reference just like Orion so you can always get it.
+You can reassign this reference by targeting something.**
+
+***
+
 Command format:
 
 NameSpace.name(requiredParameters, [optionalParameters=defaultValue]);
