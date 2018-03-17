@@ -1,7 +1,7 @@
 Command format:
 
 
-TextWindow is a static reference just like Orion so you can always get it.
+**TextWindow is a static reference just like Orion so you can always get it.**
  
 
 **NameSpace**.**name**(_**requiredParameters**_, [_optionalParameters=defaultValue_]);
