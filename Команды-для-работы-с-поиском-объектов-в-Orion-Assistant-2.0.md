@@ -38,19 +38,19 @@ _При использовании next - флаг fast выставляется
 
 notoriety - Злобность искомого персонажа.
 
-- innocent/blue
+- innocent/blue (1)
 
-- friendly/green
+- friendly/green (2)
 
-- gray
+- gray (3)
 
-- criminal
+- criminal (4)
 
-- enemy/orange
+- enemy/orange (5)
 
-- murderer/red
+- murderer/red (6)
 
-- invulnerable/yellow
+- invulnerable/yellow (7)
 
 ***
 
