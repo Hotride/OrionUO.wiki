@@ -2,6 +2,9 @@
 
 ***
 
+[Команды для Orion Assistant 2.0](https://github.com/Hotride/OrionUO/wiki/Команды-для-Orion-Assistant-2.0)
+
+***
 [Закладка Main](https://github.com/Hotride/OrionUO/wiki/Закладка-main)
 
 [Закладка Display -> Configuration](https://github.com/Hotride/OrionUO/wiki/Закладка-Display----Configuration)
@@ -47,9 +50,5 @@
 [Диалог Shop Progress Bar](https://github.com/Hotride/OrionUO/wiki/Диалог-Shop-Progress-Bar)
 
 [Диалог Ship Control](https://github.com/Hotride/OrionUO/wiki/Диалог-Ship-Control)
-
-***
-
-[Команды для Orion Assistant 2.0](https://github.com/Hotride/OrionUO/wiki/Команды-для-Orion-Assistant-2.0)
 
 ***
