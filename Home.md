@@ -1,7 +1,3 @@
-[OrionUO Media wiki](https://orion-client.online/wiki)
-
+[Русская вики на github](https://github.com/Hotride/OrionUO/wiki/OrionUO-wiki-на-русском)
 
 [English github wiki](https://github.com/Hotride/OrionUO/wiki/OrionUO-wiki-in-English)
-
-
-[Русская вики на github](https://github.com/Hotride/OrionUO/wiki/OrionUO-wiki-на-русском)
