@@ -2,6 +2,10 @@
 
 ***
 
+[Команды по алфавиту](https://github.com/Hotride/OrionUO/wiki/Команды-по-алфавиту)
+
+***
+
 [Команды для работы с поиском объектов](https://github.com/Hotride/OrionUO/wiki/Команды-для-работы-с-поиском-объектов-в-Orion-Assistant-2.0)
 
 [Команды для работы со списками](https://github.com/Hotride/OrionUO/wiki/Команды-для-работы-со-списками-в-Orion-Assistant-2.0)
