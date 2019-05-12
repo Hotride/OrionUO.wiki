@@ -59,7 +59,7 @@ distance - Дистанция поиска.
 Помимо числовых значений может принимать строковые константы: finddistance, usedistance, opencorpsedistance.
 
 ***
-#UseType
+# UseType
 
 - bool Orion.UseType('graphic', ['color'=0xFFFF], ['container'=self], [recurse=true]);
 
