@@ -1,6 +1,6 @@
 # Options tab 2
 
-![options2](http://www.imageup.ru/img115/3362973/optionstab2.jpg)
+![options2](http://www.imageup.ru/img115/3362977/optionstab2.jpg)
 
 1) Debug options - вывод отладочной информации в окно:
 
