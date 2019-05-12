@@ -1,27 +1,27 @@
 # Proxy
 
-![proxy](http://www.imageup.ru/img130/2765966/tab_proxy.png)
+![proxy](http://www.imageup.ru/img115/3362910/proxy.png)
 
-1) Proxy-servers list.
+1) List of proxy servers.
 
-2) Name - Name of proxy server.
+2) The name of the proxy server.
 
-3) Address - IP-address of proxy server.
+3) Address of the proxy server.
 
-4) Port - Port of proxy server.
+4) SOCKS5 - proxy type (SOCKS4 or SOCKS5 with authorization).
 
-5) SOCKS5 - Use SOCKS5 proxy (with authorization).
+5) Account to connect to a proxy server.
 
-6) Account - Account for authorization on the proxy server.
+6) Password to connect to the proxy server.
 
-7) Password - Password for authorization on the proxy server.
+7) Encrypt password - encrypt the password in the configuration file.
 
-8) Encrypt password - Enable account / password encryption (temporarily not working).
+8) Show password - show password.
 
-9) Show password - display your password while enabled.
+9) Add a new proxy server.
 
-10) Add new - Add a new proxy server with the entered data.
+10) Save the changes to the selected proxy server.
 
-11) Save selected - Save selected proxy server.
+11) Delete the selected proxy server.
 
-12) Remove selected - Delete selected proxy server.
+12) Close the dialogue.
