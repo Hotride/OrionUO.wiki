@@ -2,15 +2,28 @@
 
 ***
 
-[Закладка Launcher:Accounts](https://github.com/Hotride/OrionUO/wiki/Закладка-Launcher:Accounts)
-
-[Закладка Launcher:Proxy](https://github.com/Hotride/OrionUO/wiki/Закладка-Launcher:Proxy)
+[Закладка Launcher:Profiles](https://github.com/Hotride/OrionUO/wiki/Закладка-Launcher:Profiles)
 
 [Закладка Launcher:Updates](https://github.com/Hotride/OrionUO/wiki/Закладка-Launcher:Updates)
 
 [Закладка Launcher:OA Features](https://github.com/Hotride/OrionUO/wiki/Закладка-Launcher:OA-Features)
 
+[Закладка Launcher:Orion Features](https://github.com/Hotride/OrionUO/wiki/Закладка-Launcher:Orion-Features)
+
+[Диалог Launcher:Создать/Редактировать профиль](https://github.com/Hotride/OrionUO/wiki/Диалог-Launcher:Создать-Редактировать-профиль)
+
+[Диалог Launcher:Proxy](https://github.com/Hotride/OrionUO/wiki/Диалог-Launcher:Proxy)
+
+[Диалог Launcher:Предыдущие версии](https://github.com/Hotride/OrionUO/wiki/Диалог-Launcher:Предыдущие-версии)
+
+[Диалог Launcher:Настройка версии клиента (мини)](https://github.com/Hotride/OrionUO/wiki/Диалог-Launcher:Настройка-версии-клиента-(мини))
+
+[Меню Launcher:Настройка версии клиента](https://github.com/Hotride/OrionUO/wiki/Меню-Launcher:Настройка-версии-клиента)
+
+[Диалог Launcher:Настройка версии клиента (расширенная)](https://github.com/Hotride/OrionUO/wiki/Диалог-Launcher:Настройка-версии-клиента-(расширенная))
+
+[Диалог Launcher:Настройка версии клиента (расширенная, плагины)](https://github.com/Hotride/OrionUO/wiki/Диалог-Launcher:Настройка-версии-клиента-(расширенная,-плагины))
+
 ***
 
-**ВНИМАНИЕ!** Если у вас в папке с УО находится UOSteam, тогда лучше сделать копию вашей УО папки в неё устанавливать Orion.
-Иначе ваши настройки от UOSteam к официальному клиенту могут быть утеряны!
+**ВНИМАНИЕ!** Настоятельно рекомендуем устанавливать Orion Launcher и выбирать папки для скачивания файлов Ориона отдельно от УО и остальных программ!
