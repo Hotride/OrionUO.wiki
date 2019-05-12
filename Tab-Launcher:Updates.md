@@ -1,15 +1,21 @@
 # Updates
 
-![updates](http://www.imageup.ru/img130/2765967/tab_updates.png)
+![updates](http://www.imageup.ru/img115/3362911/updates.png)
 
-1) List of files available for updating.
+1) A list of files for which there is an actual update.
 
-2) Progress of downloading and installing updates.
+2) Progress with update progress.
 
-3) Check updates - Request information about updates.
+3) Check updates - request for checking for updates.
 
-4) Apply updates - Apply updates if they are available.
+4) Apply updates - apply available updates.
 
-5) Download Orion Assistant with libraries - Download and install the latest version of the assistant along with all the necessary libraries.
+5) Cancel download - cancel the download of updates.
 
-6) Download Orion Launcher with libraries - Download and install the latest version of the launcher along with all the necessary libraries.
+6) Get Orion.dll for FW - get Orion.dll for the Forgonnet World server.
+
+7) Show changelog - open the list of changes (depending on the selected language).
+
+8) Open backups dialog - open the dialog of previous versions.
+
+9) Check updates in all Orion folders - check for updates for all directories with Orion.
