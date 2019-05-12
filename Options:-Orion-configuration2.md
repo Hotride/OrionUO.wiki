@@ -1,110 +1,155 @@
 # Options tab 2
 
-![options2](http://www.imageup.ru/img130/2766109/optionstab2.jpg)
+![options2](http://www.imageup.ru/img115/3362973/optionstab2.jpg)
 
+1) Debug options - вывод отладочной информации в окно:
 
-1) Debug options - output debugging information to the window;
+- No debug - Не выводить отладочную информацию;
 
-   - No debug - do not display information about debugging
+- FPS only - Отображать только количество FPS;
 
-   - FPS only - Отображать только количество FPS;
+- Debugging - Показывать отладочную информацию (Количество ФПС, масштаб, количество загруженных объектов и т.п.).
 
-   - Debugging - Show debugging information (fps count, scale , loaded object amount e.t.c).
+2) Profiles - Открыть гамп выбора профиля.
 
-2) FPS rate - Desired fps count (Actual may differ from the one indicated here under heavy loads and / or at a slow video card).
+3) Open global gumps configuration - Открыть гамп глобальной настройки профиля.
 
-3) Reduce FPS when UO window is unactive - Урезать ФПС если окно неактивно.
+4) FPS rate - Желаемое количество ФПС (фактическое может отличаться от указанного здесь при больших нагрузках и/или при слабой видеокарте).
 
-4) Standard characters animation delay - Standard delay between changing frames of living being animations.
+5) Reduce FPS when UO window is unactive - Урезать ФПС если окно неактивно.
 
-5) Standard items animation delay - The standard delay between changing frames of inanimated objects.
+6) Standard characters animation delay - Стандартная задержка между сменой кадров анимаций живых существ.
 
-6) Use scaling in game window - use scaling of game window (test version).
+7) Standard items animation delay - Стандартная задержка между сменой кадров неодушевленных объектов.
 
-7) Remove object's text with alpha-blending - text deleting with alpha blending (smooth text removal).
+8) Use scaling in game window - Использовать масштабирование игрового окна (тестовая версия).
 
-8) Draw characters status mode - show character status in the world:
+9) Remove object's text with alpha-blending - Удалять текст объектов используя альфа-блендинг (плавное удаление текста).
 
-   - No draw - do not show;
+10) Draw characters status mode - отображение статуса персонажа в мире:
 
-   - Above character (Text) - Show above character (displayed with text);
+- No draw - Не отображать;
 
-   - Under character (Line) - Show under character (gump with hp line).
+- Above character (Text) - Отображать над персонажем (выводится текстом);
 
-   Draw characters status condition - conditions for character status display:
+- Under character (Line) - Отображать под персонажем (рисуется гамп с линией ХП).
 
-   - Always - always display;
+Draw characters status condition - условие для отображения статуса персонажа:
 
-   - HP <> MaxHP - Display only if hp is not equal to max.(more or less);
+- Always - Всегда отображать;
 
-   - HP lower % - hp is lower of displayed % of max.
+- HP <> MaxHP - Отображать только если ХП не равно максимальному (больше или меньше);
 
-9) Change trees to stumps - trees will be replaced with stumps;
+- HP lower % - ХП меньше указанного количества % от максимального.
 
-10) Marking cave tiles - caved tiles;
+11) Change trees to stumps - Заменить деревья на пеньки;
 
-11) Hide vegetation - hide vegetation;
+12) Marking cave tiles - Разметка тайлов пещер;
 
-12) No fields animation - inanimate fields;
+13) Hide vegetation - Скрывать декоративную растительность;
 
-13) Lock gumps moving - Ability to block accidental closing or moving of certain types of gump. When the option is on and Ctrl + Alt is pressed, locks appear on the available gumps. Green - gump not locked, red - blocked;
+14) No fields animation - Не анимировать филды;
 
-14) Chat need press 'Enter' to activate it - For chat activation press enter;
+15) Lock gumps moving - Возможность блокирования случайного закрытия или перемещения некоторых типов гампов. При включенной опции и зажатых Ctrl+Alt над доступными этой опции гампами появятся замочки. Зеленый - гамп не заблокирован, красный - заблокирован;
 
-15) Hidden characters display mode - display mode of hidden characters:
+16) Chat need press 'Enter' to activate it - Для активации чата необходимо нажать Enter;
 
-   - Original - without changes;
+17) Hidden characters display mode - режим отображения персонажей в невидимости:
 
-   - With alpha-blending, alpha - uses alpha-blending, value is configurable;
+- Original - Без изменений;
 
-   - With spectral color - uses spectral color;
+- With alpha-blending, alpha - Используя альфа-блендинг, значение настраивается;
 
-   - With special spectral color - uses special spectral color;
-    
-16) Change hidden characters mode only for your person - changes hidden characters only for yourself;
+- With spectral color - Используя спектральный цвет;
 
-17) Transparent spell icons, alpha - use transparency for cast icons. level is configurable;
+- With special spectral color - Используя специальный спектральный цвет;
 
-18) Old style maximized statusbar - in new client maximied statusbar is shown from old client gump;
+18) Change hidden characters mode only for your person - Использовать применение режима отображения невидимых персонажей только для себя;
 
-19) Original party statusbar gump - replace party statusgroup to basic;
+19) Transparent spell icons, alpha - Использовать прозрачность для иконок заклинаний. Уровень настраивается;
 
-20) Colorize characters by state - colorize characters based on state (poisoned, paralyzed);
+20) Old style maximized statusbar - Расширенные статусбары в новых клиентах отображаются используя гампы старых;
 
-21) Change animated fields to tiles - change fields to tiles;
+21) Original party statusbar gump - Заменить статусбары от группы на обычные;
 
-22) Add paperdoll slots - add slots to paperdoll for small things;
+22) Colorize characters by state - Раскрашивать персонажей в цвета, согласно из состоянию (отравлен, парализован);
 
-   - Scale images in slots - scale objects on paperdoll (test version);
+23) Change animated fields to tiles - Заменить филды на плитки;
 
-23) Remove statusbars without objects - remove statusbar,whose objects cannot be seen
+24) Add paperdoll slots - Добавить слоты для мелких предметов в папердолл;
 
-24) Show console entry mode under game window - console entry mode under game window;
+25) Scale images in slots - Масштабировать картинки в слотах папердолла (тестовая версия);
 
-25) Draw aura under characters mode -draw aura under character:
+26) Remove statusbars without objects - Удалять статусбары, чьи объекты исчезли с экрана;
 
-   - Never - never show;
+27) Show console entry mode under game window - Отображать режим ввода текста под игровым окном;
 
-   - Only in war mode - show only if war mode is on
+28) Draw aura under characters mode - Отображение ауры под персонажами:
 
-   - Always - always show.
+- Never - Никогда не отображать;
 
-26) Draw aura only if Ctrl pressed - draw aura if Ctrl is pressed;
+- Only in war mode - Отображать только в режиме боя;
 
-27) Screenshots format - screen format:
+- Always - Всегда отображать.
 
-   - BMP;
+29) Draw aura only if Ctral pressed - Отображать ауру только при зажатом Ctrl;
 
-   - PNG;
+30) Screenshots format - Формат скринов:
 
-   - TIFF;
+- BMP;
 
-   - JPEG (by using this type, there might be crashes).
+- PNG;
 
-28) Remove or new draw objects displaying with use blending - smoothly remove/draw world objects/statics with alpha-blending use.
+- TIFF;
 
-29) Draw helmets on shroud in the world - draw helmet about shroud in the world;
+- JPEG (при использовании этого типа могут быть краши).
 
-30) Draw world map before all gumps - draw world map for all gumps;
+31) Remove or new draw objects displaying with use blending - Удалять/отображать объекты мира с использованием альфа-блендинга (плавное отображение/удаление);
 
-31) No draw roofs - without roof draws.
+32) Draw helmets on shroud in the world - Рисовать шлемы поверх шроудов на персонажах в мире;
+
+33) No draw roofs - Не рисовать крыши.
+
+34) Highlight target by type - Подсвечивать прицел в зависимости от его типа (корректно работает на RunUO серверах).
+
+35) Display a world map immediately after entering the world - Отображать карту мира после входа в игру (процесс создания текстуры может быть довольно долгим).
+
+36) Check ping in game, timer in seconds - Проверка пинга в игре каждые N (сколько указано) секунд.
+
+37) Cancel new target system target on Shift+Esc only - Отмена таргета от новой системы прицелов клиента только при зажатом Shift.
+
+38) Use light draw mode for circle of transparency - Использовать облегченную версию алгоритма для круга прозрачности.
+
+39) Combine the same system messages - Объединять одинаковые системные сообщения за последние 5 секунд.
+
+40) Animated hp/mp/st lines in statusbar gump - Полоски хп/мп/ст в статусбарах обновляются не резко, а плавно (рекомендуется выключать для пвп).
+
+41) Dont fix items position in containers - Не исправлять положение предметов в контейнерах (предметы могут вылезать за рабочую область контейнеров).
+
+42) Double click for loot from corpses - Включить возможность лута из трупов по даблклику (контейнеры в трупах будут открываться в обычном режиме, а не лутаться).
+
+43) Dont turn to combiant - Выключить автоповорот к противнику.
+
+44) Cast spells by one click - Начинать произношение заклинаний по одиночному клику на иконку заклинания (а не по даблклику).
+
+45) Object handles display mode: - Режим отображения Object handles
+
+- Default - Стандартное отображение;
+
+- Mobiles + Corpses - Только живые существа и трупы;
+
+- Humans + Corpses - Только гуманоидные существа и трупы;
+
+- Items + Corpses - Только предметы и трупы;
+
+- Custom - Настраивается пользователем. При нажатии на кнопку откроется диалог редактирования;
+
+- Mobiles Only - Только живые существа;
+
+- Humans Only - Только гуманоидные существа;
+
+- Items Only - Только предметы.
+
+46) Object handles always display - Всегда отображать таблички Object handles. Закрытые таблички можно восстановить путем зажатия/отжатия хоткем Ctrl+Shift.
+
+47) Use Sallos style statusbars - Использовать стиль статусбаров как в клиенте Sallos.
