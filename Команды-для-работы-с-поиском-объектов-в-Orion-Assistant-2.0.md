@@ -60,6 +60,7 @@ distance - Дистанция поиска.
 
 ***
 
+# UseType
 - bool Orion.UseType('graphic', ['color'=0xFFFF], ['container'=self], [recurse=true]);
 
 Поиск объекта по типу и цвету в контейнере.
@@ -76,6 +77,7 @@ distance - Дистанция поиска.
 
 ***
 
+# UseFromGround
 - bool Orion.UseFromGround('graphic', ['color'=0xFFFF], ['distance'=useObjectsDistance], ['flags']);
 
 Поиск объекта по типу и цвету на земле.
@@ -92,6 +94,7 @@ distance - Дистанция поиска.
 
 ***
 
+# UseTypeList
 - bool Orion.UseTypeList('listName', ['container'=self], [recurse=true]);
 
 Поиск объекта по списку поиска в контейнере.
@@ -106,6 +109,7 @@ distance - Дистанция поиска.
 
 ***
 
+# UseFromGroundList
 - bool Orion.UseFromGroundList('listName', ['distance'=useObjectsDistance], ['flags']);
 
 Поиск объекта по списку поиска на земле.
@@ -120,6 +124,7 @@ distance - Дистанция поиска.
 
 ***
 
+# FindType
 - StringList Orion.FindType('graphic', ['color'=0xFFFF], ['container'=backpack], ['flags'], ['distance'=searchObjectsDistance], ['notoriety'], [recurse]);
 
 Поиск объекта по типу и цвету.
@@ -142,24 +147,28 @@ distance - Дистанция поиска.
 
 ***
 
+# Ignore
 - void Orion.Ignore('serial', [state=true]);
 
 Установить/снять флаг игнорирования на объект serial.
 
 ***
 
+# IgnoreReset
 - void Orion.IgnoreReset();
 
 Снять флаг игнорирования со всех объектов.
 
 ***
 
+# FindObject
 - GameObject Orion.FindObject('serial');
 
 Результат: объект типа GameObject или null.
 
 ***
 
+# Count
 - int Orion.Count('graphic', ['color'=0xFFFF], ['container'=self], ['distance'=searchObjectsDistance], [recurse=true]);
 
 Возвращает общее количество предметов (не количество найденных объектов, а количество предметов).
@@ -178,18 +187,21 @@ distance - Дистанция поиска.
 
 ***
 
+# ResetIgnoreList
 - void Orion.ResetIgnoreList();
 
 Сбросить использование списка игнорирования.
 
 ***
 
+# UseIgnoreList
 - void Orion.UseIgnoreList('listName');
 
 Использовать список игнорирования listName.
 
 ***
 
+# FindList
 - StringList Orion.FindList('listName', ['container'=backpack], ['flags'], ['distance'=searchObjectsDistance], ['notoriety'], [recurse]);
 
 Поиск объекта по списку поиска.
@@ -208,12 +220,14 @@ distance - Дистанция поиска.
 
 ***
 
+# ObjAtLayer
 - GameObject Orion.ObjAtLayer('layerName', ['serial'=self]);
 
 Результат: объект типа GameObject в указанном слое у объекта serial или null.
 
 ***
 
+# FindFriend
 - String Orion.FindFriend(['flags'=fast], ['distance'=searchObjectsDistance]);
 
 Поиск объекта по списку друзей.
@@ -224,6 +238,7 @@ distance - Дистанция поиска.
 
 ***
 
+# FindEnemy
 - String Orion.FindEnemy(['flags'=fast], ['distance'=searchObjectsDistance]);
 
 Поиск объекта по списку врагов.
@@ -231,3 +246,4 @@ distance - Дистанция поиска.
 - - flags - Флаги фильтров поиска.
 
 - - distance - Дистанция поиска.
+
