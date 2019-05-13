@@ -6,12 +6,14 @@
 
 ***
 
+# SaveConfig
 - void Orion.SaveConfig();
 
 Сохранить конфигурацию.
 
 ***
 
+# SetLight
 - void Orion.SetLight(state, [value=currentLight]);
 
 Установить уровень освещенности.
@@ -22,6 +24,7 @@ value - Значение освещенности от 0 до 31.
 
 ***
 
+# SetWeather
 - void Orion.SetWeather(state, [index=currentWeather], [effectsCount=currentCount], [temperature=currentTemperature]);
 
 Установить погодные условия.
@@ -36,6 +39,7 @@ temperature - Не используется.
 
 ***
 
+# SetSeason
 - void Orion.SetSeason(state, [index=currentIndex], [musicIndex=currentMusic]);
 
 Установить сезон с номером.
@@ -60,6 +64,7 @@ y - Координата Y в мире, куда указывает стрелк
 
 ***
 
+# SaveHotkeys
 - bool Orion.SaveHotkeys('fileName');
 
 Сохранить текущий набор хоткеев под названием fileName (в папку Hotkeys в корне ассиста).
@@ -68,6 +73,7 @@ y - Координата Y в мире, куда указывает стрелк
 
 ***
 
+# LoadHotkeys
 - bool Orion.LoadHotkeys('fileName');
 
 Загрузить набор хоткеев c названием fileName (из папки Hotkeys в корне ассиста).
@@ -76,6 +82,7 @@ y - Координата Y в мире, куда указывает стрелк
 
 ***
 
+# Cast
 - void Orion.Cast(spellIndex/'spellName', ['targetSerial']);
 
 Произнести заклинание spellName (так же можно обращаться по порядковому номеру).
@@ -84,6 +91,7 @@ y - Координата Y в мире, куда указывает стрелк
 
 ***
 
+# UseSkill
 - void Orion.UseSkill(skillIndex/'skillName', ['targetSerial']);
 
 Использовать навык skillName (так же можно обращаться по порядковому номеру).
@@ -92,6 +100,7 @@ y - Координата Y в мире, куда указывает стрелк
 
 ***
 
+# SkillValue
 - int Orion.SkillValue(skillIndex/'skillName', ['type'=real]);
 
 Получить значение навыка skillName (так же можно обращаться по порядковому номеру).
@@ -102,12 +111,14 @@ type - тип значения: real, base, cap, lock.
 
 ***
 
+# CloseUO
 - void Orion.CloseUO();
 
 Закрыть клиент игры.
 
 ***
 
+# WarMode
 - void Orion.WarMode([state=switch]);
 
 Переключить боевой режим.
@@ -116,6 +127,7 @@ state - Включи/выключить режим войны. Если не у�
 
 ***
 
+# Morph
 - void Orion.Morph(['graphic'=0]);
 
 Изменить тело персонажа на graphic.
@@ -124,24 +136,28 @@ state - Включи/выключить режим войны. Если не у�
 
 ***
 
+# Resend
 - void Orion.Resend();
 
 Синхронизация с сервером. Можно использовать раз в несколько секунд.
 
 ***
 
+# Sound
 - void Orion.Sound(index);
 
 Проиграть звук index.
 
 ***
 
+# EmoteAction
 - void Orion.EmoteAction('actionName');
 
 Запрос воспроизведения эмоции actionName.
 
 ***
 
+# BuffExists
 - void Orion.BuffExists('name');
 
 Проверка наличия баффов по имени или Graphic.
@@ -152,6 +168,7 @@ state - Включи/выключить режим войны. Если не у�
 
 # Introduced in 2.0.7.0
 
+# UseAbility
 - void Orion.UseAbility('abilityName');
 
 Использование способности abilityName.
@@ -160,12 +177,14 @@ abilityName может быть 'Primary', 'Secondary', реальное наз�
 
 ***
 
+# UseWrestlingDisarm
 - void Orion.UseWrestlingDisarm();
 
 Использование способности Wrestling Disarm.
 
 ***
 
+# UseWrestlingStun
 - void Orion.UseWrestlingStun();
 
 Использование способности Wrestling Stun.
@@ -182,6 +201,7 @@ abilityName может быть 'Primary', 'Secondary', реальное наз�
 
 # Introduced in 2.0.9.0
 
+# PlayWav
 - void Orion.PlayWav('filePath');
 
 Проиграть *.WAV файл по указанному пути.
@@ -202,6 +222,7 @@ Orion.PlayWav('C:/Sounds/alert.wav');
 
 # Introduced in 2.0.12.0
 
+# Screenshot
 - void Orion.Screenshot();
 
 Сделать скриншот экрана.
@@ -210,12 +231,14 @@ Orion.PlayWav('C:/Sounds/alert.wav');
 
 # Introduced in 2.0.13.0
 
+# LogOut
 - void Orion.LogOut();
 
 Выйти из игры (оставив клиент включенным).
 
 ***
 
+# CreateClientMacro
 - MacroObject Orion.CreateClientMacro(['action'], ['subAction']);
 
 Создать новый макрос клиента.
@@ -226,18 +249,21 @@ Orion.PlayWav('C:/Sounds/alert.wav');
 
 # Introduced in 2.0.14.0
 
+# OpenPaperdoll
 - void Orion.OpenPaperdoll('serial');
 
 Открыть папердолл персонажа serial.
 
 ***
 
+# ClosePaperdoll
 - void Orion.ClosePaperdoll('serial');
 
 Закрыть папердолл персонажа serial.
 
 ***
 
+# MovePaperdoll
 - void Orion.MovePaperdoll('serial', x, y);
 
 Переместить папердолл персонажа serial в экранные координаты x,y.
@@ -246,12 +272,14 @@ Orion.PlayWav('C:/Sounds/alert.wav');
 
 # Introduced in 2.0.15.0
 
+# ClientViewRange
 - void Orion.ClientViewRange(range);
 
 Установить View Range клиента равным range (минимум 5, максимум 24).
 
 ***
 
+# ClientViewRange
 - int Orion.ClientViewRange();
 
 Получить текущее значение View Range клиента.
@@ -260,6 +288,87 @@ Orion.PlayWav('C:/Sounds/alert.wav');
 
 ***
 
+# LoadProfile
 - void Orion.LoadProfile('name');
 
 Загрузить профиль с именем name. Если профиль не найден - ничего не происходит.
+
+***
+
+# Introduced in 3.0.0.0
+
+# StopMacro
+- void Orion.StopMacro();
+
+Остановить проигрывание макроса ассистента.
+
+***
+
+- void AddDisplayTimer('id', timer, [position='RightTop'], [shape='Circle|Bar'], [name=''], [x=0], [y=0], [textColor='0xFFFF'], [font=0xFF], [backgroundColor='0xFFFFFFFE']);
+
+Нарисовать таймер отображения в окне клиента.
+
+- - id - строка, идентификатор таймера для дальнейшего взаимодействия с ним;
+
+- - timer - число, сколько миллисекунд будет отображаться таймер (и идти обратный отсчет);
+
+- - position - строка, позиция таймера, может быть: Left, Right, Top, Bottom, LeftTop, RightTop, LeftBottom, RightBottom, AboveChar (над персонажем), UnderChar (под персонажем), Custom (пользовательское положение, задается в x,y);
+
+- - shape - строка, фигура таймера, может быть Circle, Rectangle, Line. Может иметь дополнение Bar, тогда таймер будет анимировано уменьшаться по мере приближения к нулю;
+
+- - name - строка, название таймера, которое будет отображаться. Может быть пустой строкой;
+
+- - x,y - для Custom таймеров - экранные координаты, для других типов - смещение таймера относительно его положения на экране;
+
+- - textColor - Цвет текста таймера, 0xFFFF - использовать стандартный цвет;
+
+- - font - Шрифт текста, 0xFF - использовать стандартный шрифт;
+
+- - backgroundColor - Цвет фона таймера, 0xFFFFFFFE - использовать стандартный цвет.
+
+***
+
+- bool DisplayTimerExists('id');
+
+Проверка на существование таймера отображения в клиенте с указанным id.
+
+Результат: true если таймер отображается.
+
+***
+
+- void RemoveDisplayTimer('id');
+
+Удалить таймер отображения с указанным id.
+
+***
+
+- void Boxhack('serial');
+
+Заблокировать закрытие автоматическое контейнера serial (вручную, по клику правой кнопкой мышки, он закроется).
+
+***
+
+- bool AbilityStatus('name');
+
+Получить состояние абилки name.
+
+name может быть 'primary' и 'secondary'.
+
+Результат: true если абилка активна.
+
+***
+
+- bool SpellStatus('name');
+
+Получить состояние заклинания name.
+
+Результат: true если заклинание активно.
+
+***
+
+- void SetSkillStatus('name', 'status');
+
+Установить состояние роста скилла name на status.
+
+status может быть 'Up', 'Down', 'Lock'.
+
