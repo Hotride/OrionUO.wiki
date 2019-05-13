@@ -95,3 +95,105 @@ hook - Ловушка, созданная при помощи функции Ori
 Ожидание прихода гампа в клиент за период времени delay (мс) начиная от вызова команды.
 
 Результат: true если гамп получен.
+
+***
+
+# Introduced in 3.0.0.0
+
+# MoveGump
+- void Orion.MoveGump('type', x, y, [serial='any'], [id='any']);
+
+Переместить гамп с типом type в координаты x,y. Если указаны serial/id - производится дополнительная проверка по этим параметрам.
+
+type может быть:
+
+- - paperdoll
+
+- - statusbar
+
+- - dye
+
+- - options
+
+- - generic
+
+- - menu
+
+- - graymenu
+
+- - trade
+
+- - shop
+
+- - radar
+
+- - map
+
+- - skills
+
+- - journal
+
+- - container
+
+- - spellbook
+
+- - spell
+
+- - drag
+
+- - textentrydialog
+
+- - question
+
+- - selectcolor
+
+- - selectfont
+
+- - notify
+
+- - book
+
+- - tip
+
+- - partymanifest
+
+- - mail
+
+- - characterprofile
+
+- - menubar
+
+- - buff
+
+- - chat
+
+- - bulletinboard
+
+- - bulletinboarditem
+
+- - worldmap
+
+- - custom
+
+- - targetsystem
+
+- - contextmenu
+
+- - skill
+
+- - combatbook
+
+- - ability
+
+- - racialabilitiesbook
+
+- - racialability
+
+- - customhouse
+
+- - property
+
+- - propertyicon
+
+- - profiles
+
