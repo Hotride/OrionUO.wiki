@@ -2,63 +2,63 @@
 
 Список слоев:
 
-1 - RightHand
+- RightHand
 
-2 - LeftHand
+- LeftHand
 
-3 - Shoes
+- Shoes
 
-4 - Pants
+- Pants
 
-5 - Shirt
+- Shirt
 
-6 - Helmet
+- Helmet
 
-7 - Gloves
+- Gloves
 
-8 - Ring
+- Ring
 
-9 - Talisman
+- Talisman
 
-10 - Necklace
+- Necklace
 
-11 - Hair
+- Hair
 
-12 - Waist
+- Waist
 
-13 - InnerTorso
+- InnerTorso
 
-14 - Bracelet
+- Bracelet
 
-15 - Face
+- Face
 
-16 - Beard
+- Beard
 
-17 - MidTorso
+- MidTorso
 
-18 - Earrings
+- Earrings
 
-19 - Arms
+- Arms
 
-20 - Cloak
+- Cloak
 
-21 - Backpack
+- Backpack
 
-22 - Robe
+- Robe
 
-23 - Eggs
+- Eggs
 
-24 - Legs
+- Legs
 
-25 - Mount
+- Mount
 
-26 - Buy
+- Buy
 
-27 - Resale
+- Resale
 
-28 - Sell
+- Sell
 
-29 - Bank
+- Bank
 
 ***
 
@@ -68,6 +68,7 @@
 
 ***
 
+# SetDressBag
 - void Orion.SetDressBag(['serial'=targetRequest]);
 
 Изменить серийник сумки для одежды на serial.
@@ -76,36 +77,42 @@
 
 ***
 
+# UnsetDressBag
 - void Orion.UnsetDressBag();
 
 Сбросить серийник сумки для одежды.
 
 ***
 
+# SetArm
 - void Orion.SetArm('setName');
 
 Запомнить оружее.
 
 ***
 
+# UnsetArm
 - void Orion.UnsetArm('setName');
 
 Очистить набор setName.
 
 ***
 
+# SetDress
 - void Orion.SetDress('setName');
 
 Запомнить одежду в набор setName (кроме оружия и щита).
 
 ***
 
+# UnsetDress
 - void Orion.UnsetDress('setName');
 
 Очистить набор setName.
 
 ***
 
+# Arm
 - void Orion.Arm('setName');
 
 Одеть набор setName.
@@ -114,12 +121,14 @@
 
 ***
 
+# Disarm
 - void Orion.Disarm();
 
 Разоружиться.
 
 ***
 
+# Dress
 - void Orion.Dress('setName');
 
 Одеть набор setName.
@@ -128,24 +137,29 @@
 
 ***
 
+# Undress
 - void Orion.Undress();
 
 Снять с себя все кроме оружия и щита.
 
 ***
 
+# Unequip
 - void Orion.Unequip('layerName');
 
 Снять предмет с указанного слоя.
 
 ***
 
+# Equip
 - void Orion.Equip('serial');
 
 Одеть указанный предмет.
 
 ***
 
+# EquipT
 - void Orion.EquipT('graphic', ['color'=0xFFFF]);
 
 Найти предмет в рюкзаке и подсумках персонажа с типом graphic и цветом color (при необходимости) и одеть.
+
