@@ -6,6 +6,7 @@
 
 ***
 
+# Info
 - void Orion.Info(['serial'=targetRequest]);
 
 Вывод информации о объекте serial в текстовое окно.
@@ -14,6 +15,7 @@
 
 ***
 
+# InfoTile
 - void Orion.InfoTile(['lasttile'=targetRequest]);
 
 Вывод информации о 'lasttile' (тайл, на который был наведен прицел в клиенте в последний раз) в текстовое окно.
@@ -22,6 +24,7 @@
 
 ***
 
+# GetSerial
 - String Orion.GetSerial('serial');
 
 Возвращает реальное значение serial.
@@ -30,6 +33,7 @@
 
 ***
 
+# GetGraphic
 - String Orion.GetGraphic('graphic');
 
 Возвращает реальное значение graphic.
@@ -38,6 +42,7 @@
 
 ***
 
+# GetContainer
 - String Orion.GetContainer('serial');
 
 Возвращает серийник объекта, в котором расположен объект с серйником serial.
@@ -46,30 +51,35 @@
 
 ***
 
+# Click
 - void Orion.Click(['serial'=self]);
 
 Запрос клика на объект serial.
 
 ***
 
+# UseObject
 - void Orion.UseObject(['serial'=self]);
 
 Запрос использования (даблклик) объекта serial.
 
 ***
 
+# GetStatus
 - void Orion.GetStatus(['serial'=self]);
 
 Запрос статуса объекта serial.
 
 ***
 
+# Attack
 - void Orion.Attack('serial');
 
 Запрос атаки объекта serial.
 
 ***
 
+# Hide
 - void Orion.Hide(['serial'=targetRequest]);
 
 Спрятать объект serial.
@@ -78,42 +88,49 @@
 
 ***
 
+# RenameMount
 - void Orion.RenameMount('serial', 'new name');
 
 Переименовать принадлежащее вам животное serial.
 
 ***
 
+# Drop
 - void Orion.Drop(['serial'=targetRequest], [count=0(all)], [x=-1, y=-1, z=0]);
 
 Бросить предмет serial количеством count в координаты x, y, z в мире, без параметров вызывает прицел.
 
 ***
 
+# DropHere
 - void Orion.DropHere(['serial'=targetRequest], [count=0(all)]);
 
 Сбросить предмет serial под ноги количеством count. Без параметров вызывает прицел для указания желаемого объекта, без параметров вызывает прицел.
 
 ***
 
+# MoveItem
 - void Orion.MoveItem(['serial'=targetRequest], [count=0(all)], ['container'=backpack], [x=-1, y=-1], [z=0]);
 
 Переместить объект serial количеством count в контейнер container по координатам x, y, z (z при броске на землю), без параметров вызывает прицел.
 
 ***
 
+# GetDistance
 - int Orion.GetDistance('serial');
 
 Возвращает дистанцию до объекта.
 
 ***
 
+# GetDistance
 - int Orion.GetDistance(x, y);
 
 Возвращает дистанцию до координат.
 
 ***
 
+# BandageSelf
 - void Orion.BandageSelf();
 
 Перебинтоваться.
@@ -162,12 +179,14 @@
 
 ***
 
+# GetFriendsStatus
 - void Orion.GetFriendsStatus();
 
 Запрос статуса друзей, находящихся в пределах видимости.
 
 ***
 
+# GetEnemiesStatus
 - void Orion.GetEnemiesStatus();
 
 Запрос статуса врагов, находящихся в пределах видимости.
@@ -176,6 +195,7 @@
 
 # Introduced in 2.0.7.0
 
+# GetLastTargetPosition
 - PositionObject Orion.GetLastTargetPosition();
 
 Получить последние актуальные координаты для LastTarget, если объект исчез - вернутся координаты, где был этот объект в последний раз.
@@ -184,6 +204,7 @@
 
 ***
 
+# GetLastAttackPosition
 - PositionObject Orion.GetLastAttackPosition();
 
 Получить последние актуальные координаты для LastAttack, если объект исчез - вернутся координаты, где был этот объект в последний раз.
@@ -194,6 +215,7 @@
 
 # Introduced in 2.0.8.0
 
+# OpenContainer
 - bool Orion.OpenContainer('serial', ['delay'=600], ['errorTextPattern']);
 
 Открыть контейнер.
@@ -208,12 +230,14 @@
 
 ***
 
+# ObjectExists
 - bool Orion.ObjectExists('serial');
 
 Результат: true если объект есть в памяти ассистента.
 
 ***
 
+# RequestName
 - String Orion.RequestName('serial', ['delay'=200]);
 
 Запросить имя объекта. Если имя уже присвоено объекту - немедленно возвращает его, в ином случае - кликает на объект и ждет информации о имени.
@@ -244,6 +268,7 @@
 
 # Introduced in 2.0.13.0
 
+# ShowStatusbar
 - void Orion.ShowStatusbar('serial', x, y, [minimized=true]);
 
 Отобразить/переместить гамп статусбара в клиенте.
@@ -258,6 +283,72 @@ minmized - Только для своего персонажа. Если false -
 
 ***
 
+# CloseStatusbar
 - void Orion.CloseStatusbar('serial');
 
 Закрыть гамп объекта serial.
+
+***
+
+# Introduced in 3.0.0.0
+
+# DragItem
+- void Orion.DragItem('serial', [count=0]);
+
+Взять предмет serial в руку количеством count. Еслти count указан 0 - берет весь стак предметов.
+
+***
+
+# DropDraggedItem
+- void Orion.DropDraggedItem([container='backpack'], [x=-1], [y=-1], [z=-256]);
+
+Бросить предмет в контейнер container, который находится в руке персонажа.
+
+- - container - Контейнер, куда будем кидать предмет;
+
+- - x,y,z - Координаты для дропа предмета. Z указывается только для дропа на землю;
+
+***
+
+# DropDraggedItemRelative
+- void Orion.DropDraggedItemRelative(x, y, [z=0]);
+
+Бросить предмет на землю, который находится в руке персонажа, относительно персонажа.
+
+- - x,y,z - Координаты для дропа предмета;
+
+***
+
+# EquipDraggedItem
+- void Orion.EquipDraggedItem([container='self']);
+
+Одеть предмет, который находится в руке персонажа.
+
+***
+
+- void AddHighlightCharacter('serial', 'color', [priorityHighlight=false]);
+
+Добавить персонажа serial в список для пользовательской подсветки с цветом color.
+
+priorityHighlight - определяет тип подсветки.
+
+Если указано false - то будет иметь низкий приоритет подсветки (если персонаж атакован/отравлен или емуут прочие состояния - он будет окрашен ими).
+
+Если true - наивысший и будет подсвечивать персонажа всегда этим цветом, независимо от состояний attacked/poisoned и прочих.
+
+***
+
+- void RemoveHighlightCharacter('serial', [priorityHighlight=false]);
+
+Удалить персонажа serial из списка для пользовательской подсветки.
+
+priorityHighlight - определяет тип подсветки (см. AddHighlightCharacter).
+
+***
+
+- void ClearHighlightCharacters([priorityHighlight=false]);
+
+Очистить список пользовательских подсветок персонажей для типа priorityHighlight.
+
+priorityHighlight - определяет тип подсветки (см. AddHighlightCharacter).
+
