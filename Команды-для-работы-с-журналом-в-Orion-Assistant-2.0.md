@@ -6,12 +6,14 @@
 
 ***
 
+# ShowJournal
 - void Orion.ShowJournal([linesCount=maxLines]);
 
 Вывести содержимое журнала в текстовое окно, linesCount - количество выводимых строк.
 
 ***
 
+# ClearJournal
 - void Orion.ClearJournal(['pattern'], ['flags'], ['serial'=0], ['color'=0xFFFF]);
 
 Очистка журнала.
@@ -20,12 +22,14 @@
 
 ***
 
+# JournalIgnoreCase
 - void Orion.JournalIgnoreCase([state=false]);
 
 Включить/выключить игнорирование регистра для поиска текста в журнале.
 
 ***
 
+# InJournal
 - JournalMessage Orion.InJournal('pattern', ['flags'], ['serial'=0], ['color'=0xFFFF], [startTime=0, endTime=0]);
 
 Поиск данных в журнале.
@@ -46,6 +50,7 @@
 
 ***
 
+# WaitJournal
 - JournalMessage Orion.WaitJournal('pattern', startTime, endTime, [flags], ['serial'=0], ['color'=0xFFFF]);
 
 Ожидание появления данных в журнале.
@@ -68,6 +73,7 @@
 
 # Introduced in 2.0.7.0
 
+# LastJournalMessage
 - JournalMessage Orion.LastJournalMessage();
 
 Получить последнее сообщение журнала ассиста.
@@ -78,14 +84,17 @@
 
 # Introduced in 2.0.8.0
 
+# JournalCount
 - int Orion.JournalCount();
 
 Результат: Количество записей в журнале.
 
 ***
 
+# JournalLine
 - JournalMessage Orion.JournalLine(index);
 
 Получить сообщение журнала ассиста под номером index.
 
 Результат: объект типа JournalMessage или null, если сообщения с указанным номером в журнале нет.
+
