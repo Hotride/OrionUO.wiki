@@ -6,6 +6,7 @@
 
 ***
 
+# Wait
 - void Orion.Wait('delay');
 
 Ждать delay миллисекунд.
@@ -14,18 +15,21 @@
 
 ***
 
+# Now
 - int Orion.Now();
 
 Результат: текущее время в миллисекундах.
 
 ***
 
+# LoadScript
 - void Orion.LoadScript('filePath');
 
 Загрузить файл скрипта.
 
 ***
 
+# Exec
 - void Orion.Exec('functionName', [oneScriptRunning=false], [argumentsList]);
 
 Запустить функцию.
@@ -38,6 +42,7 @@
 
 ***
 
+# Terminate
 - void Orion.Terminate('functionName', ['functionsSave']);
 
 Завершить выполнение скрипта. Регистр названий функций важен!!!
@@ -48,6 +53,7 @@
 
 ***
 
+# ScriptRunning
 - bool Orion.ScriptRunning('functionName');
 
 Проверка, запущен ли скрипт.
@@ -58,12 +64,14 @@
 
 # Introduced in 2.0.7.0
 
+# Launch
 - void Orion.Launch('filePath', [arguments]);
 
 Запуск сторонней программы по пути filePath с параметрами arguments.
 
 ***
 
+# Contains
 - bool Orion.Contains(text, pattern, [ignoreCase=true]);
 
 Проверка на наличие в строке текста, или наборов текста, разделенных |
@@ -80,6 +88,7 @@
 
 ***
 
+# Split
 - StringList Orion.Split(text, [separator=' '], [skipEmptyWorld=true]);
 
 Разбиение строки text на слова, используя разделитель между словами separator.
@@ -96,36 +105,42 @@
 
 # Introduced in 2.0.8.0
 
+# OAVersion
 - String Orion.OAVersion();
 
 Результат: Текущая версия ассистента, например "2.0.8.0".
 
 ***
 
+# Connected
 - bool Orion.Connected();
 
 Результат: true если подключены к серверу и вошли в мир.
 
 ***
 
+# Time
 - String Orion.Time(['format'=hh:mm:ss.zzz]);
 
 Результат: Возвращает текущее время, например "13:27:41.508".
 
 ***
 
+# Date
 - String Orion.Date(['format'=dd.MM.yyyy]);
 
 Результат: Возвращает текущую дату, например "26.05.2017".
 
 ***
 
+# Random
 - int Orion.Random([value=2147483647]);
 
 Результат: Возвращает случайное число от 0 до value-1.
 
 ***
 
+# Random
 - int Orion.Random(minValue, maxValue);
 
 Результат: Возвращает случайное число от minValue до maxValue-1.
@@ -134,18 +149,21 @@
 
 # Introduced in 2.0.15.0
 
+# ActivateClient
 - void Orion.ActivateClient();
 
 Активировать окно клиента.
 
 ***
 
+# ShutdownWindows
 - void Orion.ShutdownWindows(['mode']);
 
 Выключить компьютер. Если указан mode как 'forced' - добавляет соответствующий флаг.
 
 ***
 
+# OnOffHotkeys
 - bool Orion.OnOffHotkeys();
 
 Получить текущее состояние использования хоткеев (включено/выключено)
@@ -154,6 +172,31 @@
 
 ***
 
+# OnOffHotkeys
 - void Orion.OnOffHotkeys(state);
 
 Изменить текущее состояние использования хоткеев (включено/выключено) на state.
+
+***
+
+# Introduced in 3.0.0.0
+
+# PauseScript
+- void Orion.PauseScript();
+
+Поставить текущий скрипт на паузу.
+
+***
+
+# PauseScript
+- void Orion.PauseScript('name');
+
+Поставить указанный (name) скрипт на паузу.
+
+***
+
+# ResumeScript
+- void Orion.ResumeScript('name');
+
+Возобновить работу указанного (name) скрипта.
+
