@@ -6,12 +6,14 @@
 
 ***
 
+# BlockMoving
 - void Orion.BlockMoving(state);
 
 Заблокировать возможность перемещения персонажа.
 
 ***
 
+# CanWalk
 - bool Orion.CanWalk(direction, x, y, z);
 
 Проверка на возможность сделать шаг.
@@ -20,6 +22,7 @@
 
 ***
 
+# Step
 - bool Orion.Step(direction, [run=false]);
 
 Запрос на перемещение персонажа с возможностью бега.
@@ -28,6 +31,7 @@
 
 ***
 
+# WalkTo
 - bool Orion.WalkTo(x, y, z, [distance=1]);
 
 Поиск пути к указанным координатам до достижения указанного расстояния. Использовать в пределах 1 экрана.
@@ -36,14 +40,17 @@
 
 ***
 
+# StopWalking
 - void Orion.StopWalking();
 
 Отменить поиск пути.
 
 ***
 
+# IsWalking
 - bool Orion.IsWalking();
 
 Идет ли персонаж в данный момент (автоматическое перемещение).
 
 Результат: true если автоперемещение включено.
+
