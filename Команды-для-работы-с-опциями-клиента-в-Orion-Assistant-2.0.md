@@ -493,3 +493,4 @@
 - void OptionFastRotation(state);
 
 Установить состояние опции Fast Rotation.
+
