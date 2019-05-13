@@ -1,5 +1,3 @@
-https://github.com/Hotride/OrionUO/wiki/Команды-для-работы-с-гампами-в-Orion-Assistant-2.0
-
 # Группа команд для работы с гампами для Orion Assistant 2.0.
 
 Формат команд:
