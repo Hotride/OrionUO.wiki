@@ -1,4 +1,4 @@
-# Класс игрового персонажа для Orion Assistant 2.0.
+# Класс игрового объекта для Orion Assistant 2.0.
 
 Формат команд:
 
@@ -6,381 +6,290 @@
 
 ***
 
-- String Player.Serial();
+# Serial
+- String obj.Serial();
 
 Результат: серийник объекта.
 
 ***
 
-- String Player.Graphic();
+# Graphic
+- String obj.Graphic();
 
 Результат: тип объекта (ИД картинки).
 
 ***
 
-- String Player.Color();
+# Color
+- String obj.Color();
 
 Результат: цвет объекта.
 
 ***
 
-- int Player.X();
+# X
+- int obj.X();
 
 Результат: координата X объекта в мире.
 
 ***
 
-- int Player.Y();
+# Y
+- int obj.Y();
 
 Результат: координата Y объекта в мире.
 
 ***
 
-- int Player.Z();
+# Z
+- int obj.Z();
 
 Результат: координата Z объекта в мире.
 
 ***
 
-- String Player.Container();
+# Container
+- String obj.Container();
 
 Результат: серийник объекта-родителя. 0xFFFFFFFF если объект находится в мире.
 
 ***
 
-- int Player.Map();
+# Map
+- int obj.Map();
 
 Результат: индекс карты мира объекта.
 
 ***
 
-- int Player.Count();
+# Count
+- int obj.Count();
 
 Результат: количество.
 
 ***
 
-- int Player.Flags();
+# Flags
+- int obj.Flags();
 
 Результат: флаги объекта.
 
 ***
 
-- String Player.Name();
+# Name
+- String obj.Name();
 
 Результат: имя объекта (для предметов пустое, пока не кликнут на объект).
 
 ***
 
-- bool Player.Mobile();
+# Mobile
+- bool obj.Mobile();
 
 Результат: true если объет живой.
 
 ***
 
-- bool Player.Ignored();
+# Ignored
+- bool obj.Ignored();
 
 Результат: true если объет помечен как игнорируемый.
 
 ***
 
-- bool Player.Frozen();
+# Frozen
+- bool obj.Frozen();
 
 Результат: true если объет заморожен.
 
 ***
 
-- bool Player.Poisoned();
+# Poisoned
+- bool obj.Poisoned();
 
 Результат: true если объет отравлен.
 
 ***
 
-- bool Player.Paralyzed();
-
-Результат: true если объет парализован.
-
-***
-
-- bool Player.Flying();
+# Flying
+- bool obj.Flying();
 
 Результат: true если объет летит (способность гаргульи).
 
 ***
 
-- bool Player.YellowHits();
+# YellowHits
+- bool obj.YellowHits();
 
 Результат: true если у объета желтая полоска жизней.
 
 ***
 
-- bool Player.IgnoreCharacters();
+# IgnoreCharacters
+- bool obj.IgnoreCharacters();
 
 Результат: true если объет игнорирует персонажей при перемещении.
 
 ***
 
-- bool Player.Locked();
+# Locked
+- bool obj.Locked();
 
 Результат: true если объет нельзя сдвинуть с места и выделить (свойство предметов).
 
 ***
 
-- bool Player.WarMode();
+# WarMode
+- bool obj.WarMode();
 
 Результат: true если объет находится в режиме боя.
 
 ***
 
-- bool Player.Hidden();
+# Hidden
+- bool obj.Hidden();
 
 Результат: true если объет невидимый.
 
 ***
 
-- bool Player.IsHuman();
+# IsHuman
+- bool obj.IsHuman();
 
 Результат: true если объет - человекоподобное существо.
 
 ***
 
-- bool Player.IsPlayer();
+# IsPlayer
+- bool obj.IsPlayer();
 
 Результат: true если объет - текущий игрок.
 
 ***
 
-- bool Player.IsCorpse();
+# IsCorpse
+- bool obj.IsCorpse();
 
 Результат: true если объет - труп.
 
 ***
 
-- int Player.Layer();
+# Layer
+- int obj.Layer();
 
 Результат: Номер слоя, в котором находится объект.
 
 ***
 
-- bool Player.IsMulti();
+# IsMulti
+- bool obj.IsMulti();
 
 Результат: true если объет - мульти.
 
 ***
 
-- int Player.EquipLayer();
+# EquipLayer
+- int obj.EquipLayer();
 
 Результат: Номер слоя, в котором должент находиться объект.
 
 ***
 
-- int Player.Hits();
+# Hits
+- int obj.Hits();
 
 Результат: Количество жизни объекта.
 
 ***
 
-- int Player.MaxHits();
+# MaxHits
+- int obj.MaxHits();
 
 Результат: Максмальное количество жизни объекта.
 
 ***
 
-- int Player.Mana();
+# Mana
+- int obj.Mana();
 
 Результат: Количество маны объекта.
 
 ***
 
-- int Player.MaxMana();
+# MaxMana
+- int obj.MaxMana();
 
 Результат: Максмальное количество маны объекта.
 
 ***
 
-- int Player.Stam();
+# Stam
+- int obj.Stam();
 
 Результат: Количество выносливости объекта.
 
 ***
 
-- int Player.MaxStam();
+# MaxStam
+- int obj.MaxStam();
 
 Результат: Максмальное количество выносливости объекта.
 
 ***
 
-- bool Player.Female();
+# Female
+- bool obj.Female();
 
 Результат: true если персонаж женского пола.
 
 ***
 
-- int Player.Race();
+# Race
+- int obj.Race();
 
 Результат: Номер рассы объекта.
 
 ***
 
-- int Player.Direction();
+# Direction
+- int obj.Direction();
 
 Результат: Направление объекта.
 
 ***
 
-- int Player.Notoriety();
+# Notoriety
+- int obj.Notoriety();
 
 Результат: Злобность объекта.
 
 ***
 
-- bool Player.CanChangeName();
+# CanChangeName
+- bool obj.CanChangeName();
 
 Результат: true если объекту можно изменить имя.
 
 ***
 
-- bool Player.Dead();
+# Dead
+- bool obj.Dead();
 
 Результат: true если объект мертв.
 
 ***
 
-- int Player.Str();
+# Exists
+- bool obj.Exists();
 
-Результат: Значение характеристики сила объекта.
-
-***
-
-- int Player.Int();
-
-Результат: Значение характеристики интеллект объекта.
+Результат: true если объект существует.
 
 ***
 
-- int Player.Dex();
+# Introduced in 2.0.8.2
 
-Результат: Значение характеристики ловкость объекта.
-
-***
-
-- int Player.LockStrState();
-
-Результат: Значение перспективы роста характеристики сила объекта.
-
-***
-
-- int Player.LockIntState();
-
-Результат: Значение перспективы роста характеристики интеллект объекта.
-
-***
-
-- int Player.LockDexState();
-
-Результат: Значение перспективы роста характеристики ловкость объекта.
-
-***
-
-- int Player.Weight();
-
-Результат: Значение характеристики вес объекта.
-
-***
-
-- int Player.MaxWeight();
-
-Результат: Значение характеристики максимальный вес объекта.
-
-***
-
-- int Player.Armor();
-
-Результат: Значение характеристики защита объекта.
-
-***
-
-- int Player.Gold();
-
-Результат: Значение характеристики золото объекта.
-
-***
-
-- int Player.StatsCap();
-
-Результат: Значение характеристики максимальная сумма характеристик (сила+интеллект+ловкость) объекта.
-
-***
-
-- int Player.Followers();
-
-Результат: Количество подчиненных объекту существ.
-
-***
-
-- int Player.MaxFollowers();
-
-Результат: Максимально доступное количество подчиненных объекту существ.
-
-***
-
-- int Player.FireResistance();
-
-Результат: Значение защиты от огня объекта.
-
-***
-
-- int Player.ColdResistance();
-
-Результат: Значение защиты от холода объекта.
-
-***
-
-- int Player.PoisonResistance();
-
-Результат: Значение защиты от яда объекта.
-
-***
-
-- int Player.EnergyResistance();
-
-Результат: Значение защиты от енергии объекта.
-
-***
-
-- int Player.Luck();
-
-Результат: Значение характеристики удача объекта.
-
-***
-
-- int Player.MinDamage();
-
-Результат: Значение минимального урона объекта.
-
-***
-
-- int Player.MaxDamage();
-
-Результат: Значение максимального урона объекта.
-
-***
-
-- int Player.TithingPoints();
-
-Результат: Количество очков навыков объекта.
-
-***
-
-- int Player.StealthSteps();
-
-Результат: Количество шагов, сделанных объектом в состоянии невидимости.
-
-***
-
-# Introduced in 2.0.10.0
-
-- String Player.Properties();
+# Properties
+- String obj.Properties();
 
 Результат: Получить строку свойств объекта (приходит в пакете MegaCliloc).
 
@@ -388,18 +297,22 @@
 
 # Introduced in 2.0.12.0
 
-- bool Player.ProfileReceived();
+# ProfileReceived
+- bool obj.ProfileReceived();
 
 Результат: true если профиль был получен от сервера.
 
 ***
 
-- String Player.Profile();
+# Profile
+- String obj.Profile();
 
 Результат: Содержимое профиля.
 
 ***
 
-- String Player.Title();
+# Title
+- String obj.Title();
 
 Результат: Титул персонажа (отображается в папердолле).
+
