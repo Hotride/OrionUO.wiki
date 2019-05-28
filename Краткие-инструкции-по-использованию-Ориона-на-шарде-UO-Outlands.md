@@ -25,6 +25,7 @@ http://orionuo.online/Launcher.html
 ![скрин 4](https://i.imgur.com/mMqhFgF.png)
 
 Далее делаем 1 из 2:
+
 1)
 Нажимаем кнопку Configure Client Version (она будет гореть красным, если конфигурации нету) и в выпадающем меню "Load presets for server..." и там выбираем Outlands.
 
