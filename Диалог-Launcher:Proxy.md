@@ -1,6 +1,6 @@
 # Proxy
 
-![proxy](http://www.imageup.ru/img115/3362910/proxy.png)
+![proxy](https://imgur.com/H1jDMys.png)
 
 1) Список прокси-серверов.
 
