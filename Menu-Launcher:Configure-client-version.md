@@ -1,6 +1,6 @@
 # Configure client version popup
 
-![configure_client_version_popup](http://www.imageup.ru/img115/3362904/configure_client_version_popup.png)
+![configure_client_version_popup](https://imgur.com/diHSAoz.png)
 
 1) Open editor - open the editor settings.
 
