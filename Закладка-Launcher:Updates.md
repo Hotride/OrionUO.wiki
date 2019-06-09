@@ -1,6 +1,6 @@
 # Updates
 
-![updates](http://www.imageup.ru/img115/3362911/updates.png)
+![updates](https://imgur.com/VuzyFel.png)
 
 1) Список файлов, для которых есть актуальное обновление.
 
