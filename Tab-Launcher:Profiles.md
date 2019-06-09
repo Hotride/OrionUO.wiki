@@ -1,6 +1,6 @@
 # Profiles
 
-![profiles](http://www.imageup.ru/img115/3362909/profiles.png)
+![profiles](https://imgur.com/UaoHXjT.png)
 
 1) List of paths to folders with UO files.
 
