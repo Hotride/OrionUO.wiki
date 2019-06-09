@@ -24,6 +24,10 @@
 
 [Диалог Launcher:Настройка версии клиента (расширенная, плагины)](https://github.com/Hotride/OrionUO/wiki/Диалог-Launcher:Настройка-версии-клиента-(расширенная,-плагины))
 
+[Закладка Launcher:UO files updates](https://github.com/Hotride/OrionUO/wiki/Закладка-Launcher:UO-files-updates)
+
+[Закладка Launcher:UO files updates configuration](https://github.com/Hotride/OrionUO/wiki/Закладка-Launcher:UO-files-updates-configuration)
+
 ***
 
 **ВНИМАНИЕ!** Настоятельно рекомендуем устанавливать Orion Launcher и выбирать папки для скачивания файлов Ориона отдельно от УО и остальных программ!
