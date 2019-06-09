@@ -24,6 +24,10 @@
 
 [Dialog Launcher:Configure client version (extended, plugins)](https://github.com/Hotride/OrionUO/wiki/Dialog-Launcher:Configure-client-version-(extended,-plugins))
 
+[Tab Launcher:UO files updates](https://github.com/Hotride/OrionUO/wiki/Tab-Launcher:UO-files-updates)
+
+[Tab Launcher:UO files updates configuration](https://github.com/Hotride/OrionUO/wiki/Tab-Launcher:UO-files-updates-configuration)
+
 ***
 
 **WARNING!** We strongly recommend that you install Orion Launcher and select the folders for downloading Orion files separately from the UO and other programs!
