@@ -1,6 +1,6 @@
 # Configure version configuration extended - Plugin
 
-![configure_version_configuration_extended_plugin](http://www.imageup.ru/img115/3362902/configure_client_version_extended_plugin.png)
+![configure_version_configuration_extended_plugin](https://imgur.com/LmeqzTR.png)
 
 1) Список загружаемых плагинов.
 
