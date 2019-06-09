@@ -1,6 +1,6 @@
 # Updates
 
-![updates](http://www.imageup.ru/img115/3362911/updates.png)
+![updates](https://imgur.com/VuzyFel.png)
 
 1) A list of files for which there is an actual update.
 
