@@ -1,6 +1,6 @@
 # Options tab 2
 
-![options2](http://www.imageup.ru/img115/3362983/optionstab2.jpg)
+![options2](https://imgur.com/jLgIzZg.jpg)
 
 1) Debug options - output debugging information to the window;
 
