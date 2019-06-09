@@ -1,6 +1,6 @@
 # Profiles
 
-![profiles](http://www.imageup.ru/img115/3362975/profiles.jpg)
+![profiles](https://imgur.com/cHSlnDh.jpg)
 
 1) Использовать профиль.
 
