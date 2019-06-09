@@ -1,6 +1,6 @@
 # Global gumps configuration
 
-![global_gumps_configuration](http://www.imageup.ru/img115/3362972/global_gumps_configuration.jpg)
+![global_gumps_configuration](https://imgur.com/ebI67IK.jpg)
 
 1) Layer - The gump layer. Depending on the layer may overlap or be blocked by other gumps.
 
