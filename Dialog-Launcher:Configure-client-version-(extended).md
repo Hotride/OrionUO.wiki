@@ -1,6 +1,6 @@
 # Configure version configuration extended - Main
 
-![configure_version_configuration_extended_main](http://www.imageup.ru/img115/3362915/configure_client_version_extended.png)
+![configure_version_configuration_extended_main](https://imgur.com/7jTPQfT.png)
 
 1) The version of the original client that Orion must comply with.
 
