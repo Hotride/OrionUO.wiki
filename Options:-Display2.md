@@ -1,6 +1,6 @@
 # Options tab 7
 
-![options7](http://www.imageup.ru/img130/2766111/optionstab7.jpg)
+![options7](https://imgur.com/YWb6uEi.jpg)
 
 1) Game Window size options.
 
