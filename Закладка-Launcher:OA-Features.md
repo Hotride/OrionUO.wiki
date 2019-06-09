@@ -1,6 +1,6 @@
 # OA features
 
-![oa_features](http://www.imageup.ru/img115/3362912/oa_features.png)
+![oa_features](https://imgur.com/agnbmLD.png)
 
 1) Список опций для контроля со стороны сервера.
 
