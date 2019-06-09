@@ -2,7 +2,7 @@
 
 Adding new lines occurs automatically when you click on the last line.
 
-![custom_object_handles_editor](http://www.imageup.ru/img115/3362971/custom_object_handles_editor.png)
+![custom_object_handles_editor](https://imgur.com/Wx9jeLs.png)
 
 1) Graphic - The number of the picture of the object. If 0xFFFF is specified, the filter by image number is not applied.
 
