@@ -1,6 +1,6 @@
 # New or edit profile
 
-![new_or_edit_profile](http://www.imageup.ru/img115/3362905/new_or_edit_profile.png)
+![new_or_edit_profile](https://imgur.com/M4H3mig.png)
 
 1) Name - имя профиля.
 
