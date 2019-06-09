@@ -1,6 +1,6 @@
 # Orion features
 
-![orion_features](http://www.imageup.ru/img115/3362907/orion_features.png)
+![orion_features](https://imgur.com/WAPQo5H.png)
 
 1) List of options for server control.
 
