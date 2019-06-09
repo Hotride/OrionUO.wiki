@@ -1,6 +1,6 @@
 # Configure version configuration
 
-![configure_version_configuration](http://www.imageup.ru/img115/3362903/configure_client_version_mini.png)
+![configure_version_configuration](https://imgur.com/pHTxWAb.png)
 
 1) Версия оригинального клиента, которой должен соответствовать Орион.
 
