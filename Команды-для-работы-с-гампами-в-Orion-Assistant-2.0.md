@@ -6,8 +6,7 @@
 
 ***
 
-# HelpGump
-- void Orion.HelpGump();
+# void Orion.HelpGump();
 
 Запрос меню помощи сервера.
 
@@ -15,8 +14,7 @@
 
 # Introduced in 2.0.7.0
 
-# InfoGump
-- void Orion.InfoGump(['index'=lastgump]);
+# void Orion.InfoGump(['index'=lastgump]);
 
 Вывод информации о гампе под номером index. Если index равен -1 или lastgump то выводится информация о последнем гампе.
 
@@ -24,8 +22,7 @@
 
 # Introduced in 2.0.8.2
 
-# CreateGumpHook
-- GumpHookObjects Orion.CreateGumpHook('index');
+# GumpHookObjects Orion.CreateGumpHook('index');
 
 Создать ловушку на гамп.
 
@@ -33,8 +30,7 @@ index - Return-value кнопки на гампе, либо 'cancel' или 0 д
 
 ***
 
-# WaitGump
-- void Orion.WaitGump(hook);
+# void Orion.WaitGump(hook);
 
 Добавить ловушку на гамп.
 
@@ -44,15 +40,13 @@ hook - Ловушка, созданная при помощи функции Ori
 
 ***
 
-# CancelWaitGump
-- void Orion.CancelWaitGump();
+# void Orion.CancelWaitGump();
 
 Удалить все установленные ловушки на гампы.
 
 ***
 
-# GumpCount
-- int Orion.GumpCount();
+# int Orion.GumpCount();
 
 Получить количество открытых гампов в памяти ассистента.
 
@@ -60,8 +54,7 @@ hook - Ловушка, созданная при помощи функции Ori
 
 ***
 
-# GetLastGump
-- GumpObject Orion.GetLastGump();
+# GumpObject Orion.GetLastGump();
 
 Получить последний гамп.
 
@@ -69,8 +62,7 @@ hook - Ловушка, созданная при помощи функции Ori
 
 ***
 
-# GetGump
-- GumpObject Orion.GetGump(index);
+# GumpObject Orion.GetGump(index);
 
 Получить гамп под указанным индексом.
 
@@ -78,8 +70,7 @@ hook - Ловушка, созданная при помощи функции Ori
 
 ***
 
-# GetGump
-- GumpObject Orion.GetGump(serial, id);
+# GumpObject Orion.GetGump(serial, id);
 
 Получить гамп с указанным серийником и ИД.
 
@@ -89,8 +80,7 @@ hook - Ловушка, созданная при помощи функции Ori
 
 # Introduced in 2.0.15.0
 
-# WaitForGump
-- bool Orion.WaitForGump([delay=1000]);
+# bool Orion.WaitForGump([delay=1000]);
 
 Ожидание прихода гампа в клиент за период времени delay (мс) начиная от вызова команды.
 
@@ -100,8 +90,7 @@ hook - Ловушка, созданная при помощи функции Ori
 
 # Introduced in 3.0.0.0
 
-# MoveGump
-- void Orion.MoveGump('type', x, y, [serial='any'], [id='any']);
+# void Orion.MoveGump('type', x, y, [serial='any'], [id='any']);
 
 Переместить гамп с типом type в координаты x,y. Если указаны serial/id - производится дополнительная проверка по этим параметрам.
 
