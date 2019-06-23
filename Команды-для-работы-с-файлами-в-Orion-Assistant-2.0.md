@@ -6,15 +6,13 @@
 
 ***
 
-# NewFile
-- FileObject Orion.NewFile();
+# FileObject Orion.NewFile();
 
 Создать объект файла.
 
 ***
 
-# Open
-- bool fileObject.Open('filePath', [checkExists=false]);
+# bool fileObject.Open('filePath', [checkExists=false]);
 
 Попытка открытия файла (либо создания нового) по пути filePath.
 
@@ -24,8 +22,7 @@
 
 ***
 
-# Append
-- bool fileObject.Append('filePath', [checkExists=false]);
+# bool fileObject.Append('filePath', [checkExists=false]);
 
 Попытка открытия файла по пути filePath на дозапись (указатель на данные ставится в конец файла).
 
@@ -35,8 +32,7 @@
 
 ***
 
-# Opened
-- bool fileObject.Opened();
+# bool fileObject.Opened();
 
 Проверка валидности открытия файла.
 
@@ -44,15 +40,13 @@
 
 ***
 
-# Close
-- void fileObject.Close();
+# void fileObject.Close();
 
 Закрыть файл.
 
 ***
 
-# ReadLine
-- String fileObject.ReadLine();
+# String fileObject.ReadLine();
 
 Прочитать строку до переноса строки (\n).
 
@@ -60,8 +54,7 @@
 
 ***
 
-# Read
-- String fileObject.Read();
+# String fileObject.Read();
 
 Прочитать слово (до пробела).
 
@@ -69,15 +62,13 @@
 
 ***
 
-# WriteLine
-- void fileObject.WriteLine('data');
+# void fileObject.WriteLine('data');
 
 Записать строку данных и перенос строки (\n).
 
 ***
 
-# Write
-- void fileObject.Write('data');
+# void fileObject.Write('data');
 
 Записать данные.
 
@@ -85,8 +76,7 @@
 
 # Introduced in 2.0.16.0
 
-# Remove
-- void fileObject.Remove(['filePath']);
+# void fileObject.Remove(['filePath']);
 
 Удалить файл по пути filePath.
 
