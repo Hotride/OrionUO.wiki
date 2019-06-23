@@ -326,7 +326,7 @@ minmized - Только для своего персонажа. Если false -
 
 ***
 
-- void AddHighlightCharacter('serial', 'color', [priorityHighlight=false]);
+- void Orion.AddHighlightCharacter('serial', 'color', [priorityHighlight=false]);
 
 Добавить персонажа serial в список для пользовательской подсветки с цветом color.
 
@@ -338,7 +338,7 @@ priorityHighlight - определяет тип подсветки.
 
 ***
 
-- void RemoveHighlightCharacter('serial', [priorityHighlight=false]);
+- void Orion.RemoveHighlightCharacter('serial', [priorityHighlight=false]);
 
 Удалить персонажа serial из списка для пользовательской подсветки.
 
@@ -346,9 +346,8 @@ priorityHighlight - определяет тип подсветки (см. AddHig
 
 ***
 
-- void ClearHighlightCharacters([priorityHighlight=false]);
+- void Orion.ClearHighlightCharacters([priorityHighlight=false]);
 
 Очистить список пользовательских подсветок персонажей для типа priorityHighlight.
 
 priorityHighlight - определяет тип подсветки (см. AddHighlightCharacter).
-
