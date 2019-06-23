@@ -6,7 +6,7 @@
 
 ***
 
-- bool OptionSound();
+- bool Orion.OptionSound();
 
 Получить состояние опции Sound.
 
@@ -14,13 +14,13 @@
 
 ***
 
-- void OptionSound(state);
+- void Orion.OptionSound(state);
 
 Установить состояние опции Sound.
 
 ***
 
-- int OptionSoundVolume();
+- int Orion.OptionSoundVolume();
 
 Получить состояние опции Sound Volume.
 
@@ -28,13 +28,13 @@
 
 ***
 
-- void OptionSoundVolume(value);
+- void Orion.OptionSoundVolume(value);
 
 Установить состояние опции Sound Volume.
 
 ***
 
-- bool OptionMusic();
+- bool Orion.OptionMusic();
 
 Получить состояние опции Music.
 
@@ -42,13 +42,13 @@
 
 ***
 
-- void OptionMusic(state);
+- void Orion.OptionMusic(state);
 
 Установить состояние опции Music.
 
 ***
 
-- int OptionMusicVolume();
+- int Orion.OptionMusicVolume();
 
 Получить состояние опции Music Volume.
 
@@ -56,13 +56,13 @@
 
 ***
 
-- void OptionMusicVolume(value);
+- void Orion.OptionMusicVolume(value);
 
 Установить состояние опции Music Volume.
 
 ***
 
-- bool OptionUseTooltips();
+- bool Orion.OptionUseTooltips();
 
 Получить состояние опции Use tooltips.
 
@@ -70,13 +70,13 @@
 
 ***
 
-- void OptionUseTooltips(state);
+- void Orion.OptionUseTooltips(state);
 
 Установить состояние опции Use tooltips.
 
 ***
 
-- bool OptionAlwaysRun();
+- bool Orion.OptionAlwaysRun();
 
 Получить состояние опции Always Run.
 
@@ -84,13 +84,13 @@
 
 ***
 
-- void OptionAlwaysRun(state);
+- void Orion.OptionAlwaysRun(state);
 
 Установить состояние опции Always Run.
 
 ***
 
-- bool OptionNewTargetSystem();
+- bool Orion.OptionNewTargetSystem();
 
 Получить состояние опции New Target System.
 
@@ -98,13 +98,13 @@
 
 ***
 
-- void OptionNewTargetSystem(state);
+- void Orion.OptionNewTargetSystem(state);
 
 Установить состояние опции New Target System.
 
 ***
 
-- bool OptionObjectHandles();
+- bool Orion.OptionObjectHandles();
 
 Получить состояние опции Object Handles.
 
@@ -112,13 +112,13 @@
 
 ***
 
-- void OptionObjectHandles(state);
+- void Orion.OptionObjectHandles(state);
 
 Установить состояние опции Object Handles.
 
 ***
 
-- bool OptionScaleSpeech();
+- bool Orion.OptionScaleSpeech();
 
 Получить состояние опции Scale Speech Duration.
 
@@ -126,13 +126,13 @@
 
 ***
 
-- void OptionScaleSpeech(state);
+- void Orion.OptionScaleSpeech(state);
 
 Установить состояние опции Scale Speech Duration.
 
 ***
 
-- int OptionScaleSpeechDelay();
+- int Orion.OptionScaleSpeechDelay();
 
 Получить состояние опции Scale Speech Delay.
 
@@ -140,13 +140,13 @@
 
 ***
 
-- void OptionScaleSpeechDelay(value);
+- void Orion.OptionScaleSpeechDelay(value);
 
 Установить состояние опции Scale Speech Delay.
 
 ***
 
-- bool OptionIgnoreGuildMessages();
+- bool Orion.OptionIgnoreGuildMessages();
 
 Получить состояние опции Ignore Guild Messages.
 
@@ -154,13 +154,13 @@
 
 ***
 
-- void OptionIgnoreGuildMessages(state);
+- void Orion.OptionIgnoreGuildMessages(state);
 
 Установить состояние опции Ignore Guild Messages.
 
 ***
 
-- bool OptionIgnoreAllianceMessages();
+- bool Orion.OptionIgnoreAllianceMessages();
 
 Получить состояние опции Ignore Alliance Messages.
 
@@ -168,13 +168,13 @@
 
 ***
 
-- void OptionIgnoreAllianceMessages(state);
+- void Orion.OptionIgnoreAllianceMessages(state);
 
 Установить состояние опции Ignore Alliance Messages.
 
 ***
 
-- bool OptionDarkNights();
+- bool Orion.OptionDarkNights();
 
 Получить состояние опции Dark Nights.
 
@@ -182,13 +182,13 @@
 
 ***
 
-- void OptionDarkNights(state);
+- void Orion.OptionDarkNights(state);
 
 Установить состояние опции Dark Nights.
 
 ***
 
-- bool OptionColoredLighting();
+- bool Orion.OptionColoredLighting();
 
 Получить состояние опции Colored Lighting.
 
@@ -196,13 +196,13 @@
 
 ***
 
-- void OptionColoredLighting(state);
+- void Orion.OptionColoredLighting(state);
 
 Установить состояние опции Colored Lighting.
 
 ***
 
-- bool OptionCriminalActionsQuery();
+- bool Orion.OptionCriminalActionsQuery();
 
 Получить состояние опции Criminal Actions Query.
 
@@ -210,13 +210,13 @@
 
 ***
 
-- void OptionCriminalActionsQuery(state);
+- void Orion.OptionCriminalActionsQuery(state);
 
 Установить состояние опции Criminal Actions Query.
 
 ***
 
-- bool OptionCircleOfTransparency();
+- bool Orion.OptionCircleOfTransparency();
 
 Получить состояние опции Circle Of Transparency.
 
@@ -224,13 +224,13 @@
 
 ***
 
-- void OptionCircleOfTransparency(state);
+- void Orion.OptionCircleOfTransparency(state);
 
 Установить состояние опции Circle Of Transparency.
 
 ***
 
-- int OptionCircleOfTransparencyValue();
+- int Orion.OptionCircleOfTransparencyValue();
 
 Получить состояние опции Circle Of Transparency Value.
 
@@ -238,13 +238,13 @@
 
 ***
 
-- void OptionCircleOfTransparencyValue(value);
+- void Orion.OptionCircleOfTransparencyValue(value);
 
 Установить состояние опции Circle Of Transparency Value.
 
 ***
 
-- bool OptionLockResizingGameWindow();
+- bool Orion.OptionLockResizingGameWindow();
 
 Получить состояние опции Lock Resizing Game Window.
 
@@ -252,13 +252,13 @@
 
 ***
 
-- void OptionLockResizingGameWindow(state);
+- void Orion.OptionLockResizingGameWindow(state);
 
 Установить состояние опции Lock Resizing Game Window.
 
 ***
 
-- int OptionFPSValue();
+- int Orion.OptionFPSValue();
 
 Получить состояние опции FPS Value.
 
@@ -266,13 +266,13 @@
 
 ***
 
-- void OptionFPSValue(value);
+- void Orion.OptionFPSValue(value);
 
 Установить состояние опции FPS Value.
 
 ***
 
-- bool OptionUseScalingGameWindow();
+- bool Orion.OptionUseScalingGameWindow();
 
 Получить состояние опции Use Scaling Game Window.
 
@@ -280,13 +280,13 @@
 
 ***
 
-- void OptionUseScalingGameWindow(state);
+- void Orion.OptionUseScalingGameWindow(state);
 
 Установить состояние опции Use Scaling Game Window.
 
 ***
 
-- int OptionDrawStatusState();
+- int Orion.OptionDrawStatusState();
 
 Получить состояние опции Draw Status State.
 
@@ -294,13 +294,13 @@
 
 ***
 
-- void OptionDrawStatusState(state);
+- void Orion.OptionDrawStatusState(state);
 
 Установить состояние опции Draw Status State.
 
 ***
 
-- bool OptionDrawStumps();
+- bool Orion.OptionDrawStumps();
 
 Получить состояние опции Draw Stumps.
 
@@ -308,13 +308,13 @@
 
 ***
 
-- void OptionDrawStumps(state);
+- void Orion.OptionDrawStumps(state);
 
 Установить состояние опции Draw Stumps.
 
 ***
 
-- bool OptionMarkingCaves();
+- bool Orion.OptionMarkingCaves();
 
 Получить состояние опции Marking Caves.
 
@@ -322,13 +322,13 @@
 
 ***
 
-- void OptionMarkingCaves(state);
+- void Orion.OptionMarkingCaves(state);
 
 Установить состояние опции Marking Caves.
 
 ***
 
-- bool OptionNoVegetation();
+- bool Orion.OptionNoVegetation();
 
 Получить состояние опции No Vegetation.
 
@@ -336,13 +336,13 @@
 
 ***
 
-- void OptionNoVegetation(state);
+- void Orion.OptionNoVegetation(state);
 
 Установить состояние опции No Vegetation.
 
 ***
 
-- bool OptionNoFieldsAnimation();
+- bool Orion.OptionNoFieldsAnimation();
 
 Получить состояние опции No Fields Animation.
 
@@ -350,13 +350,13 @@
 
 ***
 
-- void OptionNoFieldsAnimation(state);
+- void Orion.OptionNoFieldsAnimation(state);
 
 Установить состояние опции No Fields Animation.
 
 ***
 
-- bool OptionStandardCharactesFrameRate();
+- bool Orion.OptionStandardCharactesFrameRate();
 
 Получить состояние опции Standard Charactes FrameRate.
 
@@ -364,13 +364,13 @@
 
 ***
 
-- void OptionStandardCharactesFrameRate(state);
+- void Orion.OptionStandardCharactesFrameRate(state);
 
 Установить состояние опции Standard Charactes FrameRate.
 
 ***
 
-- bool OptionStandardItemsFrameRate();
+- bool Orion.OptionStandardItemsFrameRate();
 
 Получить состояние опции Standard Items Frame Rate.
 
@@ -378,13 +378,13 @@
 
 ***
 
-- void OptionStandardItemsFrameRate(state);
+- void Orion.OptionStandardItemsFrameRate(state);
 
 Установить состояние опции Standard Items Frame Rate.
 
 ***
 
-- bool OptionLockGumpsMoving();
+- bool Orion.OptionLockGumpsMoving();
 
 Получить состояние опции Lock Gumps Moving.
 
@@ -392,13 +392,13 @@
 
 ***
 
-- void OptionLockGumpsMoving(state);
+- void Orion.OptionLockGumpsMoving(state);
 
 Установить состояние опции Lock Gumps Moving.
 
 ***
 
-- bool OptionEnterChat();
+- bool Orion.OptionEnterChat();
 
 Получить состояние опции Enter Chat.
 
@@ -406,13 +406,13 @@
 
 ***
 
-- void OptionEnterChat(state);
+- void Orion.OptionEnterChat(state);
 
 Установить состояние опции Enter Chat.
 
 ***
 
-- int OptionHiddenCharacters();
+- int Orion.OptionHiddenCharacters();
 
 Получить состояние опции Hidden Characters.
 
@@ -420,13 +420,13 @@
 
 ***
 
-- void OptionHiddenCharacters(state);
+- void Orion.OptionHiddenCharacters(state);
 
 Установить состояние опции Hidden Characters.
 
 ***
 
-- int OptionHiddenCharactersAlpha();
+- int Orion.OptionHiddenCharactersAlpha();
 
 Получить состояние опции Hidden Characters Alpha.
 
@@ -434,13 +434,13 @@
 
 ***
 
-- void OptionHiddenCharactersAlpha(value);
+- void Orion.OptionHiddenCharactersAlpha(value);
 
 Установить состояние опции Hidden Characters Alpha.
 
 ***
 
-- bool OptionHiddenCharactersModeOnlyForSelf();
+- bool Orion.OptionHiddenCharactersModeOnlyForSelf();
 
 Получить состояние опции Hidden Characters Mode Only For Self.
 
@@ -448,13 +448,13 @@
 
 ***
 
-- void OptionHiddenCharactersModeOnlyForSelf(state);
+- void Orion.OptionHiddenCharactersModeOnlyForSelf(state);
 
 Установить состояние опции Hidden Characters Mode Only For Self.
 
 ***
 
-- bool OptionTransparentSpellIcons();
+- bool Orion.OptionTransparentSpellIcons();
 
 Получить состояние опции Transparent Spell Icons.
 
@@ -462,13 +462,13 @@
 
 ***
 
-- void OptionTransparentSpellIcons(state);
+- void Orion.OptionTransparentSpellIcons(state);
 
 Установить состояние опции Transparent Spell Icons.
 
 ***
 
-- int OptionSpellIconsAlpha();
+- int Orion.OptionSpellIconsAlpha();
 
 Получить состояние опции Spell Icons Alpha.
 
@@ -476,13 +476,13 @@
 
 ***
 
-- void OptionSpellIconsAlpha(value);
+- void Orion.OptionSpellIconsAlpha(value);
 
 Установить состояние опции Spell Icons Alpha.
 
 ***
 
-- bool OptionFastRotation();
+- bool Orion.OptionFastRotation();
 
 Получить состояние опции Fast Rotation.
 
@@ -490,7 +490,7 @@
 
 ***
 
-- void OptionFastRotation(state);
+- void Orion.OptionFastRotation(state);
 
 Установить состояние опции Fast Rotation.
 
