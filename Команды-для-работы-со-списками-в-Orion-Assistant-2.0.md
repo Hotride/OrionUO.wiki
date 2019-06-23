@@ -6,36 +6,31 @@
 
 ***
 
-# AddType
-- void Orion.AddType('typeName', ['typeValue'=targetRequest]);
+# void Orion.AddType('typeName', ['typeValue'=targetRequest]);
 
 Добавить тип или вызвать прицел добавления типа (если значение типа typeValue не указано).
 
 ***
 
-# RemoveType
-- void Orion.RemoveType('typeName');
+# void Orion.RemoveType('typeName');
 
 Удалить тип.
 
 ***
 
-# AddObject
-- void Orion.AddObject('objectName', ['objectValue'=targetRequest]);
+# void Orion.AddObject('objectName', ['objectValue'=targetRequest]);
 
 Добавить объект или вызвать прицел добавления объекта (если значение объекта objectValue не указано).
 
 ***
 
-# RemoveObject
-- void Orion.RemoveObject('objectName');
+# void Orion.RemoveObject('objectName');
 
 Удалить объект.
 
 ***
 
-# AddFindList
-- void Orion.AddFindList(['listName'=targetRequest], ['graphic', 'color'], ['comment']);
+# void Orion.AddFindList(['listName'=targetRequest], ['graphic', 'color'], ['comment']);
 
 Добавить свойства объекта или вызвать прицел добавления свойств объекта в список поиска.
 
@@ -49,8 +44,7 @@
 
 ***
 
-# ClearFindList
-- void Orion.ClearFindList('listName');
+# void Orion.ClearFindList('listName');
 
 Удалить список поиска со всем его содержимым.
 
@@ -58,8 +52,7 @@
 
 ***
 
-# AddIgnoreListObject
-- void Orion.AddIgnoreListObject(['listName'=targetRequest], ['serial'], ['comment']);
+# void Orion.AddIgnoreListObject(['listName'=targetRequest], ['serial'], ['comment']);
 
 Добавить объект в список игнорирования.
 
@@ -71,8 +64,7 @@
 
 ***
 
-# AddIgnoreList
-- void Orion.AddIgnoreList(['listName'=targetRequest], ['graphic', 'color'], ['comment']);
+# void Orion.AddIgnoreList(['listName'=targetRequest], ['graphic', 'color'], ['comment']);
 
 Добавить свойства объекта или вызвать прицел добавления свойств объекта в список игнорирования.
 
@@ -86,8 +78,7 @@
 
 ***
 
-# ClearIgnoreList
-- void Orion.ClearIgnoreList('listName');
+# void Orion.ClearIgnoreList('listName');
 
 Удалить список поиска со всем его содержимым.
 
@@ -95,71 +86,61 @@
 
 ***
 
-# GetFriendList
-- StringList Orion.GetFriendList();
+# StringList Orion.GetFriendList();
 
 Получить список серийников друзей.
 
 ***
 
-# GetEnemyList
-- StringList Orion.GetEnemyList();
+# StringList Orion.GetEnemyList();
 
 Получить список серийников врагов.
 
 ***
 
-# AddFriend
-- void Orion.AddFriend('friendName', ['serial'=targetRequest]);
+# void Orion.AddFriend('friendName', ['serial'=targetRequest]);
 
 Добавить друга или вызвать прицел добавления друга (если значение serial не указано).
 
 ***
 
-# RemoveFriend
-- void Orion.RemoveFriend('friendName');
+# void Orion.RemoveFriend('friendName');
 
 Удалить друга.
 
 ***
 
-# ClearFriendList
-- void Orion.ClearFriendList();
+# void Orion.ClearFriendList();
 
 Очистить список друзей.
 
 ***
 
-# AddEnemy
-- void Orion.AddEnemy('enemyName', ['serial'=targetRequest]);
+# void Orion.AddEnemy('enemyName', ['serial'=targetRequest]);
 
 Добавить врага или вызвать прицел добавления врага (если значение serial не указано).
 
 ***
 
-# RemoveEnemy
-- void Orion.RemoveEnemy('enemyName');
+# void Orion.RemoveEnemy('enemyName');
 
 Удалить врага.
 
 ***
 
-# ClearEnemyList
-- void Orion.ClearEnemyList();
+# void Orion.ClearEnemyList();
 
 Очистить список врагов.
 
 ***
 
-# SetGlobal
-- void Orion.SetGlobal(name, value);
+# void Orion.SetGlobal(name, value);
 
 Установить значение глобальной переменной name значением value. Тип переменной - всегда строка.
 
 ***
 
-# GetGlobal
-- String Orion.GetGlobal(name);
+# String Orion.GetGlobal(name);
 
 Получить значение глобальной переменной name.
 
@@ -167,8 +148,7 @@
 
 ***
 
-# ClearGlobals
-- void Orion.ClearGlobals();
+# void Orion.ClearGlobals();
 
 Очистить список глобальных переменных.
 
@@ -176,8 +156,7 @@
 
 # Introduced in 3.0.0.0
 
-# FriendListToString
-- String Orion.FriendListToString(separator='|');
+# String Orion.FriendListToString(separator='|');
 
 Выгрузка списка друзей в виде строки с использованием разделителя между серийниками separator.
 
@@ -185,8 +164,7 @@
 
 ***
 
-# EnemyListToString
-- String Orion.EnemyListToString(separator='|');
+# String Orion.EnemyListToString(separator='|');
 
 Выгрузка списка врагов в виде строки с использованием разделителя между серийниками separator.
 
