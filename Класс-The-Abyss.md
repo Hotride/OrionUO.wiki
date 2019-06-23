@@ -6,8 +6,7 @@
 
 ***
 
-# Count
-- int Abyss.Count('abilityType', [graphic='0x1515|0x1F03'], [container='self'], [recurse=true]);
+# int Abyss.Count('abilityType', [graphic='0x1515|0x1F03'], [container='self'], [recurse=true]);
 
 Получить общее количество зарядов для указанной абилки.
 
@@ -23,8 +22,7 @@
 
 ***
 
-# Find
-- ObjectList Abyss.Find('abilityType', [graphic='0x1515|0x1F03'], [container='self'], [recurse=true]);
+# ObjectList Abyss.Find('abilityType', [graphic='0x1515|0x1F03'], [container='self'], [recurse=true]);
 
 Найти все предметы, имеющие заряды указанного типа.
 
@@ -40,8 +38,7 @@
 
 ***
 
-# Use
-- bool Abyss.Use('abilityType', [graphic='0x1515|0x1F03'], [container='self'], [recurse=true]);
+# bool Abyss.Use('abilityType', [graphic='0x1515|0x1F03'], [container='self'], [recurse=true]);
 
 Использовать предмет с указанным типом абилки, если он есть.
 
@@ -54,4 +51,3 @@
 - - recurse - Искать в заранее открытых подконтейнерах.
 
 Результат: true если предмет был найден и отправлен запрос на использование.
-
