@@ -6,15 +6,13 @@
 
 ***
 
-# TradeCount
-- int Orion.TradeCount();
+# int Orion.TradeCount();
 
 Результат: количество открытых меню.
 
 ***
 
-# TradeContainer
-- String Orion.TradeContainer('index', 'container');
+# String Orion.TradeContainer('index', 'container');
 
 Получить серийник контейнера трэйд окна с индексом index (от 0 до TradeCount() - 1) (или по серийнику index 0x12345678).
 
@@ -24,8 +22,7 @@ container - Идентификатор окна, правое ('right' или '1
 
 ***
 
-# TradeOpponent
-- String Orion.TradeOpponent('index');
+# String Orion.TradeOpponent('index');
 
 Получить серийник оппонента трэйд окна с индексом index (от 0 до TradeCount() - 1) (или по серийнику index 0x12345678).
 
@@ -33,8 +30,7 @@ container - Идентификатор окна, правое ('right' или '1
 
 ***
 
-# TradeName
-- String Orion.TradeName('index');
+# String Orion.TradeName('index');
 
 Получить имя оппонента трэйд окна с индексом index (от 0 до TradeCount() - 1) (или по серийнику index 0x12345678).
 
@@ -42,8 +38,7 @@ container - Идентификатор окна, правое ('right' или '1
 
 ***
 
-# TradeCheckState
-- bool Orion.TradeCheckState('index', 'container');
+# bool Orion.TradeCheckState('index', 'container');
 
 Получить состояние подтверждения проведения сделки трэйд окна с индексом index (от 0 до TradeCount() - 1) (или по серийнику index 0x12345678).
 
@@ -53,8 +48,7 @@ container - Идентификатор окна, правое ('right' или '1
 
 ***
 
-# TradeCheck
-- void Orion.TradeCheck('index', state);
+# void Orion.TradeCheck('index', state);
 
 Изменить состояние подтверждения проведения сделки трэйд окна с индексом index (от 0 до TradeCount() - 1) (или по серийнику index 0x12345678).
 
@@ -62,8 +56,7 @@ state - новое состояние, true (поставить галочку) 
 
 ***
 
-# TradeClose
-- void Orion.TradeClose('index');
+# void Orion.TradeClose('index');
 
 Закрыть трэйд окно с индексом index (от 0 до TradeCount() - 1) (или по серийнику index 0x12345678).
 
@@ -71,8 +64,7 @@ state - новое состояние, true (поставить галочку) 
 
 # Introduced in 2.0.15.0
 
-# WaitForTrade
-- bool Orion.WaitForTrade([delay=1000]);
+# bool Orion.WaitForTrade([delay=1000]);
 
 Ожидание прихода гампа передачи предметов в клиент за период времени delay (мс) начиная от вызова команды.
 
