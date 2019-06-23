@@ -304,7 +304,7 @@ Orion.PlayWav('C:/Sounds/alert.wav');
 
 ***
 
-- void AddDisplayTimer('id', timer, [position='RightTop'], [shape='Circle|Bar'], [name=''], [x=0], [y=0], [textColor='0xFFFF'], [font=0xFF], [backgroundColor='0xFFFFFFFE']);
+- void Orion.AddDisplayTimer('id', timer, [position='RightTop'], [shape='Circle|Bar'], [name=''], [x=0], [y=0], [textColor='0xFFFF'], [font=0xFF], [backgroundColor='0xFFFFFFFE']);
 
 Нарисовать таймер отображения в окне клиента.
 
@@ -328,7 +328,7 @@ Orion.PlayWav('C:/Sounds/alert.wav');
 
 ***
 
-- bool DisplayTimerExists('id');
+- bool Orion.DisplayTimerExists('id');
 
 Проверка на существование таймера отображения в клиенте с указанным id.
 
@@ -336,19 +336,19 @@ Orion.PlayWav('C:/Sounds/alert.wav');
 
 ***
 
-- void RemoveDisplayTimer('id');
+- void Orion.RemoveDisplayTimer('id');
 
 Удалить таймер отображения с указанным id.
 
 ***
 
-- void Boxhack('serial');
+- void Orion.Boxhack('serial');
 
 Заблокировать закрытие автоматическое контейнера serial (вручную, по клику правой кнопкой мышки, он закроется).
 
 ***
 
-- bool AbilityStatus('name');
+- bool Orion.AbilityStatus('name');
 
 Получить состояние абилки name.
 
@@ -358,7 +358,7 @@ name может быть 'primary' и 'secondary'.
 
 ***
 
-- bool SpellStatus('name');
+- bool Orion.SpellStatus('name');
 
 Получить состояние заклинания name.
 
@@ -366,9 +366,24 @@ name может быть 'primary' и 'secondary'.
 
 ***
 
-- void SetSkillStatus('name', 'status');
+- void Orion.SetSkillStatus('name', 'status');
 
 Установить состояние роста скилла name на status.
 
 status может быть 'Up', 'Down', 'Lock'.
 
+***
+
+- int Orion.GetPing('name');
+
+Получить значение пинга, расчитанное клиентом (только при включенной опции проверки пинга).
+
+name может быть:
+
+- - 'min' - минимальный пинг;
+
+- - 'max' - максимальный пинг;
+
+- - 'average' - среднее значение пинга.
+
+Результат: значение пинга (9999 если пинг не был запрошен).
