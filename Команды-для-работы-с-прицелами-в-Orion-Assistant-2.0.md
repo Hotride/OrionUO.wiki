@@ -20,8 +20,7 @@ graphicOrFlags - фильтры поиска:
 
 ***
 
-# HaveTarget
-- bool Orion.HaveTarget();
+# bool Orion.HaveTarget();
 
 Есть ли прицел.
 
@@ -29,15 +28,13 @@ graphicOrFlags - фильтры поиска:
 
 ***
 
-# WaitTargetObject
-- void Orion.WaitTargetObject('serial');
+# void Orion.WaitTargetObject('serial');
 
 Установить ловушку прицела на объект(ы) serial.
 
 ***
 
-# WaitTargetType
-- void Orion.WaitTargetType('graphicOrFlags', ['color'=0xFFFF], ['container'=self], ['flags'], [recurse=true]);
+# void Orion.WaitTargetType('graphicOrFlags', ['color'=0xFFFF], ['container'=self], ['flags'], [recurse=true]);
 
 Установить ловушку прицела на объект, найденный поиском в контейнере.
 
@@ -53,8 +50,7 @@ graphicOrFlags - фильтры поиска:
 
 ***
 
-# WaitTargetGround
-- void Orion.WaitTargetGround('graphicOrFlags', ['color'=0xFFFF], ['distance'=searchObjectsDistance], ['flags']);
+# void Orion.WaitTargetGround('graphicOrFlags', ['color'=0xFFFF], ['distance'=searchObjectsDistance], ['flags']);
 
 Установить ловушку прицела на объект, найденный поиском на земле.
 
@@ -68,8 +64,7 @@ graphicOrFlags - фильтры поиска:
 
 ***
 
-# WaitTargetTypeList
-- void Orion.WaitTargetTypeList('findListName', ['container'=self], ['flags'], [recurse=true]);
+# void Orion.WaitTargetTypeList('findListName', ['container'=self], ['flags'], [recurse=true]);
 
 Установить ловушку прицела на объект, найденный поиском в контейнере.
 
@@ -83,8 +78,7 @@ graphicOrFlags - фильтры поиска:
 
 ***
 
-# WaitTargetGroundList
-- void Orion.WaitTargetGroundList('findListName', ['distance'=searchObjectsDistance], ['flags']);
+# void Orion.WaitTargetGroundList('findListName', ['distance'=searchObjectsDistance], ['flags']);
 
 Установить ловушку прицела на объект, найденный поиском на земле.
 
@@ -96,8 +90,7 @@ graphicOrFlags - фильтры поиска:
 
 ***
 
-# WaitTargetTile
-- void Orion.WaitTargetTile('graphicOrFlags', [x, y, z]);
+# void Orion.WaitTargetTile('graphicOrFlags', [x, y, z]);
 
 Установить ловушку прицела на землю.
 
@@ -111,8 +104,7 @@ graphicOrFlags - фильтры поиска:
 
 ***
 
-# WaitTargetTileRelative
-- void Orion.WaitTargetTileRelative('graphicOrFlags', [x, y, z]);
+# void Orion.WaitTargetTileRelative('graphicOrFlags', [x, y, z]);
 
 Установить ловушку прицела на землю, относительно персонажа.
 
@@ -126,22 +118,19 @@ graphicOrFlags - фильтры поиска:
 
 ***
 
-# CancelWaitTarget
-- void Orion.CancelWaitTarget();
+# void Orion.CancelWaitTarget();
 
 Отмена текущего ожидания прицела.
 
 ***
 
-# TargetObject
-- void Orion.TargetObject('serial');
+# void Orion.TargetObject('serial');
 
 Навести прицел на объект serial.
 
 ***
 
-# TargetType
-- void Orion.TargetType('graphicOrFlags', ['color'=0xFFFF], ['container'=self], ['flags'], [recurse=true]);
+# void Orion.TargetType('graphicOrFlags', ['color'=0xFFFF], ['container'=self], ['flags'], [recurse=true]);
 
 Навести прицел на объект, найденный поиском в контейнере.
 
@@ -157,8 +146,7 @@ graphicOrFlags - фильтры поиска:
 
 ***
 
-# TargetGround
-- void Orion.TargetGround('graphicOrFlags', ['color'=0xFFFF], ['distance'=searchObjectsDistance], ['flags']);
+# void Orion.TargetGround('graphicOrFlags', ['color'=0xFFFF], ['distance'=searchObjectsDistance], ['flags']);
 
 Навести прицел на объект, найденный поиском на земле.
 
@@ -172,8 +160,7 @@ graphicOrFlags - фильтры поиска:
 
 ***
 
-# TargetTypeList
-- void Orion.TargetTypeList('findListName', ['container'=self], ['flags'], [recurse=true]);
+# void Orion.TargetTypeList('findListName', ['container'=self], ['flags'], [recurse=true]);
 
 Навести прицел на объект, найденный поиском в контейнере.
 
@@ -187,8 +174,7 @@ graphicOrFlags - фильтры поиска:
 
 ***
 
-# TargetGroundList
-- void Orion.TargetGroundList('findListName', ['distance'=searchObjectsDistance], ['flags']);
+# void Orion.TargetGroundList('findListName', ['distance'=searchObjectsDistance], ['flags']);
 
 Навести прицел на объект, найденный поиском на земле.
 
@@ -200,8 +186,7 @@ graphicOrFlags - фильтры поиска:
 
 ***
 
-# TargetTile
-- void Orion.TargetTile('graphicOrFlags', [x, y, z]);
+# void Orion.TargetTile('graphicOrFlags', [x, y, z]);
 
 Навести прицел на землю.
 
@@ -215,8 +200,7 @@ graphicOrFlags - фильтры поиска:
 
 ***
 
-# TargetTileRelative
-- void Orion.TargetTileRelative('graphicOrFlags', [x, y, z]);
+# void Orion.TargetTileRelative('graphicOrFlags', [x, y, z]);
 
 Навести прицел на землю, относительно персонажа.
 
@@ -232,8 +216,7 @@ graphicOrFlags - фильтры поиска:
 
 # Introduced in 2.0.7.0
 
-# ValidateTargetTile
-- bool Orion.ValidateTargetTile('graphicOrFlags', x, y);
+# bool Orion.ValidateTargetTile('graphicOrFlags', x, y);
 
 Проверить возможность наведения прицела на землю в указанных координатах.
 
@@ -247,8 +230,7 @@ graphicOrFlags - фильтры поиска:
 
 ***
 
-# ValidateTargetTileRelative
-- bool Orion.ValidateTargetTileRelative('graphicOrFlags', x, y);
+# bool Orion.ValidateTargetTileRelative('graphicOrFlags', x, y);
 
 Проверить возможность наведения прицела на землю, относительно персонажа.
 
@@ -272,8 +254,7 @@ graphicOrFlags - фильтры поиска:
 
 # Introduced in 2.0.15.0
 
-# WaitForTarget
-- bool Orion.WaitForTarget([delay=1000]);
+# bool Orion.WaitForTarget([delay=1000]);
 
 Ожидание прихода прицела в клиент за период времени delay (мс) начиная от вызова команды.
 
@@ -283,8 +264,7 @@ graphicOrFlags - фильтры поиска:
 
 ***
 
-# GetTargetType
-- int Orion.GetTargetType();
+# int Orion.GetTargetType();
 
 Получить тип прицела.
 
@@ -294,8 +274,7 @@ graphicOrFlags - фильтры поиска:
 
 # Introduced in 3.0.0.0
 
-# WaitWhileTargeting
-- bool Orion.WaitWhileTargeting([delay='60000']);
+# bool Orion.WaitWhileTargeting([delay='60000']);
 
 Ожидание, пока есть прицел в клиенте.
 
