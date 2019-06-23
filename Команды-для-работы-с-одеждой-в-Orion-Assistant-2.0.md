@@ -68,8 +68,7 @@
 
 ***
 
-# SetDressBag
-- void Orion.SetDressBag(['serial'=targetRequest]);
+# void Orion.SetDressBag(['serial'=targetRequest]);
 
 Изменить серийник сумки для одежды на serial.
 
@@ -77,43 +76,37 @@
 
 ***
 
-# UnsetDressBag
-- void Orion.UnsetDressBag();
+# void Orion.UnsetDressBag();
 
 Сбросить серийник сумки для одежды.
 
 ***
 
-# SetArm
-- void Orion.SetArm('setName');
+# void Orion.SetArm('setName');
 
 Запомнить оружее.
 
 ***
 
-# UnsetArm
-- void Orion.UnsetArm('setName');
+# void Orion.UnsetArm('setName');
 
 Очистить набор setName.
 
 ***
 
-# SetDress
-- void Orion.SetDress('setName');
+# void Orion.SetDress('setName');
 
 Запомнить одежду в набор setName (кроме оружия и щита).
 
 ***
 
-# UnsetDress
-- void Orion.UnsetDress('setName');
+# void Orion.UnsetDress('setName');
 
 Очистить набор setName.
 
 ***
 
-# Arm
-- void Orion.Arm('setName');
+# void Orion.Arm('setName');
 
 Одеть набор setName.
 
@@ -121,15 +114,13 @@
 
 ***
 
-# Disarm
-- void Orion.Disarm();
+# void Orion.Disarm();
 
 Разоружиться.
 
 ***
 
-# Dress
-- void Orion.Dress('setName');
+# void Orion.Dress('setName');
 
 Одеть набор setName.
 
@@ -137,29 +128,25 @@
 
 ***
 
-# Undress
-- void Orion.Undress();
+# void Orion.Undress();
 
 Снять с себя все кроме оружия и щита.
 
 ***
 
-# Unequip
-- void Orion.Unequip('layerName');
+# void Orion.Unequip('layerName');
 
 Снять предмет с указанного слоя.
 
 ***
 
-# Equip
-- void Orion.Equip('serial');
+# void Orion.Equip('serial');
 
 Одеть указанный предмет.
 
 ***
 
-# EquipT
-- void Orion.EquipT('graphic', ['color'=0xFFFF]);
+# void Orion.EquipT('graphic', ['color'=0xFFFF]);
 
 Найти предмет в рюкзаке и подсумках персонажа с типом graphic и цветом color (при необходимости) и одеть.
 
