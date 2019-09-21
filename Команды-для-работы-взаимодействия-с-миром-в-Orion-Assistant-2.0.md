@@ -364,3 +364,18 @@ name может быть:
 
 Результат: значение пинга (9999 если пинг не был запрошен).
 
+***
+
+# String Orion.RegRead('varName', [subKey='Software\\OrionAssistant\\vars']);
+
+Прочитать строковое значение из реестра для переменное varName.
+
+Результат: значение из реестра, или пустая строка.
+
+***
+
+# bool Orion.RegWrite('varName', 'value', [subKey='Software\\OrionAssistant\\vars']);
+
+Записать строковое значение value в реестр для переменное varName.
+
+Результат: true в случае успешной записи, false если возникли ошибки и данные не записаны.
