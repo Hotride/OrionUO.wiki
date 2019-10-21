@@ -322,3 +322,9 @@ priorityHighlight - определяет тип подсветки (см. AddHig
 
 priorityHighlight - определяет тип подсветки (см. AddHighlightCharacter).
 
+***
+
+- void Orion.Follow('serial', [enabled=true]);
+
+Запустить/остановить преследование персонажа serial.
+
