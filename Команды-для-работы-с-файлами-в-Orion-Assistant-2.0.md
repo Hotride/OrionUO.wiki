@@ -2,7 +2,17 @@
 
 Формат команд:
 
-**NameSpace**.**name**(_**requiredParameters**_, [_optionalParameters=defaultValue_]);
+**ReturnType** **NameSpace**.**name**(_**requiredParameters**_, [_optionalParameters=defaultValue_]);
+
+- ReturnType - возвращаемое значение функции (void - функция ничего не возвращает);
+
+- NameSpace - область видимости функции;
+
+- name - имя функции;
+
+- requiredParameters - обязательные параметры;
+
+- optionalParameters - не обязательные параметры, значение по умолчанию указано после знака =
 
 ***
 
@@ -81,4 +91,3 @@
 Удалить файл по пути filePath.
 
 Если filePath не указан - текущий файл закрывается (если он открыт) и ассистент пытается удалить его.
-
