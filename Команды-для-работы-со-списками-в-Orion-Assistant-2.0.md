@@ -2,7 +2,17 @@
 
 Формат команд:
 
-**NameSpace**.**name**(_**requiredParameters**_, [_optionalParameters=defaultValue_]);
+**ReturnType** **NameSpace**.**name**(_**requiredParameters**_, [_optionalParameters=defaultValue_]);
+
+- ReturnType - возвращаемое значение функции (void - функция ничего не возвращает);
+
+- NameSpace - область видимости функции;
+
+- name - имя функции;
+
+- requiredParameters - обязательные параметры;
+
+- optionalParameters - не обязательные параметры, значение по умолчанию указано после знака =
 
 ***
 
@@ -169,4 +179,3 @@
 Выгрузка списка врагов в виде строки с использованием разделителя между серийниками separator.
 
 Результат: Строка, список серийников всех врагов (пример: '0x12345678|0x43526171|0xD163DEF0').
-
