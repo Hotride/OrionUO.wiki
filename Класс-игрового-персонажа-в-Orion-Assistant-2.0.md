@@ -2,7 +2,17 @@
 
 Формат команд:
 
-**NameSpace**.**name**(_**requiredParameters**_, [_optionalParameters=defaultValue_]);
+**ReturnType** **NameSpace**.**name**(_**requiredParameters**_, [_optionalParameters=defaultValue_]);
+
+- ReturnType - возвращаемое значение функции (void - функция ничего не возвращает);
+
+- NameSpace - область видимости функции;
+
+- name - имя функции;
+
+- requiredParameters - обязательные параметры;
+
+- optionalParameters - не обязательные параметры, значение по умолчанию указано после знака =
 
 ***
 
@@ -413,4 +423,3 @@
 Получить серийник банка, если он был открыть для текущей сессии.
 
 Результат: Серийник банка или 0x00000000, если банк не был открыт для текущей сессии.
-
