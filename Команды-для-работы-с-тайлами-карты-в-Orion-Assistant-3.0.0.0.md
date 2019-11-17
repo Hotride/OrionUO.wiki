@@ -32,7 +32,7 @@ tileFlags могут комбинироваться из обычных инде
 
 ***
 
-- TileObjectList Orion.GetTiles('tileFlags', x, y, [startZ=255, endZ=255]);
+# TileObjectList Orion.GetTiles('tileFlags', x, y, [startZ=255, endZ=255]);
 
 Получить список тайлов в указанных координатах.
 
@@ -42,7 +42,7 @@ tileFlags могут комбинироваться из обычных инде
 
 ***
 
-- TileObjectList Orion.GetTilesInRect('tileFlags', startX, startY, endX, endY);
+# TileObjectList Orion.GetTilesInRect('tileFlags', startX, startY, endX, endY);
 
 Получить список тайлов в указанном диапазоне координат (прямоугольнике).
 
@@ -50,11 +50,10 @@ tileFlags могут комбинироваться из обычных инде
 
 ***
 
-- TileObjectList Orion.GetTilesInRect('tileFlags', startX, startY, startZ, endX, endY, endZ);
+# TileObjectList Orion.GetTilesInRect('tileFlags', startX, startY, startZ, endX, endY, endZ);
 
 Получить список тайлов в указанном диапазоне координат (прямоугольнике) с фильтром по Z координате.
 
 Если в startZ или endZ значение 255 - этот параметр игнорируется.
 
 Результат: Список объектов TileObject.
-
