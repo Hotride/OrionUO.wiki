@@ -46,7 +46,7 @@
 
 ***
 
-- bool tile.Land();
+# bool tile.Land();
 
 Результат: true если это тайл ландшафта, false если статика.
 
