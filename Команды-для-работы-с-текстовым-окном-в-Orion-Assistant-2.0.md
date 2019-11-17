@@ -4,8 +4,17 @@
 
 Формат команд:
 
-**NameSpace**.**name**(_**requiredParameters**_, [_optionalParameters=defaultValue_]);
+**ReturnType** **NameSpace**.**name**(_**requiredParameters**_, [_optionalParameters=defaultValue_]);
 
+- ReturnType - возвращаемое значение функции (void - функция ничего не возвращает);
+
+- NameSpace - область видимости функции;
+
+- name - имя функции;
+
+- requiredParameters - обязательные параметры;
+
+- optionalParameters - не обязательные параметры, значение по умолчанию указано после знака =
 
 ***
 # void TextWindow.Open();
@@ -51,4 +60,3 @@
 # void TextWindow.SaveToFile('filePath');
 
 Сохранить содержимое текстового окна в файл по пути filePath.
-
