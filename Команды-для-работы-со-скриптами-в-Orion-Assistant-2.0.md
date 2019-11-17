@@ -2,7 +2,17 @@
 
 Формат команд:
 
-**NameSpace**.**name**(_**requiredParameters**_, [_optionalParameters=defaultValue_]);
+**ReturnType** **NameSpace**.**name**(_**requiredParameters**_, [_optionalParameters=defaultValue_]);
+
+- ReturnType - возвращаемое значение функции (void - функция ничего не возвращает);
+
+- NameSpace - область видимости функции;
+
+- name - имя функции;
+
+- requiredParameters - обязательные параметры;
+
+- optionalParameters - не обязательные параметры, значение по умолчанию указано после знака =
 
 ***
 
@@ -172,9 +182,12 @@
 
 Поставить указанный (name) скрипт на паузу.
 
+Если указано 'all' - ставит все скрипты на паузу.
+
 ***
 
 # void Orion.ResumeScript('name');
 
 Возобновить работу указанного (name) скрипта.
 
+Если указано 'all' - снимает все скрипты с паузы.
