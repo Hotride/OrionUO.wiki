@@ -48,7 +48,9 @@
 
 [Команды для работы с новой системой прицелов клиента](https://github.com/Hotride/OrionUO/wiki/Команды-для-работы-с-новой-системой-прицелов-клиента)
 
-[Команды для работы с картой](https://github.com/Hotride/OrionUO/wiki/Команды-для-работы-с-картой)
+[Команды для работы с встроенной картой ассистента](https://github.com/Hotride/OrionUO/wiki/Команды-для-работы-с-картой)
+
+[Команды для работы с тайлами карты](https://github.com/Hotride/OrionUO/wiki/Команды-для-работы-с-тайлами-карты-в-Orion-Assistant-3.0.0.0)
 
 ***
 
@@ -71,5 +73,7 @@
 [Класс для работы с макросами клиента](https://github.com/Hotride/OrionUO/wiki/Класс-макроса-клиента)
 
 [Класс для работы с абилками сервера The Abyss](https://github.com/Hotride/OrionUO/wiki/Класс-The-Abyss)
+
+[Класс тайла](https://github.com/Hotride/OrionUO/wiki/Класс-объекта-тайла-для-Orion-Assistant-3.0.0.0)
 
 ***
