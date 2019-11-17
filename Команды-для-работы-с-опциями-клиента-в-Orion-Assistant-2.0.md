@@ -508,7 +508,7 @@
 
 # Introduced in 3.0.0.0
 
-- int Orion.ClientOptionGet('name');
+# int Orion.ClientOptionGet('name');
 
 Получить значение опции клиента.
 
@@ -518,7 +518,7 @@
 
 ***
 
-- void Orion.ClientOptionSet('name', value);
+# void Orion.ClientOptionSet('name', value);
 
 Установить значение опции клиента.
 
