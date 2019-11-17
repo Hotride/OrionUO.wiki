@@ -2,69 +2,79 @@
 
 Список слоев:
 
-- RightHand
+- RightHand (1)
 
-- LeftHand
+- LeftHand (2)
 
-- Shoes
+- Shoes (3)
 
-- Pants
+- Pants (4)
 
-- Shirt
+- Shirt (5)
 
-- Helmet
+- Helmet (6)
 
-- Gloves
+- Gloves (7)
 
-- Ring
+- Ring (8)
 
-- Talisman
+- Talisman (9)
 
-- Necklace
+- Necklace (10)
 
-- Hair
+- Hair (11)
 
-- Waist
+- Waist (12)
 
-- InnerTorso
+- InnerTorso (13)
 
-- Bracelet
+- Bracelet (14)
 
-- Face
+- Face (15)
 
-- Beard
+- Beard (16)
 
-- MidTorso
+- MidTorso (17)
 
-- Earrings
+- Earrings (18)
 
-- Arms
+- Arms (19)
 
-- Cloak
+- Cloak (20)
 
-- Backpack
+- Backpack (21)
 
-- Robe
+- Robe (22)
 
-- Eggs
+- Eggs (23)
 
-- Legs
+- Legs (24)
 
-- Mount
+- Mount (25)
 
-- Buy
+- Buy (26)
 
-- Resale
+- Resale (27)
 
-- Sell
+- Sell (28)
 
-- Bank
+- Bank (29)
 
 ***
 
 Формат команд:
 
-**NameSpace**.**name**(_**requiredParameters**_, [_optionalParameters=defaultValue_]);
+**ReturnType** **NameSpace**.**name**(_**requiredParameters**_, [_optionalParameters=defaultValue_]);
+
+- ReturnType - возвращаемое значение функции (void - функция ничего не возвращает);
+
+- NameSpace - область видимости функции;
+
+- name - имя функции;
+
+- requiredParameters - обязательные параметры;
+
+- optionalParameters - не обязательные параметры, значение по умолчанию указано после знака =
 
 ***
 
@@ -149,4 +159,3 @@
 # void Orion.EquipT('graphic', ['color'=0xFFFF]);
 
 Найти предмет в рюкзаке и подсумках персонажа с типом graphic и цветом color (при необходимости) и одеть.
-
