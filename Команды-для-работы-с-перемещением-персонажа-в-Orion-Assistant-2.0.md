@@ -16,13 +16,33 @@
 
 ***
 
+direction - строковые константы направлений:
+
+- 'North' / 'n' - направление 0
+
+- 'NorthEast' / 'ne' - направление 1
+
+- 'East' / 'e' - направление 2
+
+- 'SouthEast' / 'se' - направление 3
+
+- 'South' / 's' - направление 4
+
+- 'SouthWest' / 'sw' - направление 5
+
+- 'West' / 'w' - направление 6
+
+- 'NorthWest' / 'nw' - направление 7
+
+***
+
 # void Orion.BlockMoving(state);
 
 Заблокировать возможность перемещения персонажа.
 
 ***
 
-# bool Orion.CanWalk(direction, x, y, z);
+# bool Orion.CanWalk('direction', x, y, z);
 
 Проверка на возможность сделать шаг.
 
@@ -30,7 +50,7 @@
 
 ***
 
-# bool Orion.Step(direction, [run=false]);
+# bool Orion.Step('direction', [run=false]);
 
 Запрос на перемещение персонажа с возможностью бега.
 
@@ -57,3 +77,11 @@
 Идет ли персонаж в данный момент (автоматическое перемещение).
 
 Результат: true если автоперемещение включено.
+
+***
+
+# Introduced in 3.0.0.0
+
+- void Orion.Turn('direction');
+
+Запрос на разворот персонажа.
