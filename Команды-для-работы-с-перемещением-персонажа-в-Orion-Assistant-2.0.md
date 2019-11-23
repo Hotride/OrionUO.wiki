@@ -82,6 +82,6 @@ direction - строковые константы направлений:
 
 # Introduced in 3.0.0.0
 
-- void Orion.Turn('direction');
+# void Orion.Turn('direction');
 
 Запрос на разворот персонажа.
