@@ -132,13 +132,13 @@ color - Цвет бинтов для поиска, по умолчанию 0xFFF
 
 ***
 
-- void Orion.BloodyBandageSelf();
+# void Orion.BloodyBandageSelf();
 
 Перебинтоваться кровавыми бинтами.
 
 ***
 
-- String ClientLastTarget();
+# String Orion.ClientLastTarget();
 
 Получить состояние глобальной переменной клиента LastTarget.
 
@@ -146,13 +146,13 @@ color - Цвет бинтов для поиска, по умолчанию 0xFFF
 
 ***
 
-- void ClientLastTarget(serial);
+# void Orion.ClientLastTarget(serial);
 
 Установить состояние глобальной переменной клиента LastTarget на serial.
 
 ***
 
-- String ClientLastAttack();
+# String Orion.ClientLastAttack();
 
 Получить состояние глобальной переменной клиента LastAttack
 
@@ -160,13 +160,13 @@ color - Цвет бинтов для поиска, по умолчанию 0xFFF
 
 ***
 
-- void ClientLastAttack(serial);
+# void Orion.ClientLastAttack(serial);
 
 Установить состояние глобальной переменной клиента LastAttack на serial.
 
 ***
 
-- String TargetSystemSerial();
+# String Orion.TargetSystemSerial();
 
 Получить состояние глобальной переменной клиента TargetSystemSerial (от новой системы таргетов).
 
@@ -174,7 +174,7 @@ color - Цвет бинтов для поиска, по умолчанию 0xFFF
 
 ***
 
-- void TargetSystemSerial(serial);
+# void Orion.TargetSystemSerial(serial);
 
 Установить состояние глобальной переменной клиента TargetSystemSerial (от новой системы таргетов) на serial.
 
