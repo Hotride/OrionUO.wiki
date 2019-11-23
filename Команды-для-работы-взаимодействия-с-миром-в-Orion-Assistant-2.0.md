@@ -58,7 +58,7 @@ musicIndex - Номер музыка для воспроизведения.
 
 ***
 
-- void Orion.Track([state=false], [x=-1, y=-1]);
+# void Orion.SetTrack([state=false], [x=-1, y=-1]);
 
 Скрыть/отобразить квестовую стрелку к указанным координатам. -1 в координатах определяет текущее местоположение в мире.
 
@@ -122,7 +122,7 @@ type - тип значения: real, base, cap, lock.
 
 Переключить боевой режим.
 
-state - Включи/выключить режим войны. Если не указан - переключает текущее состояние.
+state - Включи/выключить (true/false) режим войны. Если не указан - переключает текущее состояние.
 
 ***
 
@@ -162,9 +162,11 @@ state - Включи/выключить режим войны. Если не у�
 
 # Introduced in 2.0.7.0
 
-# void Orion.UseAbility('abilityName');
+# void Orion.UseAbility('abilityName', [state=switch]);
 
 Использование способности abilityName.
+
+state (Introduced in 3.0.0.0) - Включить/выключить абилку (true/false). Если не указан - переключает текущее состояние.
 
 abilityName может быть 'Primary', 'Secondary', реальное название способности (в контекстном меню редактора) или ее порядковый номер от '0' до '30'.
 
@@ -184,7 +186,7 @@ abilityName может быть 'Primary', 'Secondary', реальное наз�
 
 # Introduced in 2.0.8.0
 
-- void Orion.InvokeVirture('name');
+# void Orion.InvokeVirtue('name');
 
 ...
 
