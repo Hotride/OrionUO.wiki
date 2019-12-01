@@ -76,4 +76,18 @@
 
 [Класс тайла](https://github.com/Hotride/OrionUO/wiki/Класс-объекта-тайла-для-Orion-Assistant-3.0.0.0)
 
+[Класс свойства предмета для поиска](https://github.com/Hotride/OrionUO/wiki/Класс-свойства-предмета-поиска-для-Orion-Assistant-3.0.0.0)
+
+[Класс предмета для поиска](https://github.com/Hotride/OrionUO/wiki/Класс-предмета-поиска-для-Orion-Assistant-3.0.0.0)
+
+[Класс списка поиска](https://github.com/Hotride/OrionUO/wiki/Класс-списка-поиска-для-Orion-Assistant-3.0.0.0)
+
+[Класс предмета для игнорирования при поиска](https://github.com/Hotride/OrionUO/wiki/Класс-предмета-игнорирования-при-поиске-для-Orion-Assistant-3.0.0.0)
+
+[Класс списка игнорирования при поиска](https://github.com/Hotride/OrionUO/wiki/Класс-списка-игнорирования-при-поиске-для-Orion-Assistant-3.0.0.0)
+
+[Класс предмета магазина](https://github.com/Hotride/OrionUO/wiki/Класс-предмета-магазина-для-Orion-Assistant-3.0.0.0)
+
+[Класс списка магазина](https://github.com/Hotride/OrionUO/wiki/Класс-списка-магазина-для-Orion-Assistant-3.0.0.0)
+
 ***
