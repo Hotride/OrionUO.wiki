@@ -222,6 +222,8 @@ distance - Дистанция поиска.
 
 - - recurse - Рекурсивный поиск по подконтейнерам.
 
+Результат: Список найденных серийников.
+
 ***
 
 # GameObject Orion.ObjAtLayer('layerName', ['serial'=self]);
@@ -295,3 +297,45 @@ distance - Дистанция поиска.
 Если z=65535 то поиск проходит без учета z.
 
 Результат: true если точка находится в прямой видимости, false если нет.
+
+***
+
+# GameObjectList Orion.FindTypeEx('graphic', ['color'=0xFFFF], ['container'=backpack], ['flags'], ['distance'=searchObjectsDistance], ['notoriety'], [recurse]);
+
+Поиск объекта по типу и цвету.
+
+- - graphic - Тип или список типов для поиска. 0xFFFF игнорируется.
+
+- - color - Цвет или список цветов для поиска. 0xFFFF игнорируется.
+
+- - container - Контейнер, в котором производится поиск.
+
+- - flags - Флаги фильтров поиска.
+
+- - distance - Дистанция поиска.
+
+- - notoriety - Злобность искомого персонажа.
+
+- - recurse - Рекурсивный поиск по подконтейнерам.
+
+Результат: Список найденных объектов типа GameObject.
+
+***
+
+# GameObjectList Orion.FindListEx('listName', ['container'=backpack], ['flags'], ['distance'=searchObjectsDistance], ['notoriety'], [recurse]);
+
+Поиск объекта по списку поиска.
+
+- - listName - Имя списка поиска.
+
+- - container - Контейнер, в котором производится поиск.
+
+- - flags - Флаги фильтров поиска.
+
+- - distance - Дистанция поиска.
+
+- - notoriety - Злобность искомого персонажа.
+
+- - recurse - Рекурсивный поиск по подконтейнерам.
+
+Результат: Список найденных объектов типа GameObject.
