@@ -1,34 +1,46 @@
 # Main
 
-![main](http://www.imageup.ru/img290/2713050/tab_main.png)
+![main](http://www.imageup.ru/img63/2907785/tab_main.png)
 
 1) List of options:
 
-Corpses autoopen - automatically opens new nearby corpse.
+- Corpses autoopen - automatically opens new nearby corpse.
 
-Stealth steps counter - Counts steps while in stealth.
+- Stealth steps counter - Counts steps while in stealth.
 
-Bards/Animal sound filter - Disables play music/animal sounds ( not working yet ).
+- Bards/Animal sound filter - Disables play music/animal sounds ( not working yet ).
 
-Always light - Disable change of day and night.
+- Always light - Disable change of day and night.
 
-Filter weather - Disable weather effects.
+- Filter weather - Disable weather effects.
 
-Filter season - Disable season effects.
+- Filter season - Disable season effects.
 
-No death screen - Disables black screen on death (your screen will still become gray when you're a ghost).
+- No death screen - Disables black screen on death (your screen will still become gray when you're a ghost).
 
-Open doors - Automatically opens closed doors ( not working yet ).
+- Open doors - Automatically opens closed doors ( not working yet ).
 
-Corpse tracker - Displays quest arrow after death. It'll show you direction to your corpse.
+- Corpse tracker - Displays quest arrow after death. It'll show you direction to your corpse.
 
-Stay on top - Assistant window will always stay on top.
+- Stay on top - Assistant window will always stay on top.
 
-Fast rotation - accelerates a rotation of the character.
+- Fast rotation - accelerates a rotation of the character.
 
-Recurse containers search - container search is recursive by default (search in packages).
+- Recurse containers search - container search is recursive by default (search in packages).
 
-Minimize to tray - minimise the assistant window in system tray.
+- Minimize to tray - minimise the assistant window in system tray.
+
+- Sound echo - Record sounds in a log.
+
+- Animation echo - Log animations to a log.
+
+- Effect echo - Write effects to the log.
+
+- Speech filter - Speech filter.
+
+- Text replaces - Filter for text replacements.
+
+- Object Inspector - A new version of the davlog of information output about the subject.
 
 2) Assistant messages show: - What kind of assistant messages should be displayed on the screen:
 
@@ -55,3 +67,15 @@ Minimize to tray - minimise the assistant window in system tray.
 10) Assist window opacity - Sets opacity for assistant and it's sub-windows.
 
 11) Save configuration - save the current configuration.
+
+12) Font color - Turn on / off the color substitution of the character text.
+
+13) Character text color.
+
+14) Characters font color - Turn on / off the color substitution for the characters on the screen (except for themselves).
+
+15) The color of the text of the characters on the screen.
+
+16) Auto reconnect - Automatically reconnect to the server when the connection is disconnected.
+
+17) Time in seconds between disconnection and start of connection.
