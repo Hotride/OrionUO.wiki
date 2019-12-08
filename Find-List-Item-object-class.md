@@ -22,31 +22,31 @@ Result: A new object of type FindListItemObject.
 
 ***
 
-- String findItem.Graphic();
+# String findItem.Graphic();
 
 Result: Image ID for the search.
 
 ***
 
-- String findItem.Color();
+# String findItem.Color();
 
 Result: Color for the search.
 
 ***
 
-- String findItem.Comment();
+# String findItem.Comment();
 
 Result: Comment on the item.
 
 ***
 
-- int findItem.Count();
+# int findItem.Count();
 
 Result: Quantity (only for the organizer in restock mode).
 
 ***
 
-- FindItemPropertyObjectList findItem.Properties();
+# FindItemPropertyObjectList findItem.Properties();
 
 Result: A list of properties to search for, objects of type FindItemPropertyObject.
 
@@ -68,13 +68,13 @@ If '0xFFFF' or 'any' is specified, this field is ignored.
 
 ***
 
-- void findItem.SetComment('value');
+# void findItem.SetComment('value');
 
 Change item comment to value.
 
 ***
 
-- void findItem.SetCount(value);
+# void findItem.SetCount(value);
 
 Change the quantity to search for value (only for the organizer in restock mode).
 
@@ -82,6 +82,6 @@ If 0 is specified, this field is ignored.
 
 ***
 
-- void findItem.SetProperties(findPropertyList);
+# void findItem.SetProperties(findPropertyList);
 
 Change the list of properties for searching the subject to findPropertyList.
