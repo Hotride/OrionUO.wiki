@@ -14,7 +14,7 @@ Command format:
 
 ***
 
-- String ignoreList.Name();
+# String ignoreList.Name();
 
 Result: The name of the search ignore list.
 
@@ -26,7 +26,7 @@ Result: A list of objects to ignore when searching, objects of type IgnoreListIt
 
 ***
 
-- void ignoreList.SetName('value');
+# void ignoreList.SetName('value');
 
 Change the name of the search list to value.
 
