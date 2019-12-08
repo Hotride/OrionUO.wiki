@@ -2,6 +2,10 @@
 
 ***
 
+[Commands dictionary](https://github.com/Hotride/OrionUO/wiki/Commands-dictionary)
+
+***
+
 [Objects searching](https://github.com/Hotride/OrionUO/wiki/Objects-searching-Orion-Assistant)
 
 [Collections](https://github.com/Hotride/OrionUO/wiki/Collections-Orion-Assistant)
@@ -46,7 +50,7 @@
 
 [Map commands](https://github.com/Hotride/OrionUO/wiki/Map-commands)
 
-
+[Tiles map commands](https://github.com/Hotride/OrionUO/wiki/Tiles-map-commands)
 
 ***
 
@@ -67,5 +71,23 @@
 [Selected tile object class](https://github.com/Hotride/OrionUO/wiki/Selected-tile-object-class)
 
 [Client macro object class](https://github.com/Hotride/OrionUO/wiki/Client-macro-object-class)
+
+[The Abyss class](https://github.com/Hotride/OrionUO/wiki/The-Abyss-class)
+
+[Tile object class](https://github.com/Hotride/OrionUO/wiki/Tile-object-class)
+
+[Find Property object class](https://github.com/Hotride/OrionUO/wiki/Find-Property-object-class)
+
+[Find List Item object class](https://github.com/Hotride/OrionUO/wiki/Find-List-Item-object-class)
+
+[Find List object class](https://github.com/Hotride/OrionUO/wiki/Find-List-object-class)
+
+[Ignore List Item object class](https://github.com/Hotride/OrionUO/wiki/Ignore-list-item-object)
+
+[Ignore List object class](https://github.com/Hotride/OrionUO/wiki/Ignore-List-object)
+
+[Shop list Item object class](https://github.com/Hotride/OrionUO/wiki/Shop-list-item-object-class)
+
+[Shop List object class](https://github.com/Hotride/OrionUO/wiki/Shop-List-object-class)
 
 ***
