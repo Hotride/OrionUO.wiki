@@ -1,10 +1,20 @@
 Command format:
 
-**NameSpace**.**name**(_**requiredParameters**_, [_optionalParameters=defaultValue_]);
+**ReturnType** **NameSpace**.**name**(_**requiredParameters**_, [_optionalParameters=defaultValue_]);
+
+- ReturnType - the return value of the function (void - the function returns nothing);
+
+- NameSpace - the scope of the function;
+
+- name - the name of the function;
+
+- requiredParameters - required parameters;
+
+- optionalParameters - optional parameters, the default value is indicated after the = sign
 
 ***
 
-- void Orion.Wait('delay');
+# void Orion.Wait('delay');
 
 Wait delay (milliseconds).
 
@@ -12,19 +22,19 @@ In addition, the value can take in the parameter string constants: moveitemdelay
 
 ***
 
-- int Orion.Now();
+# int Orion.Now();
 
 Result: the current time in milliseconds.
 
 ***
 
-- void Orion.LoadScript('filePath');
+# void Orion.LoadScript('filePath');
 
 Load the script file.
 
 ***
 
-- void Orion.Exec('functionName', [oneScriptRunning=false], [argumentsList]);
+# void Orion.Exec('functionName', [oneScriptRunning=false], [argumentsList]);
 
 Start the function.
 
@@ -36,7 +46,7 @@ Start the function.
 
 ***
 
-- void Orion.Terminate('functionName', ['functionsSave']);
+# void Orion.Terminate('functionName', ['functionsSave']);
 
 Terminate the script. The function name register is important !!!
 
@@ -46,7 +56,7 @@ Terminate the script. The function name register is important !!!
 
 ***
 
-- bool Orion.ScriptRunning('functionName');
+# bool Orion.ScriptRunning('functionName');
 
 Check if the script is already running.
 
@@ -56,13 +66,13 @@ Result: true if the script is running.
 
 # Introduced in 2.0.7.0
 
-- void Orion.Launch('filePath', [arguments]);
+# void Orion.Launch('filePath', [arguments]);
 
 Launching of external program from 'filePath' with optional 'arguments'.
 
 ***
 
-- bool Orion.Contains(text, pattern, [ignoreCase=false]);
+# bool Orion.Contains(text, pattern, [ignoreCase=false]);
 
 This function will check for a text pattern or a collection of patters ('patternOne|patternTwo|patternThree') within 'text' string. 
 Uses same logic as text searching in UO journal.
@@ -77,7 +87,7 @@ Returns true if there's a match.
 
 ***
 
-- StringList Orion.Split(text, [separator=' '], [skipEmptyWord=true]);
+# StringList Orion.Split(text, [separator=' '], [skipEmptyWord=true]);
 
 This function will split 'text' string into a list of strings by separator character. Default is space character.
 
@@ -93,37 +103,37 @@ Returns a list of strings.
 
 # Introduced in 2.0.8.0
 
-- String Orion.OAVersion();
+# String Orion.OAVersion();
 
 Returns: Current version number of OA, for example "2.0.8.0".
 
 ***
 
-- bool Orion.Connected();
+# bool Orion.Connected();
 
 Returns: true if client is connected to a server and character is already in the world.
 
 ***
 
-- String Orion.Time(['format'=hh:mm:ss.zzz]);
+# String Orion.Time(['format'=hh:mm:ss.zzz]);
 
 Returns: current time, example "13:27:41.508".
 
 ***
 
-- String Orion.Date(['format'=dd.MM.yyyy]);
+# String Orion.Date(['format'=dd.MM.yyyy]);
 
 Returns: current date, example "26.05.2017".
 
 ***
 
-- int Orion.Random([value=2147483647]);
+# int Orion.Random([value=2147483647]);
 
 Returns: random value starting from 0 and up to value-1.
 
 ***
 
-- int Orion.Random(minValue, maxValue);
+# int Orion.Random(minValue, maxValue);
 
 Returns: random value starting from minValue and up to maxValue-1.
 
@@ -131,19 +141,19 @@ Returns: random value starting from minValue and up to maxValue-1.
 
 # Introduced in 2.0.15.0
 
-- void Orion.ActivateClient();
+# void Orion.ActivateClient();
 
 Activates client window.
 
 ***
 
-- void Orion.ShutdownWindows(['mode']);
+# void Orion.ShutdownWindows(['mode']);
 
 Shuts down your PC :) can add flags as 'mode'.
 
 ***
 
-- bool Orion.OnOffHotkeys();
+# bool Orion.OnOffHotkeys();
 
 Get current state of hotkeys ( enabled/disabled )
 
@@ -151,6 +161,30 @@ Returns true if hotkeys are enabled, false if disabled.
 
 ***
 
-- void Orion.OnOffHotkeys(state);
+# void Orion.OnOffHotkeys(state);
 
 Sets hotkeys state.
+
+***
+
+# Introduced in 3.0.0.0
+
+# void Orion.PauseScript();
+
+Pause the current script.
+
+***
+
+# void Orion.PauseScript('name');
+
+Pause the specified (name) script.
+
+If 'all' is specified, pauses all scripts.
+
+***
+
+# void Orion.ResumeScript('name');
+
+Resume the specified (name) script.
+
+If 'all' is specified, resumes all scripts.
