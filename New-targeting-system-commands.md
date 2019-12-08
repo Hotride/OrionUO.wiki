@@ -3,22 +3,32 @@
 
 Command format:
 
-NameSpace.name(requiredParameters, [optionalParameters=defaultValue]);
+**ReturnType** **NameSpace**.**name**(_**requiredParameters**_, [_optionalParameters=defaultValue_]);
+
+- ReturnType - the return value of the function (void - the function returns nothing);
+
+- NameSpace - the scope of the function;
+
+- name - the name of the function;
+
+- requiredParameters - required parameters;
+
+- optionalParameters - optional parameters, the default value is indicated after the = sign
 
 ***
 
-- void Orion.BandageTarget('serial');
+# void Orion.BandageTarget('serial');
 
 Apply bandage to target by serial.
 
 ***
 
-- void Orion.CastTarget('nameOrIndex', 'serial');
+# void Orion.CastTarget('nameOrIndex', 'serial');
 
 Cast a spell on target by serial.
 
 ***
 
-- void Orion.UseSkillTarget('nameOrIndex', 'serial');
+# void Orion.UseSkillTarget('nameOrIndex', 'serial');
 
 Use a skill on target by serial.
