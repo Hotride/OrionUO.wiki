@@ -1,74 +1,84 @@
 # A group of commands to work with clothes and dress/undress.
 
-List of layers:
+Layers list:
 
-1 - RightHand
+- RightHand (1)
 
-2 - LeftHand
+- LeftHand (2)
 
-3 - Shoes
+- Shoes (3)
 
-4 - Pants
+- Pants (4)
 
-5 - Shirt
+- Shirt (5)
 
-6 - Helmet
+- Helmet (6)
 
-7 - Gloves
+- Gloves (7)
 
-8 - Ring
+- Ring (8)
 
-9 - Talisman
+- Talisman (9)
 
-10 - Necklace
+- Necklace (10)
 
-11 - Hair
+- Hair (11)
 
-12 - Waist
+- Waist (12)
 
-13 - InnerTorso
+- InnerTorso (13)
 
-14 - Bracelet
+- Bracelet (14)
 
-15 - Face
+- Face (15)
 
-16 - Beard
+- Beard (16)
 
-17 - MidTorso
+- MidTorso (17)
 
-18 - Earrings
+- Earrings (18)
 
-19 - Arms
+- Arms (19)
 
-20 - Cloak
+- Cloak (20)
 
-21 - Backpack
+- Backpack (21)
 
-22 - Robe
+- Robe (22)
 
-23 - Eggs
+- Eggs (23)
 
-24 - Legs
+- Legs (24)
 
-25 - Mount
+- Mount (25)
 
-26 - Buy
+- Buy (26)
 
-27 - Resale
+- Resale (27)
 
-28 - Sell
+- Sell (28)
 
-29 - Bank
+- Bank (29)
 
 ***
 
 Command format:
 
-**NameSpace**.**name**(_**requiredParameters**_, [_optionalParameters=defaultValue_]);
+**ReturnType** **NameSpace**.**name**(_**requiredParameters**_, [_optionalParameters=defaultValue_]);
+
+- ReturnType - the return value of the function (void - the function returns nothing);
+
+- NameSpace - the scope of the function;
+
+- name - the name of the function;
+
+- requiredParameters - required parameters;
+
+- optionalParameters - optional parameters, the default value is indicated after the = sign
 
 ***
 
-- void Orion.SetDressBag(['serial'=targetRequest]);
+# void Orion.SetDressBag(['serial'=targetRequest]);
 
 Change the serial of bag for clothes on "serial".
 
@@ -76,7 +86,7 @@ Request target to be aimed at the desired object, if parameters were not specifi
 
 ***
 
-- void Orion.UnsetDressBag();
+# void Orion.UnsetDressBag();
 
 Reset the serial of bag.
 
@@ -106,7 +116,7 @@ Clear setName.
 
 ***
 
-- void Orion.Arm('setName');
+# void Orion.Arm('setName');
 
 Dress setName.
 
@@ -114,13 +124,13 @@ Before dressing, if the option of safe dressing is turned on, removes all clothe
 
 ***
 
-- void Orion.Disarm();
+# void Orion.Disarm();
 
 Disarm your weapon/shield.
 
 ***
 
-- void Orion.Dress('setName');
+# void Orion.Dress('setName');
 
 Dress setName.
 
@@ -128,7 +138,7 @@ Before dressing, if the option of safe dressing is turned on, removes all clothe
 
 ***
 
-- void Orion.Undress();
+# void Orion.Undress();
 
 Take off all but the weapons and shields.
 
@@ -146,6 +156,6 @@ Dress the specified item.
 
 ***
 
-- void Orion.EquipT('graphic', ['color'=0xFFFF]);
+# void Orion.EquipT('graphic', ['color'=0xFFFF]);
 
 Find the item in the character backpack/sub-packs and bags with the type "graphic" and "color" (if required) and dress them.
