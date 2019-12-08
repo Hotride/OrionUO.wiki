@@ -30,7 +30,7 @@ tileFlags can be combined from regular tile indices: tileFlags = '0x0654|0x03FD|
 
 ***
 
-- TileObjectList Orion.GetTiles('tileFlags', x, y, [startZ=255, endZ=255]);
+# TileObjectList Orion.GetTiles('tileFlags', x, y, [startZ=255, endZ=255]);
 
 Get a list of tiles in the specified coordinates.
 
@@ -40,7 +40,7 @@ Result: A list of TileObjects.
 
 ***
 
-- TileObjectList Orion.GetTilesInRect('tileFlags', startX, startY, endX, endY);
+# TileObjectList Orion.GetTilesInRect('tileFlags', startX, startY, endX, endY);
 
 Get a list of tiles in the specified range of coordinates (rectangle).
 
@@ -48,7 +48,7 @@ Result: A list of TileObjects.
 
 ***
 
-- TileObjectList Orion.GetTilesInRect('tileFlags', startX, startY, startZ, endX, endY, endZ);
+# TileObjectList Orion.GetTilesInRect('tileFlags', startX, startY, startZ, endX, endY, endZ);
 
 Get a list of tiles in the specified coordinate range (rectangle) with a filter by Z coordinate.
 
