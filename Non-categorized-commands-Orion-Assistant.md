@@ -1,16 +1,26 @@
 Command format:
 
-**NameSpace**.**name**(_**requiredParameters**_, [_optionalParameters=defaultValue_]);
+**ReturnType** **NameSpace**.**name**(_**requiredParameters**_, [_optionalParameters=defaultValue_]);
+
+- ReturnType - the return value of the function (void - the function returns nothing);
+
+- NameSpace - the scope of the function;
+
+- name - the name of the function;
+
+- requiredParameters - required parameters;
+
+- optionalParameters - optional parameters, the default value is indicated after the = sign
 
 ***
 
-- void Orion.SaveConfig();
+# void Orion.SaveConfig();
 
 Save configuration.
 
 ***
 
-- void Orion.SetLight(state, [value=currentLight]);
+# void Orion.SetLight(state, [value=currentLight]);
 
 Set the light level.
 
@@ -20,7 +30,7 @@ value - light level value from 0 to 31.
 
 ***
 
-- void Orion.SetWeather(state, [index=currentWeather], [effectsCount=currentCount], [temperature=currentTemperature]);
+# void Orion.SetWeather(state, [index=currentWeather], [effectsCount=currentCount], [temperature=currentTemperature]);
 
 Set weather conditions.
 
@@ -34,7 +44,7 @@ temperature - not used.
 
 ***
 
-- void Orion.SetSeason(state, [index=currentIndex], [musicIndex=currentMusic]);
+# void Orion.SetSeason(state, [index=currentIndex], [musicIndex=currentMusic]);
 
 Set season with number.
 
@@ -58,7 +68,7 @@ y - coordinate Y в мире, where the arrow points
 
 ***
 
-- bool Orion.SaveHotkeys('fileName');
+# bool Orion.SaveHotkeys('fileName');
 
 Save current hotkey set with file name 'filename' (to the Hotkeys folder at the root of the assistant).
 
@@ -66,7 +76,7 @@ Result: true on successful file save.
 
 ***
 
-- bool Orion.LoadHotkeys('fileName');
+# bool Orion.LoadHotkeys('fileName');
 
 Load hotkey set with file name 'fileName' (from the Hotkeys folder at the root of the assistant).
 
@@ -74,7 +84,7 @@ Result: true on successful file load.
 
 ***
 
-- void Orion.Cast(spellIndex/'spellName', ['targetSerial']);
+# void Orion.Cast(spellIndex/'spellName', ['targetSerial']);
 
 Cast a spell 'spellName' (You can also refer to the order number in the spellbook).
 
@@ -82,7 +92,7 @@ If targetSerial is specified - automatically use the target on this object, othe
 
 ***
 
-- void Orion.UseSkill(skillIndex/'skillName', ['targetSerial']);
+# void Orion.UseSkill(skillIndex/'skillName', ['targetSerial']);
 
 Use skill 'skillName' (You can also refer to the order number).
 
@@ -90,7 +100,7 @@ If targetSerial is specified - automatically use the target on this object, othe
 
 ***
 
-- int Orion.SkillValue(skillIndex/'skillName', ['type'=real]);
+# int Orion.SkillValue(skillIndex/'skillName', ['type'=real]);
 
 Get skill value 'skillName' (You can also refer to the order number).
 
@@ -100,13 +110,13 @@ Result: Integer value of the skill (e.g: 3.0 will be 30, 10.3 - 103, 50.8 - 508,
 
 ***
 
-- void Orion.CloseUO();
+# void Orion.CloseUO();
 
 Close game client.
 
 ***
 
-- void Orion.WarMode([state=switch]);
+# void Orion.WarMode([state=switch]);
 
 Switch war mode.
 
@@ -114,7 +124,7 @@ state - turn on/turn off war mode. If not specified - switches the current state
 
 ***
 
-- void Orion.Morph(['graphic'=0]);
+# void Orion.Morph(['graphic'=0]);
 
 Change character body graphic.
 
@@ -122,25 +132,25 @@ Without parameters or 0 - returns body to its original state.
 
 ***
 
-- void Orion.Resend();
+# void Orion.Resend();
 
 Synchronisation with the server. Can be used every few seconds.
 
 ***
 
-- void Orion.Sound(index);
+# void Orion.Sound(index);
 
 Play sound index.
 
 ***
 
-- void Orion.EmoteAction('actionName');
+# void Orion.EmoteAction('actionName');
 
 Request to emotion reproducing  actionName.
 
 ***
 
-- void Orion.Print(['color'], 'text');
+# void Orion.Print(['color'], 'text');
 
 Display in system chat
 
@@ -152,7 +162,7 @@ text - text.
 
 ***
 
-- void Orion.CharPrint('serial', 'color', 'text');
+# void Orion.CharPrint('serial', 'color', 'text');
 
 Display message above the character
 
@@ -164,13 +174,13 @@ text - text.
 
 ***
 
-- void Orion.Say('text');
+# void Orion.Say('text');
 
 Say in the chat 'text'
 
 ***
 
-- void Orion.BuffExists('name');
+# void Orion.BuffExists('name');
 
 Checking for buffs by name or graphic.
 
@@ -178,7 +188,7 @@ Result: true if buff is active.
 
 ***
 
-- void Orion.SetFontColor(state, ['color'=0x02B2]);
+# void Orion.SetFontColor(state, ['color'=0x02B2]);
 
 Change text color for player character and state of this option.
 
@@ -188,7 +198,7 @@ color - text color.
 
 ***
 
-- bool Orion.GetFontColor();
+# bool Orion.GetFontColor();
 
 Retrieve status of text replacement option for player character.
 
@@ -196,7 +206,7 @@ Returns true if option is enabled.
 
 ***
 
-- String Orion.GetFontColorValue();
+# String Orion.GetFontColorValue();
 
 Retrieve text replacement color for player character.
 
@@ -204,7 +214,7 @@ Returns: text color.
 
 ***
 
-- void Orion.SetCharactersFontColor(state, ['color'=0x02B2]);
+# void Orion.SetCharactersFontColor(state, ['color'=0x02B2]);
 
 Change text color used by characters for output and state of this option.
 
@@ -214,7 +224,7 @@ color - text color.
 
 ***
 
-- bool Orion.GetCharactersFontColor();
+# bool Orion.GetCharactersFontColor();
 
 Retrieve status of text replacement option for characters.
 
@@ -222,7 +232,7 @@ Returns true if option is enabled.
 
 ***
 
-- String Orion.GetCharactersFontColorValue();
+# String Orion.GetCharactersFontColorValue();
 
 Retrieve text replacement color for all characters.
 
@@ -232,7 +242,7 @@ Returns: text color.
 
 # Introduced in 2.0.7.0
 
-- void Orion.UseAbility('abilityName');
+# void Orion.UseAbility('abilityName');
 
 Use request for an ability 'abilityName'.
 
@@ -240,13 +250,13 @@ Use request for an ability 'abilityName'.
 
 ***
 
-- void Orion.UseWrestlingDisarm();
+# void Orion.UseWrestlingDisarm();
 
 Wrestling Disarm ability use request.
 
 ***
 
-- void Orion.UseWrestlingStun();
+# void Orion.UseWrestlingStun();
 
 Wrestling Stun ability use request..
 
@@ -262,7 +272,7 @@ Wrestling Stun ability use request..
 
 # Introduced in 2.0.9.0
 
-- void Orion.PlayWav('filePath');
+# void Orion.PlayWav('filePath');
 
 Play a *.WAV file from filePath.
 
@@ -270,7 +280,7 @@ Play a *.WAV file from filePath.
 
 # Introduced in 2.0.12.0
 
-- void Orion.Screenshot();
+# void Orion.Screenshot();
 
 Create a screenshot.
 
@@ -278,13 +288,13 @@ Create a screenshot.
 
 # Introduced in 2.0.13.0
 
-- void Orion.LogOut();
+# void Orion.LogOut();
 
 Client log out ( client will remain running, at login screen ).
 
 ***
 
--  MacroObject Orion.CreateClientMacro(['action'], ['subAction']);
+# MacroObject Orion.CreateClientMacro(['action'], ['subAction']);
 
 Create a macro in client options.
 
@@ -293,19 +303,19 @@ Returns MacroObject or null reference.
 
 # Introduced in 2.0.14.0
 
-- void Orion.OpenPaperdoll('serial');
+# void Orion.OpenPaperdoll('serial');
 
 Open paperdoll by serial.
 
 ***
 
-- void Orion.ClosePaperdoll('serial');
+# void Orion.ClosePaperdoll('serial');
 
 Close paperdoll by serial.
 
 ***
 
-- void Orion.MovePaperdoll('serial', x, y);
+# void Orion.MovePaperdoll('serial', x, y);
 
 Move paperdoll by serial to chosen x and y coordinates on screen.
 
@@ -313,13 +323,13 @@ Move paperdoll by serial to chosen x and y coordinates on screen.
 
 # Introduced in 2.0.15.0
 
-- void Orion.ClientViewRange(range);
+# void Orion.ClientViewRange(range);
 
 Set clients view range ( 5 is minimal, 25 is maximal ).
 
 ***
 
-- int Orion.ClientViewRange();
+# int Orion.ClientViewRange();
 
 Get current client view range.
 
@@ -327,6 +337,128 @@ Returns clients view range in tiles.
 
 ***
 
-- void Orion.LoadProfile('name');
+# void Orion.LoadProfile('name');
 
 Load OA profile by name.
+
+***
+
+# Introduced in 3.0.0.0
+
+# void Orion.StopMacro();
+
+Stop playing the assistant macro.
+
+***
+
+# void Orion.AddDisplayTimer('id', timer, [position='RightTop'], [shape='Circle|Bar'], [name=''], [x=0], [y=0], [textColor='0xFFFF'], [font=0xFF], [backgroundColor='0xFFFFFFFE']);
+
+Draw a display timer in the client window.
+
+- - id - string, timer identifier for further interaction with it;
+
+- - timer - the number of how many milliseconds the timer will be displayed (and count down);
+
+- - position - line, timer position, it can be: Left, Right, Top, Bottom, LeftTop, RightTop, LeftBottom, RightBottom, AboveChar (above the character), UnderChar (under the character), Custom (custom position, set to x, y );
+
+- - shape - line, timer figure, may be Circle, Rectangle, Line. May have the addition of Bar, then the timer will be animatedly reduced as it approaches zero;
+
+- - name - string, name of the timer to be displayed. May be an empty string;
+
+- - x, y - for Custom timers - screen coordinates, for other types - offset of the timer relative to its position on the screen;
+
+- - textColor - Timer text color, 0xFFFF - use standard color;
+
+- - font - Text font, 0xFF - use a standard font;
+
+- - backgroundColor - timer background color, 0xFFFFFFFE - use standard color.
+
+***
+
+# bool Orion.DisplayTimerExists('id');
+
+Check for the existence of a display timer in the client with the specified id.
+
+Result: true if the timer is displayed.
+
+***
+
+# void Orion.RemoveDisplayTimer('id');
+
+Delete the display timer with the specified id.
+
+***
+
+# void Orion.Boxhack('serial');
+
+Block closing the automatic container serial (manually, by right-clicking, it closes).
+
+***
+
+# bool Orion.AbilityStatus('name');
+
+Get the status of the name.
+
+name can be 'primary' and 'secondary'.
+
+Result: true if the ability is active.
+
+***
+
+# bool Orion.SpellStatus('name');
+
+Get the state of the name spell.
+
+Result: true if the spell is active.
+
+***
+
+# void Orion.SetSkillStatus('name', 'status');
+
+Set the growth state of the skill name to status.
+
+status can be 'Up', 'Down', 'Lock'.
+
+***
+
+# void Orion.PlayMacro('name');
+
+Run an assistant macro named name (case sensitive).
+
+***
+
+# int Orion.GetPing('name');
+
+Get the ping value calculated by the client (only when the ping check option is enabled).
+
+name can be:
+
+- - 'min' - minimum ping;
+
+- - 'max' - maximum ping;
+
+- - 'average' - the average ping value.
+
+Result: ping value (9999 if ping was not requested).
+
+***
+
+# String Orion.RegRead('varName', [subKey='Software\\OrionAssistant\\vars']);
+
+Read the string value from the registry for the varName variable.
+
+Result: a value from the registry, or an empty string.
+
+***
+
+# bool Orion.RegWrite('varName', 'value', [subKey='Software\\OrionAssistant\\vars']);
+
+Write the string value value to the registry for the varName variable.
+
+Result: true if recording was successful, false if errors occurred and data was not written.
+
+***
+
+# void Orion.InfoBuff();
+
+Log information about current buffs and debuffs.
