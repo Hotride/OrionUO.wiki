@@ -1,16 +1,26 @@
 Command format:
 
-**NameSpace**.**name**(_**requiredParameters**_, [_optionalParameters=defaultValue_]);
+**ReturnType** **NameSpace**.**name**(_**requiredParameters**_, [_optionalParameters=defaultValue_]);
+
+- ReturnType - the return value of the function (void - the function returns nothing);
+
+- NameSpace - the scope of the function;
+
+- name - the name of the function;
+
+- requiredParameters - required parameters;
+
+- optionalParameters - optional parameters, the default value is indicated after the = sign
 
 ***
 
-- int Orion.TradeCount();
+# int Orion.TradeCount();
 
 Result: the amount of open menus.
 
 ***
 
-- String Orion.TradeContainer('index', 'container');
+# String Orion.TradeContainer('index', 'container');
 
 Get the container serial of the trade window with the index 'index' (from 0 to TradeCount () - 1) (or using the serial index 0x12345678).
 
@@ -20,7 +30,7 @@ Result: serial of the container.
 
 ***
 
-- String Orion.TradeOpponent('index');
+# String Orion.TradeOpponent('index');
 
 Get an opponent's serial of the trade window with the index 'index' (from 0 to TradeCount () - 1) (or using the serial index 0x12345678).
 
@@ -28,7 +38,7 @@ Result: opponent's serial.
 
 ***
 
-- String Orion.TradeName('index');
+# String Orion.TradeName('index');
 
 Get the opponent's name of the trade window with the index 'index' (from 0 to TradeCount () - 1) (or using the serial index 0x12345678).
 
@@ -36,7 +46,7 @@ Result: opponent's name.
 
 ***
 
-- bool Orion.TradeCheckState('index', 'container');
+# bool Orion.TradeCheckState('index', 'container');
 
 Obtain the status (confirmation) of the transaction in the trade window with the index 'index' (from 0 to TradeCount () - 1) (or using serial number index 0x12345678).
 
@@ -46,7 +56,7 @@ Result: the status of the checkbox is true / false.
 
 ***
 
-- void Orion.TradeCheck('index', state);
+# void Orion.TradeCheck('index', state);
 
 Change the transaction confirmation status in the trade window with the index 'index' (from 0 to TradeCount () - 1) (or using serial number index 0x12345678).
 
@@ -54,7 +64,7 @@ state - new state, true (tick) or false (uncheck).
 
 ***
 
-- void Orion.TradeClose('index');
+# void Orion.TradeClose('index');
 
 Close the trade window with the index 'index' (from 0 to TradeCount () - 1) (or using the serial index 0x12345678).
 
@@ -62,7 +72,7 @@ Close the trade window with the index 'index' (from 0 to TradeCount () - 1) (or 
 
 # Introduced in 2.0.15.0
 
-- bool Orion.WaitForTrade([delay=1000]);
+# bool Orion.WaitForTrade([delay=1000]);
 
 Await for a trade window for a given 'delay' amount of time and blocking script execution.
 
