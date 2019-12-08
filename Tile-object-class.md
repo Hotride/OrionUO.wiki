@@ -14,42 +14,42 @@ Command format:
 
 ***
 
-- String tile.Graphic();
+# String tile.Graphic();
 
 Result: graphic of tile image.
 
 ***
 
-- String tile.Color();
+# String tile.Color();
 
 Result: tile color.
 
 ***
 
-- int tile.X();
+# int tile.X();
 
 Result: X-axis coordinate.
 
 ***
 
-- int tile.Y();
+# int tile.Y();
 
 Result: Y-axis coordinate.
 
 ***
 
-- int tile.Z();
+# int tile.Z();
 
 Result: Z-axis coordinate.
 
 ***
 
-- bool tile.Land();
+# bool tile.Land();
 
 Result: true if it is a terrain tile, false if it is static.
 
 ***
 
-- int64 tile.Flags();
+# int64 tile.Flags();
 
 Result: Tile flags (temporarily not used, always 0).
