@@ -1,4 +1,4 @@
-# Scripts -> Hotkeys
+# Закладка Scripts -> Hotkeys
 
 ![scripts_hotkeys](http://www.imageup.ru/img290/2713072/tab_scripts_hotkeys.png)
 
@@ -25,3 +25,7 @@
 11) Run one script - to prevent scripts from restarting. Only one script can be started at a time.
 
 12) Short script body - small editor for short scripts, to avoid creation of the small functions . Editor fully supports the functionality of the loaded script file.
+
+13) Save hotkeys - Call the file selection dialog and save hotkeys to the selected file.
+
+14) Load hotkeys - Call the file selection dialog and load hotkeys from the selected file.
