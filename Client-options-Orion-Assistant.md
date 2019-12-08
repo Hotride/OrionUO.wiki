@@ -1,6 +1,16 @@
-Command Format:
+Command format:
 
-**NameSpace**.**name**(_**requiredParameters**_, [_optionalParameters=defaultValue_]);
+**ReturnType** **NameSpace**.**name**(_**requiredParameters**_, [_optionalParameters=defaultValue_]);
+
+- ReturnType - the return value of the function (void - the function returns nothing);
+
+- NameSpace - the scope of the function;
+
+- name - the name of the function;
+
+- requiredParameters - required parameters;
+
+- optionalParameters - optional parameters, the default value is indicated after the = sign
 
 ***
 
@@ -491,3 +501,356 @@ Result: true if enabled.
 - void OptionFastRotation (state);
 
 Set the Fast Rotation option status.
+***
+
+# Introduced in 3.0.0.0
+
+# int Orion.ClientOptionGet('name');
+Get the value of the client option.
+
+A list of available options is given below.
+
+Result: The value of the client option.
+
+***
+
+# void Orion.ClientOptionSet('name', value);
+
+Set the value of the client option.
+
+A list of available options is given below.
+
+
+***
+
+List of available client option names:
+
+- 'Sound'
+
+- 'SoundVolume'
+
+- 'Music'
+
+- 'MusicVolume'
+
+- 'FootstepsSound'
+
+- 'CombatMusic'
+
+- 'BackgroundSound'
+
+- 'DisableBardMusic'
+
+- 'DisableCraftingSounds'
+
+- 'DisableSpiritSpeakSounds'
+
+- 'DisablePackSounds'
+
+- 'DisableVariousAnimalSounds'
+
+- 'DisableVariousMonsterSounds'
+
+- 'ClientFPS'
+
+- 'UseScaling'
+
+- 'RemoveTextWithBlending'
+
+- 'DrawStatusState'
+
+- 'DrawStumps'
+
+- 'MarkingCaves'
+
+- 'NoAnimateFields'
+
+- 'NoVegetation'
+
+- 'HiddenCharactersRenderMode'
+
+- 'HiddenAlpha'
+
+- 'UseHiddenModeOnlyForSelf'
+
+- 'TransparentSpellIcons'
+
+- 'SpellIconAlpha'
+
+- 'OldStyleStatusbar'
+
+- 'OriginalPartyStatusbar'
+
+- 'ApplyStateColorOnCharacters'
+
+- 'ChangeFieldsGraphic'
+
+- 'PaperdollSlots'
+
+- 'DrawStatusConditionState'
+
+- 'DrawStatusConditionValue'
+
+- 'RemoveStatusbarsWithoutObjects'
+
+- 'ShowDefaultConsoleEntryMode'
+
+- 'DrawAuraState'
+
+- 'DrawAuraWithCtrlPressed'
+
+- 'ScreenshotFormat'
+
+- 'ScaleImagesInPaperdollSlots'
+
+- 'RemoveOrCreateObjectsWithBlending'
+
+- 'DrawHelmetsOnShroud'
+
+- 'NoDrawRoofs'
+
+- 'HighlightTargetByType'
+
+- 'AutoDisplayWorldMap'
+
+- 'UseToolTips'
+
+- 'ToolTipsTextColor'
+
+- 'ToolTipsTextFont'
+
+- 'ToolTipsDelay'
+
+- 'ChatColorInputText'
+
+- 'ChatColorMenuOption'
+
+- 'ChatColorPlayerInMemberList'
+
+- 'ChatColorText'
+
+- 'ChatColorPlayerNameWithout'
+
+- 'ChatColorMuted'
+
+- 'ChatColorChannelModeratorName'
+
+- 'ChatColorChannelModeratorText'
+
+- 'ChatColorMyName'
+
+- 'ChatColorMyText'
+
+- 'ChatColorSystemMessage'
+
+- 'ChatFont'
+
+- 'ChatColorBGOutputText'
+
+- 'ChatColorBGInputText'
+
+- 'ChatColorBGUserList'
+
+- 'ChatColorBGConfList'
+
+- 'ChatColorBGCommandList'
+
+- 'EnablePathfind'
+
+- 'HoldTabForCombat'
+
+- 'OffsetInterfaceWindows'
+
+- 'AutoArrange'
+
+- 'AlwaysRun'
+
+- 'DisableMenubar'
+
+- 'GrayOutOfRangeObjects'
+
+- 'DisableNewTargetSystem'
+
+- 'ItemPropertiesMode'
+
+- 'ItemPropertiesIcon'
+
+- 'ObjectHandles'
+
+- 'ReduceFPSUnactiveWindow'
+
+- 'HoldShiftForContextMenus'
+
+- 'HoldShiftForEnablePathfind'
+
+- 'ContainerDefaultX'
+
+- 'ContainerDefaultY'
+
+- 'GameWindowWidth'
+
+- 'GameWindowHeight'
+
+- 'SpeechDelay'
+
+- 'ScaleSpeechDelay'
+
+- 'SpeechColor'
+
+- 'EmoteColor'
+
+- 'PartyMessageColor'
+
+- 'GuildMessageColor'
+
+- 'AllianceMessageColor'
+
+- 'ChatChannelMessageColor'
+
+- 'IgnoreGuildMessage'
+
+- 'IgnoreAllianceMessage'
+
+- 'DarkNights'
+
+- 'ColoredLighting'
+
+- 'StandartCharactersAnimationDelay'
+
+- 'StandartItemsAnimationDelay'
+
+- 'LockResizingGameWindow'
+
+- 'LockGumpsMoving'
+
+- 'InnocentColor'
+
+- 'FriendlyColor'
+
+- 'SomeoneColor'
+
+- 'CriminalColor'
+
+- 'EnemyColor'
+
+- 'MurdererColor'
+
+- 'CriminalActionsQuery'
+
+- 'BlockWarOnPets'
+
+- 'BlockWarOnParty'
+
+- 'BlockWarOnFriendly'
+
+- 'ShowIncomingNames'
+
+- 'UseEnglishItemNames'
+
+- 'UseCircleTrans'
+
+- 'StatReport'
+
+- 'ConsoleNeedEnter'
+
+- 'CircleTransRadius'
+
+- 'SkillReport'
+
+- 'SpeechFont'
+
+- 'FlyingAnimation'
+
+- 'EnableLargeBankAndVaultGumps'
+
+- 'BlockDismountInWarMode'
+
+- 'OpenNewCorpsesInRangeDuringCombat'
+
+- 'GameWindowX'
+
+- 'GameWindowY'
+
+- 'Zoomed'
+
+- 'RealX'
+
+- 'RealY'
+
+- 'RealWidth'
+
+- 'RealHeight'
+
+- 'ToggleBufficonWindow'
+
+- 'DeveloperMode'
+
+- 'CharacterBackpackStyle'
+
+- 'CheckPing'
+
+- 'PingTimer'
+
+- 'CancelNewTargetSystemOnShiftEsc'
+
+- 'DrawStatusForHumanoids'
+
+- 'UseLightCircleTrans'
+
+- 'MergeSameSystemMessages'
+
+- 'AnimatedStatusbar'
+
+- 'DontFixItemsPositionInContainers'
+
+- 'DoubleClickForLootFromCorpses'
+
+- 'DontTurnToCombiant'
+
+- 'CastSpellsByOneClick'
+
+- 'ShopGumpHeight'
+
+- 'ObjectHandlesDisplayMode'
+
+- 'ObjectHandlesAlwaysDisplay'
+
+- 'MenuGumpWidth'
+
+- 'SallosStyleStatusbar'
+
+- 'NoSendTargetToInvalidStatusbars'
+
+- 'CurrentGlobalChatChannel'
+
+- 'ContactWidthGumpsOnlyIfCtrlPressed'
+
+- 'ContactWidthGumpsOnlyIfMouseInGameWindow'
+
+- 'ShowCounterGump'
+
+- 'EnableLegibleJournal'
+
+- 'BlockRunWhileHidden'
+
+- 'ShowTargetRange'
+
+- 'ScaleContainersGump'
+
+- 'ScaleContainersGumpValue'
+
+- 'GriddedContainers'
+
+- 'GriddedContainersBackpack'
+
+- 'GriddedContainersCorpses'
+
+- 'GriddedContainersAll'
+
+- 'GriddedContainerWidth'
+
+- 'GriddedContainerHeight'
+
+- 'ConvertAsciiToUnicodeForJournal'
+
+- 'JournalFont'
