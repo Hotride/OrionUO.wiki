@@ -34,4 +34,4 @@ Elements of the header can be changed in the text, using the attributes:
 
 For instance:
 
-Output to the header (when Colored graphical is on) "Armor: 'picture' 'value'".
+Armor: {ar id=0x0123} - outputs to the header (when Colored graphical is on) "Armor: <picture><value>".
