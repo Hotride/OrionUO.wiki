@@ -22,36 +22,36 @@ Result: A new object of type FindItemPropertyObject.
 
 ***
 
-- String prop.Name();
+# String prop.Name();
 
 Результат: Property name
 
 ***
 
-- int prop.MinValue();
+# int prop.MinValue();
 
 Результат: The minimum value to search.
 
 ***
 
-- int prop.MaxValue();
+# int prop.MaxValue();
 
 Результат: The maximum value to search.
 
 ***
 
-- void prop.SetName('name');
+# void prop.SetName('name');
 
 Set property name.
 
 ***
 
-- void prop.SetMinValue(value);
+# void prop.SetMinValue(value);
 
 Change the minimum value of a property to value.
 
 ***
 
-- void prop.SetMaxValue(value);
+# void prop.SetMaxValue(value);
 
 Change the maximum value of a property to value.
