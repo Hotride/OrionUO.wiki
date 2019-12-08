@@ -22,37 +22,37 @@ Result: A new object of type ShopListItemObject.
 
 ***
 
-- String shopItem.Graphic();
+# String shopItem.Graphic();
 
 Result: Image ID.
 
 ***
 
-- String shopItem.Color();
+# String shopItem.Color();
 
 Result: Color.
 
 ***
 
-- String shopItem.Name();
+# String shopItem.Name();
 
 Result: The name to search.
 
 ***
 
-- int shopItem.Count();
+# int shopItem.Count();
 
 Result: The number of items to buy/sell.
 
 ***
 
-- int shopItem.Price();
+# int shopItem.Price();
 
 Result: The maximum cost of one item for purchase/sale.
 
 ***
 
-- String shopItem.Comment();
+# String shopItem.Comment();
 
 Result: Comment on the object.
 
@@ -74,7 +74,7 @@ If '0xFFFF' or 'any' is specified, this field is ignored.
 
 ***
 
-- void shopItem.SetName('value');
+# void shopItem.SetName('value');
 
 Change the name to value.
 
@@ -82,7 +82,7 @@ If an empty field is specified, this field is ignored.
 
 ***
 
-- void shopItem.SetCount(value);
+# void shopItem.SetCount(value);
 
 Change the number of items to buy/sell to value.
 
@@ -90,7 +90,7 @@ If 0 is specified, this field is ignored.
 
 ***
 
-- void shopItem.SetPrice(value);
+# void shopItem.SetPrice(value);
 
 Change the maximum cost of one item for buy/sale to value (only for the organizer in restock mode).
 
@@ -98,6 +98,6 @@ If 0 is specified, this field is ignored.
 
 ***
 
-- void shopItem.SetComment('value');
+# void shopItem.SetComment('value');
 
 Change item comment to value.
