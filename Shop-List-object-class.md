@@ -14,7 +14,7 @@ Command format:
 
 ***
 
-- String shopList.Name();
+# String shopList.Name();
 
 Result: The name of the shop list.
 
@@ -26,7 +26,7 @@ Result: A list of store items, objects of type ShopListItemObject.
 
 ***
 
-- void shopList.SetName('value');
+# void shopList.SetName('value');
 
 Change the name of the store list to value.
 
