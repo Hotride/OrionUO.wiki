@@ -22,25 +22,25 @@ Result: A new object of type IgnoreListItemObject.
 
 ***
 
-- String ignoreItem.Graphic();
+# String ignoreItem.Graphic();
 
 Result: Image ID to ignore when searching.
 
 ***
 
-- String ignoreItem.Color();
+# String ignoreItem.Color();
 
 Result: Color to ignore when searching.
 
 ***
 
-- String ignoreItem.Serial();
+# String ignoreItem.Serial();
 
 Result: The serial of the item to ignore when searching.
 
 ***
 
-- String ignoreItem.Comment();
+# String ignoreItem.Comment();
 
 Result: Comment on the object.
 
@@ -70,6 +70,6 @@ If an empty field or '0' is specified, this field is ignored.
 
 ***
 
-- void ignoreItem.SetComment('value');
+# void ignoreItem.SetComment('value');
 
 Change item comment to value.
