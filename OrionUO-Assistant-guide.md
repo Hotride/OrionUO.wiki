@@ -1,4 +1,8 @@
-###OrionUO Assistant guide
+### OrionUO Assistant guide
+
+***
+
+[Orion Assist scripting module commands](https://github.com/Hotride/OrionUO/wiki/Orion-Assist-scripting-module-commands)
 
 ***
 
@@ -36,8 +40,6 @@
 
 ***
 
-# Introduced in 2.0.8.0
-
 [Filters -> Speech tab](https://github.com/Hotride/OrionUO/wiki/Filters---Speech-tab)
 
 [Filters -> Replaces tab](https://github.com/Hotride/OrionUO/wiki/Filters---Replaces-tab)
@@ -51,9 +53,5 @@
 [Shop Progress Bar Dialog](https://github.com/Hotride/OrionUO/wiki/Shop-Progress-Bar-Dialog)
 
 [Ship Control Dialog](https://github.com/Hotride/OrionUO/wiki/Ship-Control-Dialog)
-
-***
-
-[Orion Assist scripting module commands](https://github.com/Hotride/OrionUO/wiki/Orion-Assist-scripting-module-commands)
 
 ***
