@@ -14,7 +14,7 @@ Command format:
 
 ***
 
-- String findList.Name();
+# String findList.Name();
 
 Result: The name of the search list.
 
@@ -26,7 +26,7 @@ Result: A list of items to search for, objects of type FindListItemObject.
 
 ***
 
-- void findList.SetName('value');
+# void findList.SetName('value');
 
 Change the name of the search list to value.
 
