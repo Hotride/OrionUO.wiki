@@ -1,16 +1,26 @@
 Command format:
 
-**NameSpace**.**name**(_**requiredParameters**_, [_optionalParameters=defaultValue_]);
+**ReturnType** **NameSpace**.**name**(_**requiredParameters**_, [_optionalParameters=defaultValue_]);
+
+- ReturnType - the return value of the function (void - the function returns nothing);
+
+- NameSpace - the scope of the function;
+
+- name - the name of the function;
+
+- requiredParameters - required parameters;
+
+- optionalParameters - optional parameters, the default value is indicated after the = sign
 
 ***
 
-- void Orion.ShowJournal([linesCount=maxLines]);
+# void Orion.ShowJournal([linesCount=maxLines]);
 
 Display the journal content in a text box, linesCount - the number of output lines.
 
 ***
 
-- void Orion.ClearJournal(['pattern'], ['flags'], ['serial'=0], ['color'=0xFFFF]);
+# void Orion.ClearJournal(['pattern'], ['flags'], ['serial'=0], ['color'=0xFFFF]);
 
 Clear the journal.
 
@@ -18,13 +28,13 @@ Without parameters - clears the whole journal of the assistant; Otherwise it wor
 
 ***
 
-- void Orion.JournalIgnoreCase([state=false]);
+# void Orion.JournalIgnoreCase([state=false]);
 
 Enable / disable ignoring the register for searching text in the journal.
 
 ***
 
-- JournalMessage Orion.InJournal('pattern', ['flags'], ['serial'=0], ['color'=0xFFFF], [startTime=0, endTime=0]);
+# JournalMessage Orion.InJournal('pattern', ['flags'], ['serial'=0], ['color'=0xFFFF], [startTime=0, endTime=0]);
 
 Search for data in the journal.
 
@@ -44,7 +54,7 @@ Result: object of the type JournalMessage or null if nothing was found.
 
 ***
 
-- JournalMessage Orion.WaitJournal('pattern', startTime, endTime, [flags], ['serial'=0], ['color'=0xFFFF]);
+# JournalMessage Orion.WaitJournal('pattern', startTime, endTime, [flags], ['serial'=0], ['color'=0xFFFF]);
 
 Waiting for the appearance of data in the journal.
 
@@ -66,7 +76,7 @@ Result: object of the type JournalMessage or null if nothing was found.
 
 # Introduced in 2.0.7.0
 
-- JournalMessage Orion.LastJournalMessage();
+# JournalMessage Orion.LastJournalMessage();
 
 Retrieve last message from Orion Assistant journal.
 
@@ -76,12 +86,12 @@ Result: object of the type JournalMessage or null if nothing was found.
 
 # Introduced in 2.0.8.0
 
-- int Orion.JournalCount();
+# int Orion.JournalCount();
 
 Returns: Amount of messages in journal.
 
 ***
 
-- JournalMessage Orion.JournalLine(index);
+# JournalMessage Orion.JournalLine(index);
 
 Returns JournalMessage by index or null of index wasn't found.
