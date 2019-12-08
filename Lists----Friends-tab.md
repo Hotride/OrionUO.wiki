@@ -17,3 +17,5 @@ Friends list for use in various systems and scripts.
 6) Serial - Serial of the "friend" character in the format 0x00000000.
 
 7) Serial from target - to specify the object by using a target in the client from which you want to read the information about the serial.
+
+8) Feel party members as friends - Automatically consider group members friends.
