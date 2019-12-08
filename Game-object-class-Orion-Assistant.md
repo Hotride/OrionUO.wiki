@@ -286,3 +286,9 @@ Returns characters title ( displayed in paperdoll ).
 # bool obj.InLOS();
 
 Result: true if the object is in direct line of sight.
+
+***
+
+# int obj.Distance();
+
+Result: The distance from the player to the object.
