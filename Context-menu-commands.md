@@ -43,3 +43,11 @@ Cancel all context menu hooks.
 Awaits context menu for 'delay' amount of time in ms.
 
 Returns true is context menu was received during this period.
+
+***
+
+# Introduced in 3.0.0.0
+
+- void Orion.InfoContextMenu();
+
+Information about the latest context menu.
