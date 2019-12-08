@@ -772,6 +772,8 @@
 
 [obj.Direction()](https://github.com/Hotride/OrionUO/wiki/Player-character-class-Orion-Assistant/#int-objDirection)
 
+[obj.Distance()](https://github.com/Hotride/OrionUO/wiki/Game-object-class-Orion-Assistant/#int-objDistance)
+
 [obj.EnergyResistance()](https://github.com/Hotride/OrionUO/wiki/Player-character-class-Orion-Assistant/#int-objEnergyResistance)
 
 [obj.EquipLayer()](https://github.com/Hotride/OrionUO/wiki/Game-object-class-Orion-Assistant/#int-objEquipLayer)
