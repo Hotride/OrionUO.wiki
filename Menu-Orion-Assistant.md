@@ -1,10 +1,20 @@
 Command format:
 
-**NameSpace**.**name**(_**requiredParameters**_, [_optionalParameters=defaultValue_]);
+**ReturnType** **NameSpace**.**name**(_**requiredParameters**_, [_optionalParameters=defaultValue_]);
+
+- ReturnType - the return value of the function (void - the function returns nothing);
+
+- NameSpace - the scope of the function;
+
+- name - the name of the function;
+
+- requiredParameters - required parameters;
+
+- optionalParameters - optional parameters, the default value is indicated after the = sign
 
 ***
 
-- void Orion.InfoMenu();
+# void Orion.InfoMenu();
 
 Display information about the content of the last menu in the journal that came from the server.
 
@@ -12,7 +22,7 @@ Display information about the content of the last menu in the journal that came 
 
 ***
 
-- void Orion.WaitMenu('prompt', 'choice');
+# void Orion.WaitMenu('prompt', 'choice');
 
 Waiting for the menu with the title 'prompt' to select object 'choice'.
 
@@ -20,13 +30,13 @@ Waiting for the menu with the title 'prompt' to select object 'choice'.
 
 ***
 
-- void Orion.CancelWaitMenu();
+# void Orion.CancelWaitMenu();
 
 Cancel the menu waiting.
 
 ***
 
-- int Orion.MenuCount();
+# int Orion.MenuCount();
 
 Information about the number of open menus.
 
@@ -34,7 +44,7 @@ Result: the amount of open menus.
 
 ***
 
-- MenuObject Orion.GetMenu('nameOrIndex');
+# MenuObject Orion.GetMenu('nameOrIndex');
 
 Get the menu object by name/index.
 
@@ -42,13 +52,13 @@ Result: the object of type MenuObject or null if the menu with the specified nam
 
 ***
 
-- void Orion.SelectMenu('name', 'itemName');
+# void Orion.SelectMenu('name', 'itemName');
 
 Make a choice in the client's open menu - 'name' of the item that named itemName.
 
 ***
 
-- void Orion.CloseMenu('name');
+# void Orion.CloseMenu('name');
 
 Close the open menu 'name' in the client.
 
@@ -56,7 +66,7 @@ Close the open menu 'name' in the client.
 
 # Introduced in 2.0.15.0
 
-- bool Orion.WaitForMenu([delay=1000]);
+# bool Orion.WaitForMenu([delay=1000]);
 
 Awaits ( blocks execution ) for a menu for a given 'delay' of time in ms.
 
