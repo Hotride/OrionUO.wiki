@@ -38,8 +38,6 @@
 
 [Skills tab](https://github.com/Hotride/OrionUO/wiki/Skills-tab)
 
-***
-
 [Filters -> Speech tab](https://github.com/Hotride/OrionUO/wiki/Filters---Speech-tab)
 
 [Filters -> Replaces tab](https://github.com/Hotride/OrionUO/wiki/Filters---Replaces-tab)
