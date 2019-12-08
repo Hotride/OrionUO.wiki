@@ -14,7 +14,7 @@ Command format:
 
 ***
 
-- int Abyss.Count('abilityType', [graphic='0x1515|0x1F03'], [container='self'], [recurse=true]);
+# int Abyss.Count('abilityType', [graphic='0x1515|0x1F03'], [container='self'], [recurse=true]);
 
 Get the total number of charges for the specified ability.
 
@@ -30,7 +30,7 @@ Result: The total number of charges found.
 
 ***
 
-- ObjectList Abyss.Find('abilityType', [graphic='0x1515|0x1F03'], [container='self'], [recurse=true]);
+# ObjectList Abyss.Find('abilityType', [graphic='0x1515|0x1F03'], [container='self'], [recurse=true]);
 
 Find all items that have charges of the specified type.
 
@@ -46,7 +46,7 @@ Result: A list of items found (a list of objects of type GameObject).
 
 ***
 
-- bool Abyss.Use('abilityType', [graphic='0x1515|0x1F03'], [container='self'], [recurse=true]);
+# bool Abyss.Use('abilityType', [graphic='0x1515|0x1F03'], [container='self'], [recurse=true]);
 
 Use an item with the specified type of ability, if any.
 
