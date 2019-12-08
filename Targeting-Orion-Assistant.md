@@ -1,6 +1,16 @@
-Comand Format:
+Command format:
 
-**NameSpace**.**name**(_**requiredParameters**_, [_optionalParameters=defaultValue_]);
+**ReturnType** **NameSpace**.**name**(_**requiredParameters**_, [_optionalParameters=defaultValue_]);
+
+- ReturnType - the return value of the function (void - the function returns nothing);
+
+- NameSpace - the scope of the function;
+
+- name - the name of the function;
+
+- requiredParameters - required parameters;
+
+- optionalParameters - optional parameters, the default value is indicated after the = sign
 
 ***
 
@@ -18,7 +28,7 @@ graphicOrFlags - searching filter:
 
 ***
 
-- bool Orion.HaveTarget();
+# bool Orion.HaveTarget();
 
 Have a target.
 
@@ -26,13 +36,13 @@ Resul: true if target is on.
 
 ***
 
-- void Orion.WaitTargetObject('serial');
+# void Orion.WaitTargetObject('serial');
 
 Set the target trap for object(s) serial.
 
 ***
 
-- void Orion.WaitTargetType('graphic', ['color'=0xFFFF], ['container'=self], ['flags'], [recurse=true]);
+# void Orion.WaitTargetType('graphic', ['color'=0xFFFF], ['container'=self], ['flags'], [recurse=true]);
 
 Set the target trap for object, found by searching container.
 
@@ -48,7 +58,7 @@ Set the target trap for object, found by searching container.
 
 ***
 
-- void Orion.WaitTargetGround('graphic', ['color'=0xFFFF], ['distance'=searchObjectsDistance], ['flags']);
+# void Orion.WaitTargetGround('graphic', ['color'=0xFFFF], ['distance'=searchObjectsDistance], ['flags']);
 
 Set the target trap for object found by search on the ground.
 
@@ -62,7 +72,7 @@ Set the target trap for object found by search on the ground.
 
 ***
 
-- void Orion.WaitTargetTypeList('findListName', ['container'=self], ['flags'], [recurse=true]);
+# void Orion.WaitTargetTypeList('findListName', ['container'=self], ['flags'], [recurse=true]);
 
 Set the target trap for object, found by searching container.
 
@@ -76,7 +86,7 @@ Set the target trap for object, found by searching container.
 
 ***
 
-- void Orion.WaitTargetGroundList('findListName', ['distance'=searchObjectsDistance], ['flags']);
+# void Orion.WaitTargetGroundList('findListName', ['distance'=searchObjectsDistance], ['flags']);
 
 Set the target trap for object found by searching the ground.
 
@@ -88,7 +98,7 @@ Set the target trap for object found by searching the ground.
 
 ***
 
-- void Orion.WaitTargetTile('graphic', [x, y, z]);
+# void Orion.WaitTargetTile('graphic', [x, y, z]);
 
 Set the target trap on the ground.
 
@@ -102,7 +112,7 @@ z - World Z coordinate
 
 ***
 
-- void Orion.WaitTargetTileRelative('graphic', [x, y, z]);
+# void Orion.WaitTargetTileRelative('graphic', [x, y, z]);
 
 Set the target trap on the ground, against Character.
 
@@ -116,19 +126,19 @@ z - Z coordinate bias in the world
 
 ***
 
-- void Orion.CancelWaitTarget();
+# void Orion.CancelWaitTarget();
 
 Cancel of the current wait of the target.
 
 ***
 
-- void Orion.TargetObject('serial');
+# void Orion.TargetObject('serial');
 
 Point the target on a serial object.
 
 ***
 
-- void Orion.TargetType('graphic', ['color'=0xFFFF], ['container'=self], ['flags'], [recurse=true]);
+# void Orion.TargetType('graphic', ['color'=0xFFFF], ['container'=self], ['flags'], [recurse=true]);
 
 Point the target on the object found by searching container.
 
@@ -144,7 +154,7 @@ Point the target on the object found by searching container.
 
 ***
 
-- void Orion.TargetGround('graphic', ['color'=0xFFFF], ['distance'=searchObjectsDistance], ['flags']);
+# void Orion.TargetGround('graphic', ['color'=0xFFFF], ['distance'=searchObjectsDistance], ['flags']);
 
 Point the target on the object found by searching the ground.
 
@@ -158,7 +168,7 @@ Point the target on the object found by searching the ground.
 
 ***
 
-- void Orion.TargetTypeList('findListName', ['container'=self], ['flags'], [recurse=true]);
+# void Orion.TargetTypeList('findListName', ['container'=self], ['flags'], [recurse=true]);
 
 Point the target on the object found by serching container.
 
@@ -172,7 +182,7 @@ Point the target on the object found by serching container.
 
 ***
 
-- void Orion.TargetGroundList('findListName', ['distance'=searchObjectsDistance], ['flags']);
+# void Orion.TargetGroundList('findListName', ['distance'=searchObjectsDistance], ['flags']);
 
 Point the target on the object found by searching the ground.
 
@@ -184,7 +194,7 @@ Point the target on the object found by searching the ground.
 
 ***
 
-- void Orion.TargetTile('graphic', [x, y, z]);
+# void Orion.TargetTile('graphic', [x, y, z]);
 
 Point target on a ground.
 
@@ -198,7 +208,7 @@ z - World Z coordinate
 
 ***
 
-- void Orion.TargetTileRelative('graphic', [x, y, z]);
+# void Orion.TargetTileRelative('graphic', [x, y, z]);
 
 Point target on a ground against Character.
 
@@ -214,7 +224,7 @@ z - Z coordinate bias in the world
 
 # Introduced in 2.0.7.0
 
-- bool Orion.ValidateTargetTile('graphicOrFlags', x, y);
+# bool Orion.ValidateTargetTile('graphicOrFlags', x, y);
 
 This function checks if targeted tile is valid for targeting.
 
@@ -228,7 +238,7 @@ Returns true if tile is valid for targeting.
 
 ***
 
-- bool Orion.ValidateTargetTileRelative('graphicOrFlags', x, y);
+# bool Orion.ValidateTargetTileRelative('graphicOrFlags', x, y);
 
 This function checks if targeted tile( relative to character position on the map ) is valid for targeting.
 
@@ -252,7 +262,7 @@ Cancels current target ( if present in client ).
 
 # Introduced in 2.0.15.0
 
-- bool Orion.WaitForTarget([delay=1000]);
+# bool Orion.WaitForTarget([delay=1000]);
 
 Awaits ( blocks execution ) for a target for 'delay' amount of time.
 
@@ -260,8 +270,20 @@ If client had a target already, immediately returns true.
 
 ***
 
-- int Orion.GetTargetType();
+# int Orion.GetTargetType();
 
 Get type of target.
 
 Returns: 0 if there's no target, 1 - neutral, 2 - harmful, 3 - helpful.
+
+***
+
+# Introduced in 3.0.0.0
+
+# bool Orion.WaitWhileTargeting([delay='60000']);
+
+Waiting while there is a sight in the client.
+
+If the client does not have a sight, it will immediately return true;
+
+Result: true if there have no target.
