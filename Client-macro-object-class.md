@@ -1,10 +1,20 @@
 Command format:
 
-NameSpace.name(requiredParameters, [optionalParameters=defaultValue]);
+**ReturnType** **NameSpace**.**name**(_**requiredParameters**_, [_optionalParameters=defaultValue_]);
+
+- ReturnType - the return value of the function (void - the function returns nothing);
+
+- NameSpace - the scope of the function;
+
+- name - the name of the function;
+
+- requiredParameters - required parameters;
+
+- optionalParameters - optional parameters, the default value is indicated after the = sign
 
 ***
 
-- MacroObject Orion.CreateClientMacro('action', ['subAction']);
+# MacroObject Orion.CreateClientMacro('action', ['subAction']);
 
 Creates a MacroObject instance with gives action and possible subactions.
 
@@ -19,13 +29,13 @@ Orion.CreateClientMacro('BandageSelf').Play(false, 1000);
 ```
 ***
 
-- void macro.AddAction('action', ['subAction']);
+# void macro.AddAction('action', ['subAction']);
 
 Add action entry to macros.
 
 ***
 
-- void macro.Play([waitWhileMacroPlaying=false], [delay=100500]);
+# void macro.Play([waitWhileMacroPlaying=false], [delay=100500]);
 
 Play macro in client.
 
