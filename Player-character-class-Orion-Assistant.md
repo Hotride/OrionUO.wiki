@@ -1,376 +1,386 @@
 Command format:
 
-**NameSpace**.**name**(_**requiredParameters**_, [_optionalParameters=defaultValue_]);
+**ReturnType** **NameSpace**.**name**(_**requiredParameters**_, [_optionalParameters=defaultValue_]);
+
+- ReturnType - the return value of the function (void - the function returns nothing);
+
+- NameSpace - the scope of the function;
+
+- name - the name of the function;
+
+- requiredParameters - required parameters;
+
+- optionalParameters - optional parameters, the default value is indicated after the = sign
 
 ***
 
-- String obj.Serial();
+# String obj.Serial();
 
 Result: Serial number of an Object.
 
 ***
 
-- String obj.Graphic();
+# String obj.Graphic();
 
 Result: Type of an Object (Picture ID).
 
 ***
 
-- String obj.Color();
+# String obj.Color();
 
 Result: Color of an Object.
 
 ***
 
-- int obj.X();
+# int obj.X();
 
 Result: X object coordinates in the world.
 
 ***
 
-- int obj.Y();
+# int obj.Y();
 
 Result: Y object coordinates in the world.
 
 ***
 
-- int obj.Z();
+# int obj.Z();
 
 Result: Z object coordinates in the world.
 
 ***
 
-- String obj.Container();
+# String obj.Container();
 
 Result: Serial number of an Main(parent)-Object. 0xFFFFFFFF if object is located in world.
 
 ***
 
-- int obj.Map();
+# int obj.Map();
 
 Result: World map objects index.
 
 ***
 
-- int obj.Count();
+# int obj.Count();
 
 Result: Quantity.
 
 ***
 
-- int obj.Flags();
+# int obj.Flags();
 
 Result: Object flags.
 
 ***
 
-- String obj.Name();
+# String obj.Name();
 
 Result: Name of an Objext (empty for items, until click on object).
 
 ***
 
-- bool obj.Mobile();
+# bool obj.Mobile();
 
 Result: true is object is alive.
 
 ***
 
-- bool obj.Ignored();
+# bool obj.Ignored();
 
 Result: true - if object is marked as ignored.
 
 ***
 
-- bool obj.Frozen();
+# bool obj.Frozen();
 
 Result: true - if object is frozen.
 
 ***
 
-- bool obj.Poisoned();
+# bool obj.Poisoned();
 
 Result: true - if object is poisoned.
 
 ***
 
-- bool obj.Paralyzed();
+# bool obj.Paralyzed();
 
 Result:true - if object is paralyzed.
 
 ***
 
-- bool obj.Flying();
+# bool obj.Flying();
 
 Result: true - if object is flying (gargoyle).
 
 ***
 
-- bool obj.YellowHits();
+# bool obj.YellowHits();
 
 Result: true - if object has yellow health bar.
 
 ***
 
-- bool obj.IgnoreCharacters();
+# bool obj.IgnoreCharacters();
 
 Result: true - if object is ignoring players while moving.
 
 ***
 
-- bool obj.Locked();
+# bool obj.Locked();
 
 Result: true - if object cant be moved or marked (items).
 
 ***
 
-- bool obj.WarMode();
+# bool obj.WarMode();
 
 Result: true - if object is in war mode
 
 ***
 
-- bool obj.Hidden();
+# bool obj.Hidden();
 
 Result: true - if object is invisible.
 
 ***
 
-- bool obj.IsHuman();
+# bool obj.IsHuman();
 
 Result: true - if object is attacking humanoid.
 
 ***
 
-- bool obj.IsPlayer();
+# bool obj.IsPlayer();
 
 Result: true - if object is current player.
 
 ***
 
-- bool obj.IsCorpse();
+# bool obj.IsCorpse();
 
 Result: true - if object is dead body.
 
 ***
 
-- int obj.Layer();
+# int obj.Layer();
 
 Result: Number of Layer - object is located in.
 
 ***
 
-- bool obj.IsMulti();
+# bool obj.IsMulti();
 
 Result: true - if object is - Multi.
 
 ***
 
-- int obj.EquipLayer();
+# int obj.EquipLayer();
 
 Result: Number of Layer - object is supposed to locate in.
 
 ***
 
-- int obj.Hits();
+# int obj.Hits();
 
 Result: Hit points amount of an Object.
 
 ***
 
-- int obj.MaxHits();
+# int obj.MaxHits();
 
 Result: Maximum hit points amount of an Object.
 
 ***
 
-- int obj.Mana();
+# int obj.Mana();
 
 Result: Mana amount of an Object.
 
 ***
 
-- int obj.MaxMana();
+# int obj.MaxMana();
 
 Result: Maximum mana amount of an Object.
 
 ***
 
-- int obj.Stam();
+# int obj.Stam();
 
 Result: Stamina amount of an Object.
 
 ***
 
-- int obj.MaxStam();
+# int obj.MaxStam();
 
 Result: Maximum stamina amount of an Object.
 
 ***
 
-- bool obj.Female();
+# bool obj.Female();
 
 Result: true - if object player is a female gender.
 
 ***
 
-- int obj.Race();
+# int obj.Race();
 
 Result: Race number of an Object.
 
 ***
 
-- int obj.Direction();
+# int obj.Direction();
 
 Result: Direction of an Object.
 
 ***
 
-- int obj.Notoriety();
+# int obj.Notoriety();
 
 Result: Wickedness of an Object.
 
 ***
 
-- bool obj.CanChangeName();
+# bool obj.CanChangeName();
 
 Result: true - if object can be renamed.
 
 ***
 
-- bool obj.Dead();
+# bool obj.Dead();
 
 Result: true - if object is dead.
 
 ***
 
-- int obj.Str();
+# int obj.Str();
 
 Result: Str value of an Object.
 
 ***
 
-- int obj.Int();
+# int obj.Int();
 
 Result: Int value of an Object.
 
 ***
 
-- int obj.Dex();
+# int obj.Dex();
 
 Result: Dex value of an Object.
 
 ***
 
-- int obj.LockStrState();
+# int obj.LockStrState();
 
 Result: The value perspective gaining Str of an Object.
 
 ***
 
-- int obj.LockIntState();
+# int obj.LockIntState();
 
 Result: The value perspective gaining Int of an Object.
 
 ***
 
-- int obj.LockDexState();
+# int obj.LockDexState();
 
 Result: The value perspective gaining Dex of an Object.
 
 ***
 
-- int obj.Weight();
+# int obj.Weight();
 
 Result: Weight value of an object.
 
 ***
 
-- int obj.MaxWeight();
+# int obj.MaxWeight();
 
 Result: Maximum weight value of an object.
 
 ***
 
-- int obj.Armor();
+# int obj.Armor();
 
 Result: Armor value of an Object.
 
 ***
 
-- int obj.Gold();
+# int obj.Gold();
 
 Result: Gold value of an Object.
 
 ***
 
-- int obj.StatsCap();
+# int obj.StatsCap();
 
 Result: Maximum Statcap value (str+int+dex) of an Object.
 
 ***
 
-- int obj.Followers();
+# int obj.Followers();
 
 Result: Creature quantity tamed to an Object.
 
 ***
 
-- int obj.MaxFollowers();
+# int obj.MaxFollowers();
 
 Result: Maximum creature quantity that can be dependent to an Object.
 
 ***
 
-- int obj.FireResistance();
+# int obj.FireResistance();
 
 Result: Fire defence value of an Object.
 
 ***
 
-- int obj.ColdResistance();
+# int obj.ColdResistance();
 
 Result: Cold defence value of an Object.
 
 ***
 
-- int obj.PoisonResistance();
+# int obj.PoisonResistance();
 
 Result: Poison defence value of an Object.
 
 ***
 
-- int obj.EnergyResistance();
+# int obj.EnergyResistance();
 
 Result: Energy defence value of an Object.
 
 ***
 
-- int obj.Luck();
+# int obj.Luck();
 
 Result: Luck value of an Object.
 
 ***
 
-- int obj.MinDamage();
+# int obj.MinDamage();
 
 Result: Minimal damage value of an Object.
 
 ***
 
-- int obj.MaxDamage();
+# int obj.MaxDamage();
 
 Result: Maximum damage value of an Object.
 
 ***
 
-- int obj.TithingPoints();
+# int obj.TithingPoints();
 
 Result: Skill point value of an Object.
 
 ***
 
-- int obj.StealthSteps();
+# int obj.StealthSteps();
 
 Result: Number of steps in Stealth of an Object.
 
@@ -378,7 +388,7 @@ Result: Number of steps in Stealth of an Object.
 
 # Introduced in 2.0.10.0
 
-- String obj.Properties();
+# String obj.Properties();
 
 Returns string with object properties ( if they were received by MegaCliloc packet from server )
 
@@ -386,18 +396,28 @@ Returns string with object properties ( if they were received by MegaCliloc pack
 
 # Introduced in 2.0.12.0
 
-- bool obj.ProfileReceived();
+# bool obj.ProfileReceived();
 
 Returns true if profile was received from server.
 
 ***
 
-- String obj.Profile();
+# String obj.Profile();
 
 Returns profile contents.
 
 ***
 
-- String obj.Title();
+# String obj.Title();
 
 Returns characters title ( displayed in paperdoll ).
+
+***
+
+# Introduced in 3.0.0.0
+
+# String Player.BankSerial();
+
+Get the serial number of the bank if it was open for the current session.
+
+Result: Bank serial or 0x00000000 if the bank was not open for the current session.
