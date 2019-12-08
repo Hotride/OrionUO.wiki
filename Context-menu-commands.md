@@ -1,16 +1,26 @@
 Command format:
 
-NameSpace.name(requiredParameters, [optionalParameters=defaultValue]);
+**ReturnType** **NameSpace**.**name**(_**requiredParameters**_, [_optionalParameters=defaultValue_]);
+
+- ReturnType - the return value of the function (void - the function returns nothing);
+
+- NameSpace - the scope of the function;
+
+- name - the name of the function;
+
+- requiredParameters - required parameters;
+
+- optionalParameters - optional parameters, the default value is indicated after the = sign
 
 ***
 
-- void Orion.RequestContextMenu('serial');
+# void Orion.RequestContextMenu('serial');
 
 Send a context menu request for given serial.
 
 ***
 
-- void Orion.WaitContextMenu('serial', index);
+# void Orion.WaitContextMenu('serial', index);
 
 Add context menu wait hook.
 
@@ -20,7 +30,7 @@ Add context menu wait hook.
 
 ***
 
-- void Orion.CancelContextMenu();
+# void Orion.CancelContextMenu();
 
 Cancel all context menu hooks.
 
@@ -28,7 +38,7 @@ Cancel all context menu hooks.
 
 # Introduced in 2.0.15.0
 
-- bool Orion.WaitForContextMenu([delay=1000]);
+# bool Orion.WaitForContextMenu([delay=1000]);
 
 Awaits context menu for 'delay' amount of time in ms.
 
