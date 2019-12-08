@@ -18,12 +18,13 @@
 
 8) Name - Item name, if empty, this item won't be considered.
 
-9) Comment
+9) Comment - Comment on the list item.
 
-10) Add shop item
+10) Add shop item - Add a new item with the entered characteristics in the list.
 
-11) Remove shop item
+11) Remove shop item - Remove the selected item from the list.
 
-12) Save changes
+12) Save changes - Save the current changes in the list.
 
-12) Exit
+12) Exit - Exit the list editing. If changes have been made to the list, the assistant will offer to save them before exiting.
+
