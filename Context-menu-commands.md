@@ -48,6 +48,26 @@ Returns true is context menu was received during this period.
 
 # Introduced in 3.0.0.0
 
-- void Orion.InfoContextMenu();
+# void Orion.InfoContextMenu();
 
 Information about the latest context menu.
+
+***
+
+# void Orion.WaitContextMenuID('serial', itemIndex);
+
+Add context menu wait hook.
+
+- serial - serial of context menu object. If serial equals 0, serial check will be ignored.
+
+- itemIndex - ID of the menu item (can be recognized by the InfoContextMenu function).
+
+***
+
+# void Orion.WaitContextMenuCliloc('serial', clilocID);
+
+Add context menu wait hook.
+
+- serial - serial of context menu object. If serial equals 0, serial check will be ignored.
+
+- clilocID - Cliloc index whose text is displayed in the menu (can be found by the InfoContextMenu function).
