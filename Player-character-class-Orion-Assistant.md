@@ -76,7 +76,7 @@ Result: Object flags.
 
 # String obj.Name();
 
-Result: Name of an Objext (empty for items, until click on object).
+Result: Name of an Objeсt (empty for items, until click on object).
 
 ***
 
@@ -426,5 +426,5 @@ Result: Bank serial or 0x00000000 if the bank was not open for the current sessi
 
 # String obj.FullName();
 
-Result: "Full" name of an Objext (empty for items, until click on object).
+Result: "Full" name of an Objeсt (empty for items, until click on object).
 
