@@ -114,7 +114,7 @@ z - World Z coordinate
 
 # void Orion.WaitTargetTileRelative('graphic', [x, y, z]);
 
-Set the target trap on the ground, against Character.
+Set the target trap on the ground, relative Character.
 
 graphic - type of the tile, might be lasttile
 
@@ -210,7 +210,7 @@ z - World Z coordinate
 
 # void Orion.TargetTileRelative('graphic', [x, y, z]);
 
-Point target on a ground against Character.
+Point target on a ground relative Character.
 
 graphic - type of the tile, might be lasttile
 
@@ -287,3 +287,93 @@ Waiting while there is a sight in the client.
 If the client does not have a sight, it will immediately return true;
 
 Result: true if there have no target.
+
+***
+
+# void Orion.AddWaitTargetObject('serial');
+
+Add target hook in to queue for object(s) serial.
+
+***
+
+# void Orion.AddWaitTargetType('graphic', ['color'=0xFFFF], ['container'=self], ['flags'], [recurse=true]);
+
+Add target hook in to queue for object, found by searching container.
+
+- - graphic - Type or type list for search. 0xFFFF ignored.
+
+- - color - Colour or Colour list for search. 0xFFFF ignored.
+
+- - container - Searched Container.
+
+- - flags - Flag Search Filters.
+
+- - recurse - Recursive Search in subcontainers.
+
+***
+
+# void Orion.AddWaitTargetGround('graphic', ['color'=0xFFFF], ['distance'=searchObjectsDistance], ['flags']);
+
+Add target hook in to queue for object found by search on the ground.
+
+- - graphic - Type or type list for search. 0xFFFF ignored.
+
+- - color - Colour or Colour list for search. 0xFFFF ignored.
+
+- - distance - Search Distance.
+
+- - flags - Flag Search Filters.
+
+***
+
+# void Orion.AddWaitTargetTypeList('findListName', ['container'=self], ['flags'], [recurse=true]);
+
+Add target hook in to queue for object, found by searching container.
+
+- - findListName - Search list name.
+
+- - container - Container being searched.
+
+- - flags - Flag Search Filters.
+
+- - recurse - Recursive Search in subcontainers.
+
+***
+
+# void Orion.AddWaitTargetGroundList('findListName', ['distance'=searchObjectsDistance], ['flags']);
+
+Add target hook in to queue for object found by searching the ground.
+
+- - findListName - Search list name.
+
+- - distance - Search Distance.
+
+- - flags - Flag Search Filters.
+
+***
+
+# void Orion.AddWaitTargetTile('graphic', [x, y, z]);
+
+Add target hook in to queue on the ground.
+
+graphic - type of the tile, might be lasttile
+
+x - World X coordinate
+
+y - World Y coordinate
+
+z - World Z coordinate
+
+***
+
+# void Orion.AddWaitTargetTileRelative('graphic', [x, y, z]);
+
+Add target hook in to queue on the ground, relative Character.
+
+graphic - type of the tile, might be lasttile
+
+x - X coordinate bias in the world
+
+y - Y coordinate bias in the world
+
+z - Z coordinate bias in the world
