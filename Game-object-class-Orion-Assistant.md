@@ -292,3 +292,9 @@ Result: true if the object is in direct line of sight.
 # int obj.Distance();
 
 Result: The distance from the player to the object.
+
+***
+
+# String obj.FullName();
+
+Result: "Full" name of an Object (empty for items, until click on object).
