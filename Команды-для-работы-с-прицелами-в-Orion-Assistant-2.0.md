@@ -291,3 +291,93 @@ graphicOrFlags - фильтры поиска:
 Если клиент не имеет прицела - немедленно вернет true;
 
 Результат: true если прицела нет.
+
+***
+
+# void Orion.AddWaitTargetObject('serial');
+
+Добавить в очередь ловушку прицела на объект(ы) serial.
+
+***
+
+# void Orion.AddWaitTargetType('graphicOrFlags', ['color'=0xFFFF], ['container'=self], ['flags'], [recurse=true]);
+
+Добавить в очередь ловушку прицела на объект, найденный поиском в контейнере.
+
+- - graphicOrFlags - Тип или список типов для поиска. 0xFFFF игнорируется.
+
+- - color - Цвет или список цветов для поиска. 0xFFFF игнорируется.
+
+- - container - Контейнер, в котором производится поиск.
+
+- - flags - Флаги фильтров поиска.
+
+- - recurse - Рекурсивный поиск по подконтейнерам.
+
+***
+
+# void Orion.AddWaitTargetGround('graphicOrFlags', ['color'=0xFFFF], ['distance'=searchObjectsDistance], ['flags']);
+
+Добавить в очередь ловушку прицела на объект, найденный поиском на земле.
+
+- - graphicOrFlags - Тип или список типов для поиска. 0xFFFF игнорируется.
+
+- - color - Цвет или список цветов для поиска. 0xFFFF игнорируется.
+
+- - distance - Дистанция поиска.
+
+- - flags - Флаги фильтров поиска.
+
+***
+
+# void Orion.AddWaitTargetTypeList('findListName', ['container'=self], ['flags'], [recurse=true]);
+
+Добавить в очередь ловушку прицела на объект, найденный поиском в контейнере.
+
+- - findListName - Название списка поиска.
+
+- - container - Контейнер, в котором производится поиск.
+
+- - flags - Флаги фильтров поиска.
+
+- - recurse - Рекурсивный поиск по подконтейнерам.
+
+***
+
+# void Orion.AddWaitTargetGroundList('findListName', ['distance'=searchObjectsDistance], ['flags']);
+
+Добавить в очередь ловушку прицела на объект, найденный поиском на земле.
+
+- - findListName - Название списка поиска.
+
+- - distance - Дистанция поиска.
+
+- - flags - Флаги фильтров поиска.
+
+***
+
+# void Orion.AddWaitTargetTile('graphicOrFlags', [x, y, z]);
+
+Добавить в очередь ловушку прицела на землю.
+
+- - graphicOrFlags - Тип тайла, может быть lasttile
+
+- - x - Координата X в мире
+
+- - y - Координата Y в мире
+
+- - z - Координата Z в мире
+
+***
+
+# void Orion.AddWaitTargetTileRelative('graphicOrFlags', [x, y, z]);
+
+Добавить в очередь ловушку прицела на землю, относительно персонажа.
+
+- - graphicOrFlags - Тип тайла, может быть lasttile
+
+- - x - Смещение координаты X в мире
+
+- - y - Смещение координаты Y в мире
+
+- - z - Смещение координаты Z в мире
