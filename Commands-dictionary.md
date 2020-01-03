@@ -1,4 +1,4 @@
-# All commands in alphabetical order for Orion Assistant 3.0.0.0
+# ??? ??????? ? ?????????? ??????? ??? Orion Assistant 3.0.0.0
 
 ***
 
@@ -29,6 +29,20 @@
 [Orion.AddObject('objectName', ['objectValue'=targetRequest])](https://github.com/Hotride/OrionUO/wiki/Collections-Orion-Assistant/#void-OrionAddObjectobjectName-objectValuetargetRequest)
 
 [Orion.AddType('typeName', ['typeValue'=targetRequest])](https://github.com/Hotride/OrionUO/wiki/Collections-Orion-Assistant/#void-OrionAddTypetypeName-typeValuetargetRequest)
+
+[Orion.AddWaitTargetGround('graphic', ['color'=0xFFFF], ['distance'=searchObjectsDistance], ['flags'])](https://github.com/Hotride/OrionUO/wiki/Targeting-Orion-Assistant/#void-OrionAddWaitTargetGroundgraphic-color0xFFFF-distancesearchObjectsDistance-flags)
+
+[Orion.AddWaitTargetGroundList('findListName', ['distance'=searchObjectsDistance], ['flags'])](https://github.com/Hotride/OrionUO/wiki/Targeting-Orion-Assistant/#void-OrionAddWaitTargetGroundListfindListName-distancesearchObjectsDistance-flags)
+
+[Orion.AddWaitTargetObject('serial')](https://github.com/Hotride/OrionUO/wiki/Targeting-Orion-Assistant/#void-OrionAddWaitTargetObjectserial)
+
+[Orion.AddWaitTargetTile('graphic', [x, y, z])](https://github.com/Hotride/OrionUO/wiki/Targeting-Orion-Assistant/#void-OrionAddWaitTargetTilegraphic-x-y-z)
+
+[Orion.AddWaitTargetTileRelative('graphic', [x, y, z])](https://github.com/Hotride/OrionUO/wiki/Targeting-Orion-Assistant/#void-OrionAddWaitTargetTileRelativegraphic-x-y-z)
+
+[Orion.AddWaitTargetType('graphic', ['color'=0xFFFF], ['container'=self], ['flags'], [recurse=true])](https://github.com/Hotride/OrionUO/wiki/Targeting-Orion-Assistant/#void-OrionAddWaitTargetTypegraphic-color0xFFFF-containerself-flags-recursetrue)
+
+[Orion.AddWaitTargetTypeList('findListName', ['container'=self], ['flags'], [recurse=true])](https://github.com/Hotride/OrionUO/wiki/Targeting-Orion-Assistant/#void-OrionAddWaitTargetTypeListfindListName-containerself-flags-recursetrue)
 
 [Orion.Arm('setName')](https://github.com/Hotride/OrionUO/wiki/Equipment-Orion-Assistant/#void-OrionArmsetName)
 
@@ -253,6 +267,8 @@
 [Orion.Info(['serial'=targetRequest])](https://github.com/Hotride/OrionUO/wiki/Objects-Orion-Assistant/#void-OrionInfoserialtargetRequest)
 
 [Orion.InfoBuff()](https://github.com/Hotride/OrionUO/wiki/Non-categorized-commands-Orion-Assistant/#void-OrionInfoBuff)
+
+[Orion.InfoContextMenu()](https://github.com/Hotride/OrionUO/wiki/Context-menu-commands/#void-OrionInfoContextMenu)
 
 [Orion.InfoGump([index=-1])](https://github.com/Hotride/OrionUO/wiki/Gumps-Orion-Assistant/#void-OrionInfoGumpindex-1)
 
@@ -523,6 +539,10 @@
 [Orion.Wait('delay')](https://github.com/Hotride/OrionUO/wiki/Interactions-with-other-scripts-Orion-Assistant/#void-OrionWaitdelay)
 
 [Orion.WaitContextMenu('serial', index)](https://github.com/Hotride/OrionUO/wiki/Context-menu-commands/#void-OrionWaitContextMenuserial-index)
+
+[Orion.WaitContextMenuCliloc('serial', clilocID)](https://github.com/Hotride/OrionUO/wiki/Context-menu-commands/#void-OrionWaitContextMenuClilocserial-clilocID)
+
+[Orion.WaitContextMenuID('serial', itemIndex)](https://github.com/Hotride/OrionUO/wiki/Context-menu-commands/#void-OrionWaitContextMenuIDserial-itemIndex)
 
 [Orion.WaitForContextMenu([delay=1000])](https://github.com/Hotride/OrionUO/wiki/Context-menu-commands/#bool-OrionWaitForContextMenudelay1000)
 
@@ -801,6 +821,10 @@
 [obj.Frozen()](https://github.com/Hotride/OrionUO/wiki/Game-object-class-Orion-Assistant/#bool-objFrozen)
 
 [obj.Frozen()](https://github.com/Hotride/OrionUO/wiki/Player-character-class-Orion-Assistant/#bool-objFrozen)
+
+[obj.FullName()](https://github.com/Hotride/OrionUO/wiki/Game-object-class-Orion-Assistant/#String-objFullName)
+
+[obj.FullName()](https://github.com/Hotride/OrionUO/wiki/Player-character-class-Orion-Assistant/#String-objFullName)
 
 [obj.Gold()](https://github.com/Hotride/OrionUO/wiki/Player-character-class-Orion-Assistant/#int-objGold)
 
