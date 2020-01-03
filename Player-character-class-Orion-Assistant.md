@@ -421,3 +421,10 @@ Returns characters title ( displayed in paperdoll ).
 Get the serial number of the bank if it was open for the current session.
 
 Result: Bank serial or 0x00000000 if the bank was not open for the current session.
+
+***
+
+# String obj.FullName();
+
+Result: "Full" name of an Objext (empty for items, until click on object).
+
