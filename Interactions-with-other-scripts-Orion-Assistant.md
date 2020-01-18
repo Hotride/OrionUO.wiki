@@ -56,11 +56,11 @@ Terminate the script. The function name register is important !!!
 
 ***
 
-# bool Orion.ScriptRunning('functionName');
+# int Orion.ScriptRunning('functionName');
 
 Check if the script is already running.
 
-Result: true if the script is running.
+Result: count of running scripts.
 
 ***
 
@@ -188,3 +188,14 @@ If 'all' is specified, pauses all scripts.
 Resume the specified (name) script.
 
 If 'all' is specified, resumes all scripts.
+
+
+# void Orion.ToggleScript('functionName', [oneScriptRunning=false], [argumentsList]);
+
+Start or stop running scripts with specified name.
+
+- - functionName - The name of the function to start or stop.
+
+- - oneScriptRunning - Check for a running instance of the function with the same name and prevent re-execution.
+
+- - argumentsList - List of function parameters.
