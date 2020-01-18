@@ -1,4 +1,4 @@
-# ??? ??????? ? ?????????? ??????? ??? Orion Assistant 3.0.0.0
+# All commands in alphabetical order for Orion Assistant 3.0.0.0
 
 ***
 
@@ -408,7 +408,7 @@
 
 [Orion.Screenshot()](https://github.com/Hotride/OrionUO/wiki/Non-categorized-commands-Orion-Assistant/#void-OrionScreenshot)
 
-[Orion.ScriptRunning('functionName')](https://github.com/Hotride/OrionUO/wiki/Interactions-with-other-scripts-Orion-Assistant/#bool-OrionScriptRunningfunctionName)
+[Orion.ScriptRunning('functionName')](https://github.com/Hotride/OrionUO/wiki/Interactions-with-other-scripts-Orion-Assistant/#int-OrionScriptRunningfunctionName)
 
 [Orion.SelectMenu('name', 'itemName')](https://github.com/Hotride/OrionUO/wiki/Menu-Orion-Assistant/#void-OrionSelectMenuname-itemName)
 
@@ -483,6 +483,8 @@
 [Orion.Timer('name')](https://github.com/Hotride/OrionUO/wiki/Timer-commands/#int-OrionTimername)
 
 [Orion.TimerExists('name')](https://github.com/Hotride/OrionUO/wiki/Timer-commands/#bool-OrionTimerExistsname)
+
+[Orion.ToggleScript('functionName', [oneScriptRunning=false], [argumentsList])](https://github.com/Hotride/OrionUO/wiki/Interactions-with-other-scripts-Orion-Assistant/#void-OrionToggleScriptfunctionName-oneScriptRunningfalse-argumentsList)
 
 [Orion.TradeCheck('index', state)](https://github.com/Hotride/OrionUO/wiki/Trade-window-Orion-Assistant/#void-OrionTradeCheckindex-state)
 
