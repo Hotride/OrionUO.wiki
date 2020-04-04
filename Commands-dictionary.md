@@ -126,6 +126,8 @@
 
 [Orion.Contains(text, pattern, [ignoreCase=false])](https://github.com/Hotride/OrionUO/wiki/Interactions-with-other-scripts-Orion-Assistant/#bool-OrionContainstext-pattern-ignoreCasefalse)
 
+[Orion.CopyToClipboard('text')](https://github.com/Hotride/OrionUO/wiki/Non-categorized-commands-Orion-Assistant/#void-OrionCopyToClipboardtext)
+
 [Orion.Count('graphic', ['color'=0xFFFF], ['container'=self], ['distance'=searchObjectsDistance], [recurse])](https://github.com/Hotride/OrionUO/wiki/Objects-searching-Orion-Assistant/#int-OrionCountgraphic-color0xFFFF-containerself-distancesearchObjectsDistance-recurse)
 
 [Orion.CreateClientMacro('action', ['subAction'])](https://github.com/Hotride/OrionUO/wiki/Client-macro-object-class/#MacroObject-OrionCreateClientMacroaction-subAction)
@@ -360,9 +362,9 @@
 
 [Orion.RemoveDisplayTimer('id')](https://github.com/Hotride/OrionUO/wiki/Non-categorized-commands-Orion-Assistant/#void-OrionRemoveDisplayTimerid)
 
-[Orion.RemoveEnemy('enemyName')](https://github.com/Hotride/OrionUO/wiki/Collections-Orion-Assistant/#void-OrionRemoveEnemyenemyName)
+[Orion.RemoveEnemy('serial')](https://github.com/Hotride/OrionUO/wiki/Collections-Orion-Assistant/#void-OrionRemoveEnemyserial)
 
-[Orion.RemoveFriend('friendName')](https://github.com/Hotride/OrionUO/wiki/Collections-Orion-Assistant/#void-OrionRemoveFriendfriendName)
+[Orion.RemoveFriend('serail')](https://github.com/Hotride/OrionUO/wiki/Collections-Orion-Assistant/#void-OrionRemoveFriendserail)
 
 [Orion.RemoveHighlightCharacter('serial', [priorityHighlight=false])](https://github.com/Hotride/OrionUO/wiki/Objects-Orion-Assistant/#void-OrionRemoveHighlightCharacterserial-priorityHighlightfalse)
 
@@ -381,6 +383,8 @@
 [Orion.Resend()](https://github.com/Hotride/OrionUO/wiki/Non-categorized-commands-Orion-Assistant/#void-OrionResend)
 
 [Orion.ResetIgnoreList()](https://github.com/Hotride/OrionUO/wiki/Objects-searching-Orion-Assistant/#void-OrionResetIgnoreList)
+
+[Orion.ResetName('serial')](https://github.com/Hotride/OrionUO/wiki/Objects-Orion-Assistant/#void-OrionResetNameserial)
 
 [Orion.ResumeScript('name')](https://github.com/Hotride/OrionUO/wiki/Interactions-with-other-scripts-Orion-Assistant/#void-OrionResumeScriptname)
 
@@ -417,6 +421,8 @@
 [Orion.SellHook('shopListName', [shopDelay=0])](https://github.com/Hotride/OrionUO/wiki/Shop-commands/#void-OrionSellHookshopListName-shopDelay0)
 
 [Orion.SendPrompt('text')](https://github.com/Hotride/OrionUO/wiki/Prompt-commands/#void-OrionSendPrompttext)
+
+[Orion.SetCatchBag('serial')](https://github.com/Hotride/OrionUO/wiki/Objects-Orion-Assistant/#void-OrionSetCatchBagserial)
 
 [Orion.SetCharactersFontColor(state, ['color'=0x02B2])](https://github.com/Hotride/OrionUO/wiki/Non-categorized-commands-Orion-Assistant/#void-OrionSetCharactersFontColorstate-color0x02B2)
 
@@ -503,6 +509,8 @@
 [Orion.Turn('direction')](https://github.com/Hotride/OrionUO/wiki/Character-movement-Orion-Assistant/#void-OrionTurndirection)
 
 [Orion.Undress()](https://github.com/Hotride/OrionUO/wiki/Equipment-Orion-Assistant/#void-OrionUndress)
+
+[Orion.UnsetCatchBag()](https://github.com/Hotride/OrionUO/wiki/Objects-Orion-Assistant/#void-OrionUnsetCatchBag)
 
 [Orion.UnsetDressBag()](https://github.com/Hotride/OrionUO/wiki/Equipment-Orion-Assistant/#void-OrionUnsetDressBag)
 
