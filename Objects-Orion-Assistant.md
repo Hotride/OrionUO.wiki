@@ -333,3 +333,23 @@ priorityHighlight - determines the type of highlight (see AddHighlightCharacter)
 # void Orion.Follow('serial', [enabled=true]);
 
 Start/stop following a character with specified serial.
+
+***
+
+# void Orion.SetCatchBag('serial');
+
+Set the receiver container for new items that appear in the character’s backpack.
+
+ATTENTION! This function automatically moves objects, conflicts with user actions/scripts may occur.
+
+***
+
+# void Orion.UnsetCatchBag();
+
+Reset the receiving container for new items.
+
+***
+
+# void Orion.ResetName('serial');
+
+Reset cached object's name to empty string.
