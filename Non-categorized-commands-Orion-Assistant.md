@@ -462,3 +462,15 @@ Result: true if recording was successful, false if errors occurred and data was 
 # void Orion.InfoBuff();
 
 Log information about current buffs and debuffs.
+
+***
+
+- int Orion.BuffCount();
+
+Result: The total number of buffs and debuffs per character.
+
+***
+
+# void Orion.CopyToClipboard('text');
+
+Copy text to clipboard.
