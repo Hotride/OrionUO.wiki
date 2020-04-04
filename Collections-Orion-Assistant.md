@@ -104,7 +104,7 @@ Add a friend or select one to add by a target if there's no 'serial' argument.
 
 ***
 
-# void Orion.RemoveFriend('friendName');
+# void Orion.RemoveFriend('serail');
 
 Remove a friend from friends list.
 
@@ -121,7 +121,7 @@ Add an enemy or select one to add by a target if there's no 'serial' argument.
 
 ***
 
-# void Orion.RemoveEnemy('enemyName');
+# void Orion.RemoveEnemy('serial');
 
 Remove an enemy from enemies list.
 
