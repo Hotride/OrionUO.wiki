@@ -200,3 +200,19 @@ Result: An object of type IgnoreListObject, even if the list with the specified 
 Save ignoreListObject in the assistant list.
 
 If a list with the same name already exists will overwrite it; if it does not exist, it will create a new one.
+
+***
+
+# int Orion.WaitForAddType('typeName', ['delay'=60000]);
+
+Calling the target to select the type with automatic blocking until the target is selected/reset, or the timeout expires.
+
+Result: 0 - cancel/timeout; 1 - selection of a game object; 2 - selection of a static object; 3 - land selection
+
+***
+
+# int Orion.WaitForAddObject('objectName', ['delay'=60000]);
+
+Call a target to select an object with automatic blocking until a target is selected/reset, or a timeout expires.
+
+Result: 0 - cancel/timeout; 1 - selection of a game object; 2 - selection of a static object; 3 - land selection
