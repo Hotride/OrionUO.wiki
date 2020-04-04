@@ -114,7 +114,7 @@
 
 ***
 
-# void Orion.RemoveFriend('friendName');
+# void Orion.RemoveFriend('serial');
 
 Удалить друга.
 
@@ -132,7 +132,7 @@
 
 ***
 
-# void Orion.RemoveEnemy('enemyName');
+# void Orion.RemoveEnemy('serial');
 
 Удалить врага.
 
