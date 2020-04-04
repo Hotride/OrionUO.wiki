@@ -554,6 +554,10 @@
 
 [Orion.WaitContextMenuID('serial', itemIndex)](https://github.com/Hotride/OrionUO/wiki/Context-menu-commands/#void-OrionWaitContextMenuIDserial-itemIndex)
 
+[Orion.WaitForAddObject('objectName', ['delay'=60000])](https://github.com/Hotride/OrionUO/wiki/Collections-Orion-Assistant/#int-OrionWaitForAddObjectobjectName-delay60000)
+
+[Orion.WaitForAddType('typeName', ['delay'=60000])](https://github.com/Hotride/OrionUO/wiki/Collections-Orion-Assistant/#int-OrionWaitForAddTypetypeName-delay60000)
+
 [Orion.WaitForContextMenu([delay=1000])](https://github.com/Hotride/OrionUO/wiki/Context-menu-commands/#bool-OrionWaitForContextMenudelay1000)
 
 [Orion.WaitForGump([delay=1000])](https://github.com/Hotride/OrionUO/wiki/Gumps-Orion-Assistant/#bool-OrionWaitForGumpdelay1000)
