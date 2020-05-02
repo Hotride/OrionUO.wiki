@@ -180,7 +180,7 @@ Say in the chat 'text'
 
 ***
 
-# void Orion.BuffExists('name');
+# bool Orion.BuffExists('name');
 
 Checking for buffs by name or graphic.
 
@@ -474,3 +474,63 @@ Result: The total number of buffs and debuffs per character.
 # void Orion.CopyToClipboard('text');
 
 Copy text to clipboard.
+
+***
+
+# void Orion.DisplayTimerSetRadius('id', radius);
+
+Set the radius for the display timer (only for circular timers).
+
+***
+
+# void Orion.DisplayTimerSetSize('id', width, height);
+
+Set the size for the display timer.
+
+For rectangular timers it works fully.
+
+For strip - only the width is used (regardless of the verticality of the timer).
+
+***
+
+# void Orion.DisplayTimerSetReversed('id', reversed);
+
+Switch the direction of the timer animation.
+
+***
+
+# void Orion.DisplayTimerSetShowTime('id', reversed);
+
+Show/hide timer counter.
+
+***
+
+- void Orion.DisplayTimerSetIcon('id', 'position', 'iconGraphic', [iconColor='0'], [iconX=0], [iconY=0], [iconWidth=0], [iconHeight=0]) ;
+
+Add an object icon to the timer.
+
+- - id - string, timer identifier for further interaction with it;
+
+- - position - line, timer position, it can be: Left, Right, Top, Bottom, LeftTop, RightTop, LeftBottom, RightBottom, Custom (displaying the image in the center of the timer);
+
+- - iconX and iconY set the timer offset relative to the selected position;
+
+- - if a non-zero value is specified for iconWidth or iconHeight - the image resizes to the specified one. Only one value is allowed to change, 0 will be considered as the original size of the width or height.
+
+***
+
+- void Orion.DisplayTimerSetColorStage ('id', percentage, 'textColor', [backgroundColor='0xFFFFFFFF'], [iconColor='0xFFFF'])
+
+Add a state to change the color of the timer when it reaches a certain lifetime (in%). You can add multiple states.
+
+- - textColor and iconColor can take the value '0xFFFF', then this field is ignored and the original timer color is used.
+
+- - if backgroundColor is specified as '0xFFFFFFFF' - this field is ignored, the original color of the timer is used.
+
+***
+
+# void Orion.BuffTimeRemaining('name');
+
+Checking the remaining buff time by name or Graphic.
+
+Result: time in ms remaining until the end of the effect of the buff, or 0 if there is no buff. If this is buff without the action time return -1.
