@@ -152,7 +152,7 @@ state - Включи/выключить (true/false) режим войны. Ес
 
 ***
 
-# void Orion.BuffExists('name');
+# bool Orion.BuffExists('name');
 
 Проверка наличия баффов по имени или Graphic.
 
@@ -409,3 +409,63 @@ name может быть:
 # void Orion.CopyToClipboard('text');
 
 Скопировать text в буфер.
+
+***
+
+# void Orion.DisplayTimerSetRadius('id', radius);
+
+Установить радиус для таймера отображения (только для круговых таймеров).
+
+***
+
+# void Orion.DisplayTimerSetSize('id', width, height);
+
+Установить размер для таймера отображения.
+
+Для прямоугольных таймеров работает полноценно.
+
+Для полосных - используется только ширина (независимо от вертикальности таймера).
+
+***
+
+# void Orion.DisplayTimerSetReversed('id', reversed);
+
+Переключить направление анимации таймера.
+
+***
+
+# void Orion.DisplayTimerSetShowTime('id', reversed);
+
+Отобразить/скрыть счетчик таймера.
+
+***
+
+# void Orion.DisplayTimerSetIcon('id', 'position', 'iconGraphic', [iconColor='0'], [iconX=0], [iconY=0], [iconWidth=0], [iconHeight=0]);
+
+Добавить таймеру иконку объекта.
+
+- - id - строка, идентификатор таймера для дальнейшего взаимодействия с ним;
+
+- - position - строка, позиция таймера, может быть: Left, Right, Top, Bottom, LeftTop, RightTop, LeftBottom, RightBottom, Custom (отображение картинки по центру таймера);
+
+- - iconX и iconY задают смещение таймера относительно выбранного положения;
+
+- - если указано не нулевое значение iconWidth или iconHeight - картинки изменяет размер на указанный. Допускается изменение только одного значения, 0 будет считаться как оригинальный размер ширины или высоты.
+
+***
+
+- void Orion.DisplayTimerSetColorStage('id', percentage, 'textColor', [backgroundColor='0xFFFFFFFF'], [iconColor='0xFFFF'])
+
+Добавить состояние для изменения цвета таймера при достижении определенного времени жизни (в %). Можно добавить несколько состояний.
+
+- - textColor и iconColor могут принимать значение '0xFFFF', тогда это поле игнорируется и используется оригинальный цвет таймера.
+
+- - если backgroundColor указан как '0xFFFFFFFF' - это поле игнорируется, используется оригинальный цвет таймера.
+
+***
+
+# void Orion.BuffTimeRemaining('name');
+
+Проверка остатка времени действия баффа по имени или Graphic.
+
+Результат: время в мс, оставшееся до окончания действия эффекта баффа, или 0 если баффа нет. Если это бафф без времени действия то вернет -1.
