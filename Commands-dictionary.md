@@ -56,7 +56,9 @@
 
 [Orion.Boxhack('serial')](https://github.com/Hotride/OrionUO/wiki/Non-categorized-commands-Orion-Assistant/#void-OrionBoxhackserial)
 
-[Orion.BuffExists('name')](https://github.com/Hotride/OrionUO/wiki/Non-categorized-commands-Orion-Assistant/#void-OrionBuffExistsname)
+[Orion.BuffExists('name')](https://github.com/Hotride/OrionUO/wiki/Non-categorized-commands-Orion-Assistant/#bool-OrionBuffExistsname)
+
+[Orion.BuffTimeRemaining('name')](https://github.com/Hotride/OrionUO/wiki/Non-categorized-commands-Orion-Assistant/#void-OrionBuffTimeRemainingname)
 
 [Orion.Buy('shopListName', ['vendorName'], [shopDelay=0])](https://github.com/Hotride/OrionUO/wiki/Shop-commands/#void-OrionBuyshopListName-vendorName-shopDelay0)
 
@@ -85,6 +87,8 @@
 [Orion.CharPrint('serial', 'color', 'text')](https://github.com/Hotride/OrionUO/wiki/Non-categorized-commands-Orion-Assistant/#void-OrionCharPrintserial-color-text)
 
 [Orion.CharPrint('serial', 'color', 'text')](https://github.com/Hotride/OrionUO/wiki/Speech-commands/#void-OrionCharPrintserial-color-text)
+
+[Orion.ClearBadLocations()](https://github.com/Hotride/OrionUO/wiki/Character-movement-Orion-Assistant/#void-OrionClearBadLocations)
 
 [Orion.ClearEnemyList()](https://github.com/Hotride/OrionUO/wiki/Collections-Orion-Assistant/#void-OrionClearEnemyList)
 
@@ -141,6 +145,14 @@
 [Orion.Disarm()](https://github.com/Hotride/OrionUO/wiki/Equipment-Orion-Assistant/#void-OrionDisarm)
 
 [Orion.DisplayTimerExists('id')](https://github.com/Hotride/OrionUO/wiki/Non-categorized-commands-Orion-Assistant/#bool-OrionDisplayTimerExistsid)
+
+[Orion.DisplayTimerSetRadius('id', radius)](https://github.com/Hotride/OrionUO/wiki/Non-categorized-commands-Orion-Assistant/#void-OrionDisplayTimerSetRadiusid-radius)
+
+[Orion.DisplayTimerSetReversed('id', reversed)](https://github.com/Hotride/OrionUO/wiki/Non-categorized-commands-Orion-Assistant/#void-OrionDisplayTimerSetReversedid-reversed)
+
+[Orion.DisplayTimerSetShowTime('id', reversed)](https://github.com/Hotride/OrionUO/wiki/Non-categorized-commands-Orion-Assistant/#void-OrionDisplayTimerSetShowTimeid-reversed)
+
+[Orion.DisplayTimerSetSize('id', width, height)](https://github.com/Hotride/OrionUO/wiki/Non-categorized-commands-Orion-Assistant/#void-OrionDisplayTimerSetSizeid-width-height)
 
 [Orion.DragItem('serial', [count=0])](https://github.com/Hotride/OrionUO/wiki/Objects-Orion-Assistant/#void-OrionDragItemserial-count0)
 
@@ -231,6 +243,10 @@
 [Orion.GetLastTargetPosition()](https://github.com/Hotride/OrionUO/wiki/Objects-Orion-Assistant/#PositionObject-OrionGetLastTargetPosition)
 
 [Orion.GetMenu('nameOrIndex')](https://github.com/Hotride/OrionUO/wiki/Menu-Orion-Assistant/#MenuObject-OrionGetMenunameOrIndex)
+
+[Orion.GetPathArray(endX, endY, [endZ=256], [distanceXY=1], [distanceZ=5], [run=2], [openDoor=2])](https://github.com/Hotride/OrionUO/wiki/Character-movement-Orion-Assistant/#PositionObjectList-OrionGetPathArrayendX-endY-endZ256-distanceXY1-distanceZ5-run2-openDoor2)
+
+[Orion.GetPathArrayEx(startX, startY, [startZ=256], endX, endY, [endZ=256], [distanceXY=1], [distanceZ=5], [run=2], [openDoor=2])](https://github.com/Hotride/OrionUO/wiki/Character-movement-Orion-Assistant/#PositionObjectList-OrionGetPathArrayExstartX-startY-startZ256-endX-endY-endZ256-distanceXY1-distanceZ5-run2-openDoor2)
 
 [Orion.GetPing('name')](https://github.com/Hotride/OrionUO/wiki/Non-categorized-commands-Orion-Assistant/#int-OrionGetPingname)
 
@@ -422,6 +438,8 @@
 
 [Orion.SendPrompt('text')](https://github.com/Hotride/OrionUO/wiki/Prompt-commands/#void-OrionSendPrompttext)
 
+[Orion.SetBadLocation(x, y)](https://github.com/Hotride/OrionUO/wiki/Character-movement-Orion-Assistant/#void-OrionSetBadLocationx-y)
+
 [Orion.SetCatchBag('serial')](https://github.com/Hotride/OrionUO/wiki/Objects-Orion-Assistant/#void-OrionSetCatchBagserial)
 
 [Orion.SetCharactersFontColor(state, ['color'=0x02B2])](https://github.com/Hotride/OrionUO/wiki/Non-categorized-commands-Orion-Assistant/#void-OrionSetCharactersFontColorstate-color0x02B2)
@@ -594,7 +612,7 @@
 
 [Orion.WaitWhileTargeting([delay='60000'])](https://github.com/Hotride/OrionUO/wiki/Targeting-Orion-Assistant/#bool-OrionWaitWhileTargetingdelay60000)
 
-[Orion.WalkTo(x, y, z, [distance=1])](https://github.com/Hotride/OrionUO/wiki/Character-movement-Orion-Assistant/#bool-OrionWalkTox-y-z-distance1)
+[Orion.WalkTo(x, y, z, [distanceXY=1], [distanceZ=5], [run=2], [openDoor=2])](https://github.com/Hotride/OrionUO/wiki/Character-movement-Orion-Assistant/#bool-OrionWalkTox-y-z-distanceXY1-distanceZ5-run2-openDoor2)
 
 [Orion.WarMode([state=switch])](https://github.com/Hotride/OrionUO/wiki/Non-categorized-commands-Orion-Assistant/#void-OrionWarModestateswitch)
 
