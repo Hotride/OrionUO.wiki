@@ -23,3 +23,11 @@ Returns: x coordinate.
 # int pos.Y();
 
 Returns: y coordinate.
+
+***
+
+# Introduced in 3.0.0.0
+
+# int pos.Z();
+
+Returns: z coordinate.
