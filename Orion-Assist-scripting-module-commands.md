@@ -2,6 +2,12 @@
 
 ***
 
+These sections of the Wiki are no longer updated, the current information can be viewed in the help built into the assistant (see Scripts/Help tab).
+
+![newwiki](https://imgur.com/FlzmALP)
+
+***
+
 [Commands dictionary](https://github.com/Hotride/OrionUO/wiki/Commands-dictionary)
 
 ***
