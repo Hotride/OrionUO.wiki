@@ -362,7 +362,7 @@ Tab 9 **(Miscellaneous)**
 
 * **Double click for open doors** - use double click to open doors (relevant for Sphere)
 
-* **Disable autowalking** - disable the automatic movement of the character (hold the right mouse button, left-click, press the right mouse button)
+* **Disable autowalking** - disable the automatic movement of the character (hold the right mouse button, left-click, release the right mouse button)
 
 ***
 
