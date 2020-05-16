@@ -1,5 +1,7 @@
 # Description of client options
 
+![image](http://orionuo.online/WikiImages/OptionsDictionarySmall.png)
+
 Tab 1 **(Sound and Music)**
 
 * [Sound options](#Sound-options)
