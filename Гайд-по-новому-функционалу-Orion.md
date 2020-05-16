@@ -2,11 +2,7 @@
 
 ***
 
-[Options: Orion configuration](https://github.com/Hotride/OrionUO/wiki/Options:-Orion-configuration)
-
-[Options: Interface](https://github.com/Hotride/OrionUO/wiki/Options:-Interface)
-
-[Options: Display](https://github.com/Hotride/OrionUO/wiki/Options:-Display)
+[Options](https://github.com/Hotride/OrionUO/wiki/Options)
 
 [Gump: Profiles](https://github.com/Hotride/OrionUO/wiki/Gump:-Profiles)
 
