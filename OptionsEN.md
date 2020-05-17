@@ -72,15 +72,21 @@ Tab 9 **(Miscellaneous)**
 
 ### Sound options
 
+<details>
+
 ![image](http://orionuo.online/WikiImages/OptionsTab1_Sound.png)
 
 * **Sound on/off** - enable/disable sounds in the game.
 
 * **Sound volume** - sound volume in the game.
 
+</details>
+
 ***
 
 ### Music options
+
+<details>
 
 ![image](http://orionuo.online/WikiImages/OptionsTab1_Music.png)
 
@@ -90,9 +96,13 @@ Tab 9 **(Miscellaneous)**
 
 * **Play combat music** - play battle music when switching to battle mode.
 
+</details>
+
 ***
 
 ### Sound filters
+
+<details>
 
 ![image](http://orionuo.online/WikiImages/OptionsTab1_Filters.png)
 
@@ -116,6 +126,8 @@ Tab 9 **(Miscellaneous)**
 
 * **Shar stun in party** - send/receive information about the stun in the party
 
+</details>
+
 ***
 
 # Options tab 2 (Orion configuration)
@@ -124,7 +136,7 @@ Tab 9 **(Miscellaneous)**
 
 ### Display and configuration options
 
-***
+<details>
 
 ![image](http://orionuo.online/WikiImages/OptionsTab2_DisplayAndConfig.png)
 
@@ -146,9 +158,13 @@ Tab 9 **(Miscellaneous)**
 
 * **Use scaling in game window** - use scaling in the game window (scrolling the mouse wheel with the Ctrl key held down)
 
+</details>
+
 ***
 
 ### Animation options
+
+<details>
 
 ![image](http://orionuo.online/WikiImages/OptionsTab2_Animation.png)
 
@@ -162,9 +178,13 @@ Tab 9 **(Miscellaneous)**
 
 * **Flying animation** - animate the flight of the gargoyle race (for new clients)
 
+</details>
+
 ***
 
 ### Character's status in world options
+
+<details>
 
 ![image](http://orionuo.online/WikiImages/OptionsTab2_CharStatus.png)
 
@@ -190,9 +210,13 @@ Tab 9 **(Miscellaneous)**
 
 * **Notoriety settings button** - open the Notoriety settings gump for which characters to draw status
 
+</details>
+
 ***
 
 ### Mobile effects options
+
+<details>
 
 ![image](http://orionuo.online/WikiImages/OptionsTab2_MobileEffects.png)
 
@@ -222,9 +246,13 @@ Tab 9 **(Miscellaneous)**
 
 * **Notoriety settings button** - open the Notoriety settings gump for which characters to draw an aura
 
+</details>
+
 ***
 
 ### Map/items patches options
+
+<details>
 
 ![image](http://orionuo.online/WikiImages/OptionsTab2_MapAndItems.png)
 
@@ -240,9 +268,13 @@ Tab 9 **(Miscellaneous)**
 
 * **No draw roofs** - do not draw roofs
 
+</details>
+
 ***
 
 ### Target options
+
+<details>
 
 ![image](http://orionuo.online/WikiImages/OptionsTab2_Targets.png)
 
@@ -256,9 +288,13 @@ Tab 9 **(Miscellaneous)**
 
 * **Show target range** - display the range to the tile over which the sight is located
 
+</details>
+
 ***
 
 ### Journal and text options
+
+<details>
 
 ![image](http://orionuo.online/WikiImages/OptionsTab2_JournalAndText.png)
 
@@ -286,9 +322,13 @@ Tab 9 **(Miscellaneous)**
 
 * **Convert system ASCII-> Unicode** - convert system messages from ASCII to unicode
 
+</details>
+
 ***
 
 ### Other options
+
+<details>
 
 ![image](http://orionuo.online/WikiImages/OptionsTab2_Other.png)
 
@@ -312,6 +352,8 @@ Tab 9 **(Miscellaneous)**
 
 * **Screenshot format** - format for saving screenshots: BMP/PNG/TIFF/JPEG
 
+</details>
+
 ***
 
 # Options tab 3 (Language)
@@ -319,6 +361,8 @@ Tab 9 **(Miscellaneous)**
 ***
 
 ### Language
+
+<details>
 
 ![image](http://orionuo.online/WikiImages/OptionsTab3.png)
 
@@ -334,6 +378,8 @@ Tab 9 **(Miscellaneous)**
 
 * **Font for Tool-tips** - select a font for tips
 
+</details>
+
 ***
 
 # Options tab 6 (Interface)
@@ -341,6 +387,8 @@ Tab 9 **(Miscellaneous)**
 ***
 
 ### Walking and pathfinding options
+
+<details>
 
 ![image](http://orionuo.online/WikiImages/OptionsTab6_WalkingAndPathfinding.png)
 
@@ -364,9 +412,13 @@ Tab 9 **(Miscellaneous)**
 
 * **Disable autowalking** - disable the automatic movement of the character (hold the right mouse button, left-click, release the right mouse button)
 
+</details>
+
 ***
 
 ### Interface options
+
+<details>
 
 ![image](http://orionuo.online/WikiImages/OptionsTab6_Interface.png)
 
@@ -376,9 +428,13 @@ Tab 9 **(Miscellaneous)**
 
 * **Hold shift for context menus** - hold Shift to open server context menus
 
+</details>
+
 ***
 
 ### Object handles options
+
+<details>
 
 ![image](http://orionuo.online/WikiImages/OptionsTab6_ObjectHandles.png)
 
@@ -406,9 +462,13 @@ Tab 9 **(Miscellaneous)**
 
 * **Show hits on object handles** - display the fill of the background of the tablets in accordance with the health % of the object
 
+</details>
+
 ***
 
 ### Item properties options
+
+<details>
 
 ![image](http://orionuo.online/WikiImages/OptionsTab6_ItemProperties.png)
 
@@ -424,9 +484,13 @@ Tab 9 **(Miscellaneous)**
 
 * **Single click** - display the gump of object properties with a single click on the object
 
+</details>
+
 ***
 
 ### Backpack and container options
+
+<details>
 
 ![image](http://orionuo.online/WikiImages/OptionsTab6_BackpackAndContainers.png)
 
@@ -454,6 +518,8 @@ Tab 9 **(Miscellaneous)**
 
 * **Enable large container gumps** - Use large container gumps (only for later clients)
 
+</details>
+
 ***
 
 # Options tab 7 (Display)
@@ -461,6 +527,8 @@ Tab 9 **(Miscellaneous)**
 ***
 
 ### Display options
+
+<details>
 
 ![image](http://orionuo.online/WikiImages/OptionsTab7_Display.png)
 
@@ -470,9 +538,13 @@ Tab 9 **(Miscellaneous)**
 
 * **Scale speech duration based on length** - the time the text displays on the screen depends on the number of lines of text
 
+</details>
+
 ***
 
 ### Statusbar options
+
+<details>
 
 ![image](http://orionuo.online/WikiImages/OptionsTab7_Statusbars.png)
 
@@ -508,9 +580,13 @@ Tab 9 **(Miscellaneous)**
 
 * **Follow mouse** - under the mouse cursor
 
+</details>
+
 ***
 
 ### Gump options
+
+<details>
 
 ![image](http://orionuo.online/WikiImages/OptionsTab7_Gump.png)
 
@@ -542,9 +618,13 @@ Tab 9 **(Miscellaneous)**
 
 * **Save gump position cache for each character** - automatically save the position of the server’s gumps when exiting the game
 
+</details>
+
 ***
 
 ### Colors options
+
+<details>
 
 ![image](http://orionuo.online/WikiImages/OptionsTab7_Color.png)
 
@@ -568,6 +648,8 @@ Tab 9 **(Miscellaneous)**
 
 * **Colored lighting** - enable color lighting sources
 
+</details>
+
 ***
 
 # Options tab 8 (Reputation system)
@@ -575,6 +657,8 @@ Tab 9 **(Miscellaneous)**
 ***
 
 ### Reputation color options
+
+<details>
 
 ![image](http://orionuo.online/WikiImages/OptionsTab8_Colors.png)
 
@@ -590,9 +674,13 @@ Tab 9 **(Miscellaneous)**
 
 * **Murderer highlight color** - killer color
 
+</details>
+
 ***
 
 ### Action filters
+
+<details>
 
 ![image](http://orionuo.online/WikiImages/OptionsTab8_Filters.png)
 
@@ -604,6 +692,8 @@ Tab 9 **(Miscellaneous)**
 
 * **Block war on friendly** - block attack on friendly creatures
 
+</details>
+
 ***
 
 # Options tab 9 (Miscellaneous)
@@ -611,6 +701,8 @@ Tab 9 **(Miscellaneous)**
 ***
 
 ### Miscellaneous
+
+<details>
 
 ![image](http://orionuo.online/WikiImages/OptionsTab9.png)
 
@@ -635,3 +727,5 @@ Tab 9 **(Miscellaneous)**
 * **Block dismount in war mode** - prohibit getting down from a horse in battle mode
 
 * **Open new corpses in range during combat** - open new corpses within range in combat mode
+
+</details>
