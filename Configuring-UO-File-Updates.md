@@ -30,7 +30,7 @@ Click on the "Create local config and zip archives" button and wait for the oper
 
 The folder "temp_uo_updates" will be created in the root folder with the launcher, where all the archives and the file "UpdateInfo.xml" will be located. The entire contents of this folder, without any changes, must be uploaded to the server at the path specified earlier (in the Server host).
 
-Also, the "ServerConfig.xml" file will be created in the root folder with the launcher. This is the file distributed with the launcher, which needs to be distributed along with the launcher to send update requests to a specific server (and to display the "UO files updates" tab).
+Also, the "ServerConfig.xml" file will be created in the root folder with the launcher. This file must be placed in the UO files folder to send update requests to a specific server (and to display the "UO files updates" tab).
 
 ![copy_uo_files_update_config](https://imgur.com/OxLTOnU.png)
 
