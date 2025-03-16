@@ -56,7 +56,7 @@ musicIndex - music number for playback.
 
 ***
 
-- void Orion.Track([state=false], [x=-1, y=-1]);
+# void Orion.Track([state=false], [x=-1, y=-1]);
 
 Hide/show quest arrow to the indicated coordinates. -1 in coordinates indicates current location in the world.
 
@@ -264,7 +264,7 @@ Wrestling Stun ability use request..
 
 # Introduced in 2.0.8.0
 
-- void Orion.InvokeVirture('name');
+# void Orion.InvokeVirture('name');
 
 ...
 
@@ -505,7 +505,7 @@ Show/hide timer counter.
 
 ***
 
-- void Orion.DisplayTimerSetIcon('id', 'position', 'iconGraphic', [iconColor='0'], [iconX=0], [iconY=0], [iconWidth=0], [iconHeight=0]) ;
+# void Orion.DisplayTimerSetIcon('id', 'position', 'iconGraphic', [iconColor='0'], [iconX=0], [iconY=0], [iconWidth=0], [iconHeight=0]) ;
 
 Add an object icon to the timer.
 
@@ -519,7 +519,7 @@ Add an object icon to the timer.
 
 ***
 
-- void Orion.DisplayTimerSetColorStage ('id', percentage, 'textColor', [backgroundColor='0xFFFFFFFF'], [iconColor='0xFFFF'])
+# void Orion.DisplayTimerSetColorStage ('id', percentage, 'textColor', [backgroundColor='0xFFFFFFFF'], [iconColor='0xFFFF'])
 
 Add a state to change the color of the timer when it reaches a certain lifetime (in%). You can add multiple states.
 
